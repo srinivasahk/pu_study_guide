@@ -1,0 +1,280 @@
+{
+  "chapters": [
+    {
+      "subject": "Physics",
+      "name": "1. Units and Measurements",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 1. Units and Measurements\n\n## Core Concepts\n- **SI Base Quantities (7):** Length (m), Mass (kg), Time (s), Electric Current (A), Thermodynamic Temperature (K), Amount of Substance (mol), Luminous Intensity (cd).\n- **Supplementary Units:** Plane angle in radian ($d\\theta = ds/r$) and solid angle in steradian ($d\\Omega = dA/r^2$); both are dimensionless.\n- **Significant Figures:** All non-zero digits and zeros between non-zero digits are significant. Trailing zeros after a decimal point are significant (e.g., $0.002308$ has 4 significant figures).\n\n## Dimensional Analysis\n- Every physical quantity can be expressed in powers of $[M]$, $[L]$, $[T]$, $[A]$, $[K]$, $[mol]$, $[cd]$.\n- **Principle of Homogeneity:** Only quantities with identical dimensions can be added, subtracted, or equated.",
+      "questions": [
+        {
+          "question_tex": "\\text{Which of the following is a dimensionless physical quantity?}",
+          "opt_a": "\\text{Plane angle } (d\\theta = ds/r)",
+          "opt_b": "\\text{Force } (F = ma)",
+          "opt_c": "\\text{Impulse } (J = F\\Delta t)",
+          "opt_d": "\\text{Stress } (\\sigma = F/A)",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{Plane angle } d\\theta = ds/r \\text{ is a ratio of two lengths } [L]/[L], \\text{ so it is dimensionless.}",
+          "marks": 1
+        },
+        {
+          "question_tex": "\\text{How many significant figures are in } 0.002308\\text{ m?}",
+          "opt_a": "7",
+          "opt_b": "6",
+          "opt_c": "4",
+          "opt_d": "3",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{Leading zeros are not significant; 2, 3, 0, and 8 give 4 significant figures.}",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "2. Motion in a Straight Line",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "content": "# 2. Motion in a Straight Line\n\n## Key Definitions\n- **Instantaneous Velocity:** $v = \\lim_{\\Delta t \\to 0} \\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$\n- **Instantaneous Acceleration:** $a = \\frac{dv}{dt} = \\frac{d^2x}{dt^2}$\n\n## Kinematic Equations (Uniform Acceleration)\n1. $v = v_0 + at$\n2. $x = x_0 + v_0 t + \\frac{1}{2}at^2$\n3. $v^2 = v_0^2 + 2a(x - x_0)$\n- **Graphs:** Slope of $x$-$t$ graph gives velocity; slope of $v$-$t$ graph gives acceleration; area under $v$-$t$ graph gives displacement.",
+      "questions": [
+        {
+          "question_tex": "\\text{If } x = a + bt^2 \\text{ with } a=8.5\\text{ m and } b=2.5\\text{ m s}^{-2}, \\text{ find instantaneous velocity at } t = 2.0\\text{ s.}",
+          "opt_a": "5.0\\text{ m s}^{-1}",
+          "opt_b": "10.0\\text{ m s}^{-1}",
+          "opt_c": "15.0\\text{ m s}^{-1}",
+          "opt_d": "18.5\\text{ m s}^{-1}",
+          "correct_idx": 1,
+          "explanation_tex": "v = \\frac{dx}{dt} = 2bt = 2(2.5)(2.0) = 10.0\\text{ m s}^{-1}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "3. Motion in a Plane",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "content": "# 3. Motion in a Plane\n\n## Vectors\n- **Resultant of two vectors:** $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$, direction $\\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta}$.\n\n## Projectile Motion (Launch speed $v_0$, angle $\\theta_0$)\n- **Time of Flight:** $T_f = \\frac{2v_0\\sin\\theta_0}{g}$\n- **Maximum Height:** $h_m = \\frac{v_0^2\\sin^2\\theta_0}{2g}$\n- **Horizontal Range:** $R = \\frac{v_0^2\\sin 2\\theta_0}{g}$ (maximum at $\\theta_0 = 45^\\circ$)\n\n## Uniform Circular Motion\n- **Centripetal Acceleration:** $a_c = \\frac{v^2}{R} = \\omega^2 R$",
+      "questions": [
+        {
+          "question_tex": "\\text{Maximum height } h_m \\text{ of a projectile launched with speed } v_0 \\text{ at angle } \\theta_0 \\text{ is:}",
+          "opt_a": "\\frac{v_0^2\\sin^2\\theta_0}{2g}",
+          "opt_b": "\\frac{v_0^2\\sin 2\\theta_0}{g}",
+          "opt_c": "\\frac{2v_0\\sin\\theta_0}{g}",
+          "opt_d": "\\frac{v_0^2\\cos^2\\theta_0}{2g}",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{At peak height } v_y = 0 \\implies h_m = \\frac{v_0^2\\sin^2\\theta_0}{2g}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "4. Laws of Motion",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "content": "# 4. Laws of Motion\n\n## Newton's Three Laws\n1. **First Law (Inertia):** A body remains at rest or uniform motion unless acted upon by a net external force.\n2. **Second Law:** $\\mathbf{F} = \\frac{d\\mathbf{p}}{dt} = m\\mathbf{a}$ (for constant mass). Impulse $\\mathbf{J} = \\mathbf{F}\\Delta t = \\Delta\\mathbf{p}$.\n3. **Third Law:** $\\mathbf{F}_{AB} = -\\mathbf{F}_{BA}$.\n\n## Friction & Circular Banking\n- **Static Friction:** $f_s \\le \\mu_s N$; **Kinetic Friction:** $f_k = \\mu_k N$.\n- **Level Circular Road:** $v_{\\max} = \\sqrt{\\mu_s R g}$.\n- **Banked Road (angle $\\theta$):** $v_{\\max} = \\sqrt{Rg\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}}$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Maximum safe speed on a level circular road of radius } R \\text{ and friction coefficient } \\mu_s \\text{ is:}",
+          "opt_a": "\\sqrt{\\frac{\\mu_s g}{R}}",
+          "opt_b": "\\sqrt{\\mu_s R g}",
+          "opt_c": "\\mu_s R g",
+          "opt_d": "\\sqrt{Rg\\tan\\theta}",
+          "correct_idx": 1,
+          "explanation_tex": "\\frac{mv^2}{R} \\le \\mu_s mg \\implies v_{\\max} = \\sqrt{\\mu_s R g}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "5. Work, Energy and Power",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "content": "# 5. Work, Energy and Power\n\n## Work-Energy Theorem & Potential Energy\n- **Work:** $W = \\mathbf{F}\\cdot\\mathbf{d} = Fd\\cos\\theta$.\n- **Work-Energy Theorem:** $\\Delta K = K_f - K_i = W_{\\text{net}}$.\n- **Spring Potential Energy:** $V(x) = \\frac{1}{2}kx^2$.\n- **Conservation of Mechanical Energy:** $K + V = \\text{constant}$ for conservative forces.\n\n## Power & Collisions\n- **Instantaneous Power:** $P = \\mathbf{F}\\cdot\\mathbf{v}$.\n- **1D Elastic Collision:** Both momentum and kinetic energy are conserved.",
+      "questions": [
+        {
+          "question_tex": "\\text{In a 1D head-on elastic collision between equal masses } (m_1=m_2) \\text{ with } m_2 \\text{ at rest, final velocity of } m_1 \\text{ is:}",
+          "opt_a": "v_{1i}",
+          "opt_b": "-v_{1i}",
+          "opt_c": "0",
+          "opt_d": "v_{1i}/2",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{Equal masses exchange velocities in a 1D elastic collision, so } v_{1f} = 0.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "6. System of Particles and Rotational Motion",
+      "valuation_marks": 9,
+      "est_hours": 12.0,
+      "content": "# 6. System of Particles and Rotational Motion\n\n## Centre of Mass & Torque\n- **Centre of Mass:** $\\mathbf{R} = \\frac{\\sum m_i \\mathbf{r}_i}{M}$.\n- **Torque:** $\\boldsymbol{\\tau} = \\mathbf{r} \\times \\mathbf{F}$, magnitude $\\tau = rF\\sin\\theta$.\n- **Angular Momentum:** $\\mathbf{L} = \\mathbf{r} \\times \\mathbf{p} = I\\boldsymbol{\\omega}$, with $\\frac{d\\mathbf{L}}{dt} = \\boldsymbol{\\tau}_{\\text{ext}}$.\n\n## Moment of Inertia ($I = \\sum m_i r_i^2$)\n- Thin ring (axis through centre, $\\perp$ plane): $I = MR^2$\n- Circular disc (axis through centre, $\\perp$ plane): $I = \\frac{1}{2}MR^2$\n- Solid sphere (about diameter): $I = \\frac{2}{5}MR^2$\n- **Parallel Axis Theorem:** $I = I_{cm} + Md^2$.",
+      "questions": [
+        {
+          "question_tex": "\\text{The moment of inertia of a uniform solid sphere of mass } M \\text{ and radius } R \\text{ about its diameter is:}",
+          "opt_a": "\\frac{2}{3}MR^2",
+          "opt_b": "\\frac{2}{5}MR^2",
+          "opt_c": "\\frac{1}{2}MR^2",
+          "opt_d": "MR^2",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{For a solid sphere about any diameter, } I = \\frac{2}{5}MR^2.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "7. Gravitation",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "content": "# 7. Gravitation\n\n## Kepler's Laws & Newton's Law\n- **Universal Law:** $F = G\\frac{m_1 m_2}{r^2}$ where $G = 6.67 \\times 10^{-11}\\text{ N m}^2\\text{ kg}^{-2}$.\n- **Kepler's Third Law:** $T^2 \\propto a^3$.\n\n## Acceleration Due to Gravity & Satellites\n- **At height $h$:** $g(h) \\approx g\\left(1 - \\frac{2h}{R_E}\\right)$; **At depth $d$:** $g(d) = g\\left(1 - \\frac{d}{R_E}\\right)$.\n- **Escape Speed:** $v_e = \\sqrt{\\frac{2GM}{R_E}} = \\sqrt{2gR_E} \\approx 11.2\\text{ km/s}$.\n- **Orbital Speed (near surface):** $v_o = \\sqrt{\\frac{GM}{R_E}} = \\frac{v_e}{\\sqrt{2}}$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Escape speed from the surface of Earth of mass } M \\text{ and radius } R_E \\text{ is:}",
+          "opt_a": "\\sqrt{\\frac{GM}{R_E}}",
+          "opt_b": "\\sqrt{\\frac{2GM}{R_E}}",
+          "opt_c": "\\frac{2GM}{R_E^2}",
+          "opt_d": "\\sqrt{gR_E}",
+          "correct_idx": 1,
+          "explanation_tex": "\\frac{1}{2}mv_e^2 = \\frac{GMm}{R_E} \\implies v_e = \\sqrt{\\frac{2GM}{R_E}}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "8. Mechanical Properties of Solids",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 8. Mechanical Properties of Solids\n\n## Stress, Strain & Hooke's Law\n- **Hooke's Law:** Within elastic limit, $\\text{Stress} \\propto \\text{Strain}$.\n- **Young's Modulus:** $Y = \\frac{F/A}{\\Delta L/L}$; **Bulk Modulus:** $B = -\\frac{\\Delta P}{\\Delta V/V}$; **Shear Modulus:** $G = \\frac{F/A}{\\Delta x/L}$.\n- **Elastic Potential Energy Density:** $u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\frac{1}{2}Y\\epsilon^2$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Elastic potential energy stored per unit volume in a stretched wire is:}",
+          "opt_a": "\\sigma\\epsilon",
+          "opt_b": "\\frac{1}{2}\\sigma\\epsilon",
+          "opt_c": "\\frac{1}{2}\\frac{\\sigma}{\\epsilon}",
+          "opt_d": "2\\sigma\\epsilon",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Energy density } u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\frac{1}{2}\\sigma\\epsilon.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "9. Mechanical Properties of Fluids",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "content": "# 9. Mechanical Properties of Fluids\n\n## Fluid Statics & Dynamics\n- **Gauge Pressure:** $P - P_a = \\rho g h$.\n- **Equation of Continuity:** $A_1 v_1 = A_2 v_2$ (for incompressible fluids).\n- **Bernoulli's Principle:** $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$.\n\n## Viscosity & Surface Tension\n- **Stokes' Law:** $F = 6\\pi\\eta a v$.\n- **Excess Pressure:** Liquid drop $P_i - P_o = \\frac{2S}{r}$; Soap bubble $P_i - P_o = \\frac{4S}{r}$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Excess pressure inside a spherical soap bubble of radius } r \\text{ and surface tension } S \\text{ is:}",
+          "opt_a": "\\frac{S}{r}",
+          "opt_b": "\\frac{2S}{r}",
+          "opt_c": "\\frac{4S}{r}",
+          "opt_d": "\\frac{4S}{r^2}",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{A soap bubble has two free surfaces, so } \\Delta P = \\frac{4S}{r}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "10. Thermal Properties of Matter",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 10. Thermal Properties of Matter\n\n## Thermal Expansion & Calorimetry\n- **Temperature Conversion:** $\\frac{T_F - 32}{180} = \\frac{T_C}{100}$; $T_K = T_C + 273.15$.\n- **Expansion Coefficients:** $\\alpha_v = 3\\alpha_l$ and $\\alpha_A = 2\\alpha_l$.\n- **Heat Transfer:** $Q = mc\\Delta T$; Latent heat $Q = mL$.\n\n## Heat Transfer Modes\n- **Conduction:** $H = KA\\frac{T_C - T_D}{L}$.\n- **Wien's Displacement Law:** $\\lambda_m T = 2.9 \\times 10^{-3}\\text{ m K}$.\n- **Stefan-Boltzmann Law:** $H = A e \\sigma T^4$.",
+      "questions": [
+        {
+          "question_tex": "\\text{For an isotropic solid, volume expansion coefficient } \\alpha_v \\text{ and linear expansion coefficient } \\alpha_l \\text{ satisfy:}",
+          "opt_a": "\\alpha_v = \\alpha_l",
+          "opt_b": "\\alpha_v = 2\\alpha_l",
+          "opt_c": "\\alpha_v = 3\\alpha_l",
+          "opt_d": "\\alpha_v = \\alpha_l/3",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{Volume expands along all three orthogonal axes, giving } \\alpha_v = 3\\alpha_l.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "11. Thermodynamics",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "content": "# 11. Thermodynamics\n\n## Laws of Thermodynamics\n- **Zeroth Law:** Defines temperature and thermal equilibrium.\n- **First Law:** $\\Delta Q = \\Delta U + \\Delta W = \\Delta U + P\\Delta V$.\n- **Mayer's Relation (Ideal Gas):** $C_p - C_v = R$.\n\n## Thermodynamic Processes & Carnot Engine\n- **Isothermal ($T = \\text{const}$):** $W = \\mu RT \\ln(V_2/V_1)$.\n- **Adiabatic ($\\Delta Q = 0$):** $PV^\\gamma = \\text{const}$, $W = \\frac{\\mu R(T_1 - T_2)}{\\gamma - 1}$.\n- **Carnot Efficiency:** $\\eta = 1 - \\frac{T_2}{T_1}$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Efficiency } \\eta \\text{ of a Carnot engine operating between temperatures } T_1 \\text{ (source) and } T_2 \\text{ (sink) is:}",
+          "opt_a": "1 - \\frac{T_1}{T_2}",
+          "opt_b": "1 - \\frac{T_2}{T_1}",
+          "opt_c": "\\frac{T_2}{T_1}",
+          "opt_d": "1 + \\frac{T_2}{T_1}",
+          "correct_idx": 1,
+          "explanation_tex": "\\eta = 1 - \\frac{Q_2}{Q_1} = 1 - \\frac{T_2}{T_1}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "12. Kinetic Theory",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 12. Kinetic Theory\n\n## Ideal Gas & Kinetic Energy\n- **Ideal Gas Equation:** $PV = \\mu RT = N k_B T$.\n- **Kinetic Theory Pressure:** $P = \\frac{1}{3} n m \\overline{v^2}$.\n- **Average Translational KE per Molecule:** $E = \\frac{3}{2} k_B T$ (depends only on temperature).\n- **Equipartition of Energy:** Each degree of freedom contributes $\\frac{1}{2}k_B T$ per molecule.",
+      "questions": [
+        {
+          "question_tex": "\\text{Average translational kinetic energy per molecule of an ideal gas at temperature } T \\text{ is:}",
+          "opt_a": "\\frac{1}{2}k_B T",
+          "opt_b": "k_B T",
+          "opt_c": "\\frac{3}{2}k_B T",
+          "opt_d": "\\frac{5}{2}k_B T",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{With 3 translational degrees of freedom, } E = 3 \\times \\frac{1}{2}k_B T = \\frac{3}{2}k_B T.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "13. Oscillations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 13. Oscillations\n\n## Simple Harmonic Motion (SHM)\n- **Displacement:** $x(t) = A\\cos(\\omega t + \\phi)$.\n- **Velocity & Acceleration:** $v(t) = -\\omega A\\sin(\\omega t + \\phi)$; $a(t) = -\\omega^2 x(t)$.\n- **Total Energy:** $E = K + U = \\frac{1}{2}kA^2 = \\frac{1}{2}m\\omega^2 A^2$.\n- **Time Periods:** Spring-mass $T = 2\\pi\\sqrt{\\frac{m}{k}}$; Simple pendulum $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+      "questions": [
+        {
+          "question_tex": "\\text{Time period of a simple pendulum of length } L \\text{ for small oscillations is:}",
+          "opt_a": "2\\pi\\sqrt{\\frac{g}{L}}",
+          "opt_b": "2\\pi\\sqrt{\\frac{L}{g}}",
+          "opt_c": "\\frac{1}{2\\pi}\\sqrt{\\frac{L}{g}}",
+          "opt_d": "2\\pi\\frac{L}{g}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Restoring torque gives } \\omega = \\sqrt{g/L}, \\text{ so } T = 2\\pi\\sqrt{L/g}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "14. Waves",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 14. Waves\n\n## Progressive Waves & Speed\n- **Progressive Wave:** $y(x,t) = a\\sin(kx - \\omega t + \\phi)$ where $k = \\frac{2\\pi}{\\lambda}$, $\\omega = 2\\pi\\nu$, $v = \\nu\\lambda = \\frac{\\omega}{k}$.\n- **Speed on Stretched String:** $v = \\sqrt{\\frac{T}{\\mu}}$.\n- **Speed of Sound (Laplace):** $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$.\n\n## Superposition, Standing Waves & Beats\n- **Beats:** $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2|$.\n- **Open Organ Pipe:** $\\nu_n = \\frac{nv}{2L}$ (all harmonics); **Closed Pipe:** $\\nu_n = \\frac{(2n+1)v}{4L}$ (odd harmonics only).",
+      "questions": [
+        {
+          "question_tex": "\\text{Beat frequency heard when two sound waves of frequencies } \\nu_1 \\text{ and } \\nu_2 \\text{ interfere is:}",
+          "opt_a": "\\frac{\\nu_1 + \\nu_2}{2}",
+          "opt_b": "|\\nu_1 - \\nu_2|",
+          "opt_c": "\\nu_1 + \\nu_2",
+          "opt_d": "2|\\nu_1 - \\nu_2|",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Beat frequency equals the absolute difference between the two frequencies: } |\\nu_1 - \\nu_2|.",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}

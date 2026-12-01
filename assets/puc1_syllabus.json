@@ -1,0 +1,2305 @@
+{
+  "chapters": [
+    {
+      "subject": "Physics",
+      "name": "1. Units and Measurements",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 1. Units and Measurements\n\n## Syllabus Topics (PDF)\n- **1.1** Introduction\n- **1.2** The International System of Units (SI)\n- **1.3** Significant Figures\n- **1.4** Dimensions of Physical Quantities\n- **1.5** Dimensional Formulae and Dimensional Equations\n- **1.6** Dimensional Analysis and its Applications\n\n## Core Concepts\n- **SI Base Quantities (7):** Length (metre, $\\text{m}$), Mass (kilogram, $\\text{kg}$), Time (second, $\\text{s}$), Electric Current (ampere, $\\text{A}$), Thermodynamic Temperature (kelvin, $\\text{K}$), Amount of Substance (mole, $\\text{mol}$), Luminous Intensity (candela, $\\text{cd}$).\n- **Supplementary Units (Dimensionless):** Plane angle in radian ($d\\theta = ds/r$) and solid angle in steradian ($d\\Omega = dA/r^2$).\n- **Significant Figures Rules:**\n  - All non-zero digits and zeros between non-zero digits are significant.\n  - For a number $< 1$, leading zeros after the decimal point and before the first non-zero digit are **not** significant (e.g., $0.002308$ has 4 significant figures).\n  - Trailing zeros in a number with a decimal point are significant.\n  - **Addition/Subtraction:** Retain as many decimal places as the number with the least decimal places.\n  - **Multiplication/Division:** Retain as many significant figures as the original number with the least significant figures.\n\n## Dimensional Analysis\n- Dimensions of a quantity are powers of base quantities $[M^a L^b T^c]$.\n- **Principle of Homogeneity:** Only physical quantities with identical dimensions can be added, subtracted, or equated.\n- **Applications:** Checking dimensional consistency of equations and deducing relations among physical quantities.\n- **Limitations:** Cannot determine dimensionless constants, cannot handle trigonometric/exponential/logarithmic functions, and cannot distinguish quantities with identical dimensions (e.g., work and torque).",
+      "questions": [
+        {
+          "question_tex": "Which of the following is a dimensionless physical quantity?",
+          "opt_a": "Plane angle ($d\\theta = ds/r$)",
+          "opt_b": "Force ($F = ma$)",
+          "opt_c": "Impulse ($J = F\\Delta t$)",
+          "opt_d": "Stress ($\\sigma = F/A$)",
+          "correct_idx": 0,
+          "explanation_tex": "Plane angle $d\\theta = ds/r$ is a ratio of two lengths $[L]/[L]$, making it dimensionless with SI unit radian ($\\text{rad}$).",
+          "marks": 1
+        },
+        {
+          "question_tex": "How many significant figures are present in the measurement $0.002308\\text{ m}$?",
+          "opt_a": "7",
+          "opt_b": "6",
+          "opt_c": "4",
+          "opt_d": "3",
+          "correct_idx": 2,
+          "explanation_tex": "Leading zeros to the left of the first non-zero digit are not significant. The digits $2, 3, 0, 8$ give $4$ significant figures.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the dimensional formula of impulse ($J = F\\Delta t$)?",
+          "opt_a": "$[MLT^{-2}]$",
+          "opt_b": "$[MLT^{-1}]$",
+          "opt_c": "$[ML^2T^{-2}]$",
+          "opt_d": "$[ML^{-1}T^{-2}]$",
+          "correct_idx": 1,
+          "explanation_tex": "Impulse $J = F\\Delta t$ has dimensions $[MLT^{-2}][T] = [MLT^{-1}]$, identical to linear momentum.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "2. Motion in a Straight Line",
+      "valuation_marks": 6,
+      "est_hours": 7.5,
+      "content": "# 2. Motion in a Straight Line\n\n## Syllabus Topics (PDF)\n- **2.1** Introduction\n- **2.2** Instantaneous Velocity and Speed\n- **2.3** Acceleration\n- **2.4** Kinematic Equations for Uniformly Accelerated Motion\n\n## Key Definitions\n- **Average Velocity:** $\\bar{v} = \\frac{x_2 - x_1}{t_2 - t_1} = \\frac{\\Delta x}{\\Delta t}$ (vector; can be positive, negative, or zero).\n- **Average Speed:** $\\frac{\\text{Total path length}}{\\text{Total time interval}}$ (scalar; always $\\ge |\\bar{v}|$).\n- **Instantaneous Velocity:** $v = \\lim_{\\Delta t \\to 0} \\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$ (slope of the $x$-$t$ graph).\n- **Instantaneous Acceleration:** $a = \\lim_{\\Delta t \\to 0} \\frac{\\Delta v}{\\Delta t} = \\frac{dv}{dt} = \\frac{d^2x}{dt^2}$ (slope of the $v$-$t$ graph).\n\n## Kinematic Equations (Constant Acceleration $a$)\n1. $v = v_0 + at$\n2. $x = x_0 + v_0 t + \\frac{1}{2}at^2$\n3. $v^2 = v_0^2 + 2a(x - x_0)$\n- **Free Fall:** Take $a = -g \\approx -9.8\\text{ m s}^{-2}$ (upward positive). Stopping distance $d_s = \\frac{v_0^2}{2|a|}$.\n- **Graphical Interpretation:** Area under a $v$-$t$ curve over $[t_1, t_2]$ equals displacement $\\Delta x$.\n- **Galileo's Law of Odd Numbers:** Distances traversed during equal intervals of time by a body falling from rest stand in the ratio $1 : 3 : 5 : 7 : \\dots$",
+      "questions": [
+        {
+          "question_tex": "If the position of an object is $x = a + bt^2$ with $a = 8.5\\text{ m}$ and $b = 2.5\\text{ m s}^{-2}$, what is its instantaneous velocity at $t = 2.0\\text{ s}$?",
+          "opt_a": "$5.0\\text{ m s}^{-1}$",
+          "opt_b": "$10.0\\text{ m s}^{-1}$",
+          "opt_c": "$15.0\\text{ m s}^{-1}$",
+          "opt_d": "$18.5\\text{ m s}^{-1}$",
+          "correct_idx": 1,
+          "explanation_tex": "$v = \\frac{dx}{dt} = 2bt$. At $t = 2.0\\text{ s}$, $v = 2(2.5)(2.0) = 10.0\\text{ m s}^{-1}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What does the area under a velocity-time ($v$-$t$) graph between $t_1$ and $t_2$ represent?",
+          "opt_a": "Instantaneous acceleration",
+          "opt_b": "Average speed",
+          "opt_c": "Displacement",
+          "opt_d": "Rate of change of acceleration",
+          "correct_idx": 2,
+          "explanation_tex": "The signed area under the $v$-$t$ curve between $t_1$ and $t_2$ equals the displacement $\\Delta x = \\int_{t_1}^{t_2} v\\,dt$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "A ball is thrown vertically upwards with speed $v_0$. What is the maximum height reached?",
+          "opt_a": "$\\frac{v_0}{g}$",
+          "opt_b": "$\\frac{v_0^2}{2g}$",
+          "opt_c": "$\\frac{2v_0^2}{g}$",
+          "opt_d": "$\\frac{v_0^2}{g}$",
+          "correct_idx": 1,
+          "explanation_tex": "Using $v^2 = v_0^2 - 2gh$ with $v = 0$ at the peak gives $h = \\frac{v_0^2}{2g}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "3. Motion in a Plane",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "content": "# 3. Motion in a Plane\n\n## Syllabus Topics (PDF)\n- **3.1** Introduction & **3.2** Scalars and Vectors\n- **3.3** Multiplication of Vectors by Real Numbers\n- **3.4** Addition and Subtraction of Vectors (Graphical)\n- **3.5** Resolution of Vectors & **3.6** Analytical Vector Addition\n- **3.7** Motion in a Plane & **3.8** Constant Acceleration in a Plane\n- **3.9** Projectile Motion & **3.10** Uniform Circular Motion\n\n## Vector Algebra\n- **Resolution in 2D:** $\\mathbf{A} = A_x\\hat{i} + A_y\\hat{j}$, where $A_x = A\\cos\\theta$, $A_y = A\\sin\\theta$, $|\\mathbf{A}| = \\sqrt{A_x^2 + A_y^2}$.\n- **Law of Cosines (Resultant):** $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$.\n- **Direction of Resultant:** $\\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta}$.\n\n## Projectile Motion (Launch speed $v_0$, angle $\\theta_0$)\n- **Equation of Path (Parabola):** $y = (\\tan\\theta_0)x - \\frac{g}{2(v_0\\cos\\theta_0)^2}x^2$.\n- **Time of Maximum Height:** $t_m = \\frac{v_0\\sin\\theta_0}{g}$; **Time of Flight:** $T_f = \\frac{2v_0\\sin\\theta_0}{g}$.\n- **Maximum Height:** $h_m = \\frac{(v_0\\sin\\theta_0)^2}{2g}$.\n- **Horizontal Range:** $R = \\frac{v_0^2\\sin 2\\theta_0}{g}$ (maximum $R_{\\max} = \\frac{v_0^2}{g}$ at $\\theta_0 = 45^\\circ$).\n\n## Uniform Circular Motion\n- **Linear & Angular Speed:** $v = \\omega R$, $\\omega = \\frac{2\\pi}{T} = 2\\pi\\nu$.\n- **Centripetal Acceleration:** $a_c = \\frac{v^2}{R} = \\omega^2 R$, always directed towards the centre.",
+      "questions": [
+        {
+          "question_tex": "For a projectile launched at angle $\\theta_0$ with speed $v_0$, what is its maximum height $h_m$?",
+          "opt_a": "$\\frac{v_0^2 \\sin^2\\theta_0}{2g}$",
+          "opt_b": "$\\frac{v_0^2 \\sin 2\\theta_0}{g}$",
+          "opt_c": "$\\frac{2v_0 \\sin\\theta_0}{g}$",
+          "opt_d": "$\\frac{v_0^2 \\cos^2\\theta_0}{2g}$",
+          "correct_idx": 0,
+          "explanation_tex": "At maximum height $v_y = 0$, so $0 = (v_0\\sin\\theta_0)^2 - 2gh_m \\implies h_m = \\frac{v_0^2\\sin^2\\theta_0}{2g}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the magnitude of centripetal acceleration for a particle moving in a circle of radius $R$ with angular speed $\\omega$?",
+          "opt_a": "$\\omega R$",
+          "opt_b": "$\\omega^2 R$",
+          "opt_c": "$\\frac{\\omega}{R^2}$",
+          "opt_d": "$\\omega R^2$",
+          "correct_idx": 1,
+          "explanation_tex": "Since $v = \\omega R$, centripetal acceleration is $a_c = \\frac{v^2}{R} = \\omega^2 R$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "At what angle of projection $\\theta_0$ does a projectile achieve maximum horizontal range on level ground?",
+          "opt_a": "$30^\\circ$",
+          "opt_b": "$45^\\circ$",
+          "opt_c": "$60^\\circ$",
+          "opt_d": "$90^\\circ$",
+          "correct_idx": 1,
+          "explanation_tex": "Range $R = \\frac{v_0^2\\sin 2\\theta_0}{g}$ is maximum when $\\sin 2\\theta_0 = 1$, i.e., $2\\theta_0 = 90^\\circ \\implies \\theta_0 = 45^\\circ$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "4. Laws of Motion",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "content": "# 4. Laws of Motion\n\n## Syllabus Topics (PDF)\n- **4.1–4.3** Introduction, Aristotle's Fallacy, Law of Inertia\n- **4.4–4.6** Newton's First, Second, and Third Laws of Motion\n- **4.7** Conservation of Momentum & **4.8** Equilibrium of a Particle\n- **4.9** Common Forces in Mechanics (Friction, Spring, Tension)\n- **4.10** Circular Motion & **4.11** Solving Problems in Mechanics\n\n## Newton's Laws & Momentum\n- **First Law (Inertia):** Net external force $\\mathbf{F} = 0 \\iff \\mathbf{a} = 0$.\n- **Second Law:** $\\mathbf{F} = \\frac{d\\mathbf{p}}{dt} = m\\mathbf{a}$ (constant mass), where $\\mathbf{p} = m\\mathbf{v}$.\n- **Impulse:** $\\mathbf{J} = \\mathbf{F}\\Delta t = \\Delta\\mathbf{p}$.\n- **Third Law:** Action and reaction act on **different** bodies: $\\mathbf{F}_{AB} = -\\mathbf{F}_{BA}$.\n- **Conservation of Momentum:** For an isolated system ($\\mathbf{F}_{\\text{ext}} = 0$), total momentum $\\sum \\mathbf{p}_i$ is conserved.\n\n## Friction & Circular Motion\n- **Static Friction:** $f_s \\le \\mu_s N$ (self-adjusting up to limiting value $(f_s)_{\\max} = \\mu_s N$).\n- **Kinetic Friction:** $f_k = \\mu_k N$ (typically $\\mu_k < \\mu_s$).\n- **Level Circular Road:** $v_{\\max} = \\sqrt{\\mu_s R g}$.\n- **Banked Circular Road (angle $\\theta$):**\n  - Optimum speed (no friction needed): $v_0 = \\sqrt{Rg\\tan\\theta}$.\n  - Maximum speed with friction: $v_{\\max} = \\sqrt{Rg\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}}$.",
+      "questions": [
+        {
+          "question_tex": "What is the maximum permissible speed $v_{\\max}$ of a car on a level circular road of radius $R$ with static friction coefficient $\\mu_s$?",
+          "opt_a": "$\\sqrt{\\frac{\\mu_s g}{R}}$",
+          "opt_b": "$\\sqrt{\\mu_s R g}$",
+          "opt_c": "$\\mu_s R g$",
+          "opt_d": "$\\sqrt{R g \\tan\\theta}$",
+          "correct_idx": 1,
+          "explanation_tex": "Static friction provides the centripetal force: $\\frac{mv^2}{R} \\le \\mu_s mg \\implies v_{\\max} = \\sqrt{\\mu_s R g}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the optimum speed $v_0$ on a banked road of radius $R$ and banking angle $\\theta$ to avoid wear and tear of tyres (zero friction)?",
+          "opt_a": "$\\sqrt{Rg\\sin\\theta}$",
+          "opt_b": "$\\sqrt{Rg\\cos\\theta}$",
+          "opt_c": "$\\sqrt{Rg\\tan\\theta}$",
+          "opt_d": "$\\sqrt{\\frac{Rg}{\\tan\\theta}}$",
+          "correct_idx": 2,
+          "explanation_tex": "With zero friction, $N\\sin\\theta = \\frac{mv_0^2}{R}$ and $N\\cos\\theta = mg$, dividing gives $\\tan\\theta = \\frac{v_0^2}{Rg} \\implies v_0 = \\sqrt{Rg\\tan\\theta}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Impulse delivered by a force is always equal to:",
+          "opt_a": "Rate of change of momentum",
+          "opt_b": "Change in linear momentum",
+          "opt_c": "Change in kinetic energy",
+          "opt_d": "Work done per unit time",
+          "correct_idx": 1,
+          "explanation_tex": "By Newton's second law, $\\mathbf{J} = \\int \\mathbf{F}\\,dt = \\Delta\\mathbf{p}$ (change in linear momentum).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "5. Work, Energy and Power",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "content": "# 5. Work, Energy and Power\n\n## Syllabus Topics (PDF)\n- **5.1–5.4** Introduction, Work-Energy Theorem, Work, Kinetic Energy\n- **5.5–5.6** Work Done by a Variable Force & Work-Energy Theorem\n- **5.7–5.8** Concept of Potential Energy & Conservation of Mechanical Energy\n- **5.9** Potential Energy of a Spring\n- **5.10** Power & **5.11** Collisions\n\n## Key Formulas & Principles\n- **Work (Constant Force):** $W = \\mathbf{F}\\cdot\\mathbf{d} = Fd\\cos\\theta$; **Variable Force:** $W = \\int_{x_i}^{x_f} F(x)\\,dx$.\n- **Kinetic Energy:** $K = \\frac{1}{2}mv^2 = \\frac{p^2}{2m}$.\n- **Work-Energy Theorem:** $\\Delta K = K_f - K_i = W_{\\text{net}}$.\n- **Conservative Force & Potential Energy:** $F(x) = -\\frac{dV}{dx}$; total mechanical energy $E = K + V = \\text{constant}$.\n- **Spring Force & Potential Energy:** $F_s = -kx$, $V(x) = \\frac{1}{2}kx^2$.\n- **Power:** $P_{\\text{av}} = \\frac{W}{t}$, instantaneous $P = \\frac{dW}{dt} = \\mathbf{F}\\cdot\\mathbf{v}$. ($1\\text{ hp} = 746\\text{ W}$, $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$).\n\n## Collisions\n- **Momentum** is conserved in all isolated collisions.\n- **Elastic Collision:** Kinetic energy is also conserved. In 1D head-on collision with $m_2$ at rest: $v_{1f} = \\frac{m_1 - m_2}{m_1 + m_2}v_{1i}$ and $v_{2f} = \\frac{2m_1}{m_1 + m_2}v_{1i}$.\n- **Completely Inelastic Collision:** Bodies stick together after collision; maximum kinetic energy loss $\\Delta K = \\frac{1}{2}\\frac{m_1 m_2}{m_1 + m_2}v_{1i}^2$.",
+      "questions": [
+        {
+          "question_tex": "In a 1D head-on elastic collision between two equal masses ($m_1 = m_2$) where $m_2$ is initially at rest, what is the final velocity $v_{1f}$ of $m_1$?",
+          "opt_a": "$v_{1i}$",
+          "opt_b": "$-v_{1i}$",
+          "opt_c": "$0$",
+          "opt_d": "$\\frac{v_{1i}}{2}$",
+          "correct_idx": 2,
+          "explanation_tex": "$v_{1f} = \\frac{m_1 - m_2}{m_1 + m_2}v_{1i}$. When $m_1 = m_2$, $v_{1f} = 0$ and the bodies exchange velocities.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How much energy in joules is equivalent to $1\\text{ kWh}$?",
+          "opt_a": "$3.6 \\times 10^3\\text{ J}$",
+          "opt_b": "$3.6 \\times 10^5\\text{ J}$",
+          "opt_c": "$3.6 \\times 10^6\\text{ J}$",
+          "opt_d": "$746\\text{ J}$",
+          "correct_idx": 2,
+          "explanation_tex": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "A spring of force constant $k$ is stretched by extension $x$. The elastic potential energy stored in the spring is:",
+          "opt_a": "$kx$",
+          "opt_b": "$\\frac{1}{2}kx$",
+          "opt_c": "$\\frac{1}{2}kx^2$",
+          "opt_d": "$kx^2$",
+          "correct_idx": 2,
+          "explanation_tex": "Work done against the restoring force $F = -kx$ is $V(x) = \\int_0^x kx\\,dx = \\frac{1}{2}kx^2$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "6. System of Particles and Rotational Motion",
+      "valuation_marks": 9,
+      "est_hours": 12.0,
+      "content": "# 6. System of Particles and Rotational Motion\n\n## Syllabus Topics (PDF)\n- **6.1–6.4** Centre of Mass, Motion of Centre of Mass, Linear Momentum of a System\n- **6.5–6.6** Vector Product & Relation between Linear and Angular Velocity\n- **6.7–6.8** Torque, Angular Momentum, Equilibrium of a Rigid Body\n- **6.9** Moment of Inertia\n- **6.10–6.12** Kinematics, Dynamics, and Angular Momentum about a Fixed Axis\n\n## Centre of Mass & Cross Product\n- **Centre of Mass:** $\\mathbf{R} = \\frac{\\sum m_i \\mathbf{r}_i}{M}$, and $M\\mathbf{A} = \\mathbf{F}_{\\text{ext}}$.\n- **Linear & Angular Velocity:** $\\mathbf{v} = \\boldsymbol{\\omega} \\times \\mathbf{r}$.\n- **Torque:** $\\boldsymbol{\\tau} = \\mathbf{r} \\times \\mathbf{F}$ (magnitude $\\tau = rF\\sin\\theta$).\n- **Angular Momentum:** $\\mathbf{L} = \\mathbf{r} \\times \\mathbf{p}$; $\\frac{d\\mathbf{L}}{dt} = \\boldsymbol{\\tau}_{\\text{ext}}$. If $\\boldsymbol{\\tau}_{\\text{ext}} = 0$, $\\mathbf{L}$ is conserved.\n- **Rigid Body Equilibrium:** Translational $\\sum \\mathbf{F}_i = 0$ and Rotational $\\sum \\boldsymbol{\\tau}_i = 0$.\n\n## Moment of Inertia ($I = \\sum m_i r_i^2 = Mk^2$)\n- Thin circular ring (about central $\\perp$ axis): $I = MR^2$; about diameter: $\\frac{1}{2}MR^2$.\n- Thin rod of length $L$ (about midpoint $\\perp$ rod): $I = \\frac{1}{12}ML^2$.\n- Circular disc (about central $\\perp$ axis): $I = \\frac{1}{2}MR^2$; Solid cylinder: $\\frac{1}{2}MR^2$.\n- Solid sphere (about diameter): $I = \\frac{2}{5}MR^2$; Hollow sphere: $\\frac{2}{3}MR^2$.\n- **Rotational Dynamics (Fixed Axis):** $\\tau = I\\alpha$, $L = I\\omega$, $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$, $P = \\tau\\omega$.",
+      "questions": [
+        {
+          "question_tex": "What is the moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about its diameter?",
+          "opt_a": "$\\frac{2}{3}MR^2$",
+          "opt_b": "$\\frac{2}{5}MR^2$",
+          "opt_c": "$\\frac{1}{2}MR^2$",
+          "opt_d": "$MR^2$",
+          "correct_idx": 1,
+          "explanation_tex": "For a uniform solid sphere about any diameter, $I = \\frac{2}{5}MR^2$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Angular momentum $\\mathbf{L}$ of a rigid body is conserved when:",
+          "opt_a": "Net external force is zero",
+          "opt_b": "Net external torque is zero",
+          "opt_c": "Linear velocity is constant",
+          "opt_d": "Moment of inertia is constant",
+          "correct_idx": 1,
+          "explanation_tex": "Since $\\frac{d\\mathbf{L}}{dt} = \\boldsymbol{\\tau}_{\\text{ext}}$, angular momentum $\\mathbf{L}$ remains constant whenever $\\boldsymbol{\\tau}_{\\text{ext}} = 0$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The rotational analogue of Newton's second law $F = ma$ for rotation about a fixed axis is:",
+          "opt_a": "$\\tau = I\\omega$",
+          "opt_b": "$\\tau = I\\alpha$",
+          "opt_c": "$L = I\\alpha$",
+          "opt_d": "$P = I\\alpha$",
+          "correct_idx": 1,
+          "explanation_tex": "Torque $\\tau$ replaces force, moment of inertia $I$ replaces mass, and angular acceleration $\\alpha$ replaces linear acceleration: $\\tau = I\\alpha$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "7. Gravitation",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "content": "# 7. Gravitation\n\n## Syllabus Topics (PDF)\n- **7.1–7.2** Introduction & Kepler's Laws\n- **7.3–7.4** Universal Law of Gravitation & Gravitational Constant $G$\n- **7.5–7.6** Acceleration Due to Gravity ($g$) & Variation Above/Below Earth's Surface\n- **7.7** Gravitational Potential Energy\n- **7.8** Escape Speed\n- **7.9–7.10** Earth Satellites & Energy of an Orbiting Satellite\n\n## Kepler's Laws & Newton's Gravitation\n1. **Law of Orbits:** Planets move in elliptical orbits with the Sun at one focus.\n2. **Law of Areas:** $\\frac{\\Delta A}{\\Delta t} = \\frac{L}{2m} = \\text{constant}$ (consequence of conservation of angular momentum).\n3. **Law of Periods:** $T^2 \\propto a^3$.\n- **Universal Law:** $F = G\\frac{m_1 m_2}{r^2}$ with $G = 6.67 \\times 10^{-11}\\text{ N m}^2\\text{ kg}^{-2}$.\n\n## Variation of $g$, Escape Speed & Satellites\n- **Surface:** $g = \\frac{GM_E}{R_E^2} \\approx 9.8\\text{ m s}^{-2}$.\n- **At height $h \\ll R_E$:** $g(h) \\approx g\\left(1 - \\frac{2h}{R_E}\\right)$.\n- **At depth $d$:** $g(d) = g\\left(1 - \\frac{d}{R_E}\\right)$ (zero at Earth's centre).\n- **Gravitational Potential Energy:** $U = -\\frac{GMm}{r}$.\n- **Escape Speed:** $v_e = \\sqrt{\\frac{2GM_E}{R_E}} = \\sqrt{2gR_E} \\approx 11.2\\text{ km s}^{-1}$.\n- **Orbital Speed (radius $R_E + h$):** $v_o = \\sqrt{\\frac{GM_E}{R_E + h}}$; near surface $v_o = \\frac{v_e}{\\sqrt{2}}$.\n- **Total Energy of Circular Satellite:** $E = K + U = \\frac{GM_E m}{2r} - \\frac{GM_E m}{r} = -\\frac{GM_E m}{2r}$.",
+      "questions": [
+        {
+          "question_tex": "What is the escape speed from the surface of Earth of mass $M_E$ and radius $R_E$?",
+          "opt_a": "$\\sqrt{\\frac{GM_E}{R_E}}$",
+          "opt_b": "$\\sqrt{\\frac{2GM_E}{R_E}}$",
+          "opt_c": "$\\frac{2GM_E}{R_E^2}$",
+          "opt_d": "$\\sqrt{gR_E}$",
+          "correct_idx": 1,
+          "explanation_tex": "Setting $\\frac{1}{2}mv_e^2 - \\frac{GM_E m}{R_E} = 0$ yields $v_e = \\sqrt{\\frac{2GM_E}{R_E}} \\approx 11.2\\text{ km s}^{-1}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How does acceleration due to gravity $g(d)$ vary at depth $d$ below Earth's surface (radius $R_E$)?",
+          "opt_a": "$g\\left(1 - \\frac{2d}{R_E}\\right)$",
+          "opt_b": "$g\\left(1 - \\frac{d}{R_E}\\right)$",
+          "opt_c": "$g\\left(1 + \\frac{d}{R_E}\\right)$",
+          "opt_d": "$\\frac{gR_E^2}{(R_E - d)^2}$",
+          "correct_idx": 1,
+          "explanation_tex": "Only the inner sphere of radius $R_E - d$ attracts the mass, giving $g(d) = g\\left(1 - \\frac{d}{R_E}\\right)$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "For a satellite of mass $m$ in a circular orbit of radius $r$ around Earth (mass $M_E$), its total mechanical energy $E$ is:",
+          "opt_a": "$+\\frac{GM_E m}{2r}$",
+          "opt_b": "$-\\frac{GM_E m}{r}$",
+          "opt_c": "$-\\frac{GM_E m}{2r}$",
+          "opt_d": "$0$",
+          "correct_idx": 2,
+          "explanation_tex": "$K = +\\frac{GM_E m}{2r}$ and $U = -\\frac{GM_E m}{r}$, so $E = K + U = -\\frac{GM_E m}{2r}$ (negative for a bound orbit).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "8. Mechanical Properties of Solids",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 8. Mechanical Properties of Solids\n\n## Syllabus Topics (PDF)\n- **8.1** Introduction & **8.2** Stress and Strain\n- **8.3** Hooke's Law & **8.4** Stress-Strain Curve\n- **8.5** Elastic Moduli (Young's, Shear, Bulk, Poisson's Ratio, Elastic Energy)\n- **8.6** Applications of Elastic Behaviour of Materials\n\n## Stress, Strain & Hooke's Law\n- **Stress:** Restoring force per unit area $\\sigma = \\frac{F}{A}$ (SI unit: $\\text{N m}^{-2}$ or $\\text{Pa}$).\n- **Strain:** Relative change in dimension (dimensionless): longitudinal $\\frac{\\Delta L}{L}$, shearing $\\frac{\\Delta x}{L} = \\tan\\theta$, volumetric $\\frac{\\Delta V}{V}$.\n- **Hooke's Law:** For small deformations, $\\text{Stress} \\propto \\text{Strain}$ ($\\text{Stress} = k \\times \\text{Strain}$).\n- **Stress-Strain Curve Key Points:** Proportional limit, Elastic limit (yield point), Ultimate tensile strength, Fracture point. Materials with large plastic region are **ductile**; small plastic region are **brittle**; substances like rubber/aorta are **elastomers**.\n\n## Elastic Moduli & Applications\n- **Young's Modulus:** $Y = \\frac{F/A}{\\Delta L/L}$ (solids only; steel has higher $Y$ than rubber).\n- **Shear Modulus (Rigidity):** $G = \\frac{F/A}{\\Delta x/L}$ (typically $G \\approx Y/3$).\n- **Bulk Modulus:** $B = -\\frac{\\Delta P}{\\Delta V/V}$; **Compressibility:** $k = \\frac{1}{B}$.\n- **Poisson's Ratio:** $\\nu = -\\frac{\\Delta d / d}{\\Delta L / L}$.\n- **Elastic Potential Energy Density:** $u = \\frac{1}{2}\\sigma\\epsilon = \\frac{1}{2}Y\\epsilon^2$.\n- **Beam Sagging:** $\\delta = \\frac{Wl^3}{4bd^3 Y}$ — I-shaped beams maximize depth $d$ while minimizing weight.",
+      "questions": [
+        {
+          "question_tex": "What is the elastic potential energy stored per unit volume in a stretched wire with stress $\\sigma$ and strain $\\epsilon$?",
+          "opt_a": "$\\sigma\\epsilon$",
+          "opt_b": "$\\frac{1}{2}\\sigma\\epsilon$",
+          "opt_c": "$\\frac{\\sigma}{2\\epsilon}$",
+          "opt_d": "$2\\sigma\\epsilon$",
+          "correct_idx": 1,
+          "explanation_tex": "Elastic energy per unit volume is the area under the linear stress-strain curve: $u = \\frac{1}{2}\\sigma\\epsilon = \\frac{1}{2}Y\\epsilon^2$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The SI unit of Young's modulus $Y$ is:",
+          "opt_a": "$\\text{N m}$",
+          "opt_b": "$\\text{N m}^{-1}$",
+          "opt_c": "$\\text{N m}^{-2}$ (or $\\text{Pa}$)",
+          "opt_d": "Dimensionless",
+          "correct_idx": 2,
+          "explanation_tex": "Since strain is dimensionless, Young's modulus $Y = \\text{stress}/\\text{strain}$ has the same unit as stress: $\\text{N m}^{-2}$ or $\\text{Pa}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The reciprocal of bulk modulus $B$ is called:",
+          "opt_a": "Poisson's ratio",
+          "opt_b": "Shear modulus",
+          "opt_c": "Compressibility",
+          "opt_d": "Elastic limit",
+          "correct_idx": 2,
+          "explanation_tex": "Compressibility is defined as $k = \\frac{1}{B} = -\\frac{1}{\\Delta P}\\frac{\\Delta V}{V}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "9. Mechanical Properties of Fluids",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "content": "# 9. Mechanical Properties of Fluids\n\n## Syllabus Topics (PDF)\n- **9.1** Introduction & **9.2** Pressure (Pascal's Law, Depth Variation, Hydraulic Machines)\n- **9.3** Streamline Flow (Equation of Continuity)\n- **9.4** Bernoulli's Principle & Applications (Torricelli's Law, Dynamic Lift)\n- **9.5** Viscosity (Stokes' Law, Terminal Velocity)\n- **9.6** Surface Tension (Surface Energy, Angle of Contact, Drops/Bubbles, Capillary Rise)\n\n## Fluid Statics & Dynamics\n- **Hydrostatic Pressure:** $P = P_a + \\rho g h$; Gauge pressure $= P - P_a = \\rho g h$.\n- **Pascal's Law (Hydraulic Lift):** $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.\n- **Equation of Continuity (Incompressible Flow):** $A_1 v_1 = A_2 v_2$.\n- **Bernoulli's Equation:** $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$.\n- **Torricelli's Law (Speed of Efflux):** $v = \\sqrt{2gh}$ (open tank).\n\n## Viscosity & Surface Tension\n- **Coefficient of Viscosity:** $\\eta = \\frac{F/A}{v/l}$ (SI unit: $\\text{Pa s}$ or $\\text{poiseuille}$; $1\\text{ poise} = 0.1\\text{ Pa s}$).\n- **Stokes' Law:** $F = 6\\pi\\eta a v$; **Terminal Velocity:** $v_t = \\frac{2a^2(\\rho - \\sigma)g}{9\\eta}$.\n- **Surface Tension ($S$):** Force per unit length / surface energy per unit area ($\\text{N m}^{-1}$).\n- **Excess Pressure:** Liquid drop $\\Delta P = \\frac{2S}{r}$; Soap bubble $\\Delta P = \\frac{4S}{r}$.\n- **Capillary Rise:** $h = \\frac{2S\\cos\\theta}{\\rho g a}$.",
+      "questions": [
+        {
+          "question_tex": "What is the excess pressure inside a spherical soap bubble of radius $r$ and surface tension $S$?",
+          "opt_a": "$\\frac{S}{r}$",
+          "opt_b": "$\\frac{2S}{r}$",
+          "opt_c": "$\\frac{4S}{r}$",
+          "opt_d": "$\\frac{4S}{r^2}$",
+          "correct_idx": 2,
+          "explanation_tex": "A soap bubble has two liquid-air interfaces (inner and outer), so excess pressure is $P_i - P_o = \\frac{4S}{r}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "According to Stokes' law, the viscous drag force on a sphere of radius $a$ moving with velocity $v$ in a fluid of viscosity $\\eta$ is:",
+          "opt_a": "$2\\pi\\eta a v$",
+          "opt_b": "$4\\pi\\eta a v$",
+          "opt_c": "$6\\pi\\eta a v$",
+          "opt_d": "$6\\pi\\eta a^2 v$",
+          "correct_idx": 2,
+          "explanation_tex": "Stokes' law gives the viscous retarding force as $F = 6\\pi\\eta a v$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Bernoulli's principle is a statement of conservation of:",
+          "opt_a": "Linear momentum",
+          "opt_b": "Angular momentum",
+          "opt_c": "Mass",
+          "opt_d": "Mechanical energy per unit volume",
+          "correct_idx": 3,
+          "explanation_tex": "Bernoulli's equation $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$ expresses conservation of energy per unit volume for steady, incompressible, non-viscous flow.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "10. Thermal Properties of Matter",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 10. Thermal Properties of Matter\n\n## Syllabus Topics (PDF)\n- **10.1–10.4** Temperature & Heat, Measurement of Temperature, Ideal-Gas Equation & Absolute Temperature\n- **10.5** Thermal Expansion (Linear, Area, Volume, Anomalous Expansion of Water)\n- **10.6–10.7** Specific Heat Capacity & Calorimetry\n- **10.8** Change of State (Latent Heat, Regelation)\n- **10.9** Heat Transfer (Conduction, Convection, Radiation)\n- **10.10** Newton's Law of Cooling\n\n## Temperature & Thermal Expansion\n- **Scale Conversions:** $\\frac{t_F - 32}{180} = \\frac{t_C}{100}$ and $T = t_C + 273.15$ (Absolute zero $= -273.15^\\circ\\text{C}$).\n- **Linear, Area & Volume Expansion:** $\\frac{\\Delta l}{l} = \\alpha_l \\Delta T$, $\\frac{\\Delta A}{A} = 2\\alpha_l \\Delta T$, $\\frac{\\Delta V}{V} = \\alpha_v \\Delta T$ with $\\alpha_v = 3\\alpha_l$ for isotropic solids.\n- **Water Anomaly:** Water contracts from $0^\\circ\\text{C}$ to $4^\\circ\\text{C}$ and has maximum density at $4^\\circ\\text{C}$.\n\n## Calorimetry, Change of State & Heat Transfer\n- **Heat & Latent Heat:** $Q = ms\\Delta T = \\mu C\\Delta T$; Phase change $Q = mL$ (fusion $L_f$, vaporisation $L_v$).\n- **Thermal Conduction:** Steady-state heat current $H = KA\\frac{T_C - T_D}{L}$.\n- **Radiation Laws:**\n  - **Wien's Displacement Law:** $\\lambda_m T = 2.9 \\times 10^{-3}\\text{ m K}$.\n  - **Stefan-Boltzmann Law:** $H = A e \\sigma T^4$ ($\\sigma = 5.67 \\times 10^{-8}\\text{ W m}^{-2}\\text{ K}^{-4}$).\n- **Newton's Law of Cooling:** $-\\frac{dQ}{dt} = k(T_2 - T_1)$ for small temperature difference.",
+      "questions": [
+        {
+          "question_tex": "For an isotropic solid, how are volume expansion coefficient $\\alpha_v$ and linear expansion coefficient $\\alpha_l$ related?",
+          "opt_a": "$\\alpha_v = \\alpha_l$",
+          "opt_b": "$\\alpha_v = 2\\alpha_l$",
+          "opt_c": "$\\alpha_v = 3\\alpha_l$",
+          "opt_d": "$\\alpha_v = \\alpha_l / 3$",
+          "correct_idx": 2,
+          "explanation_tex": "An isotropic solid expands equally along all three mutually perpendicular axes, giving $\\alpha_v = 3\\alpha_l$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "At what temperature does pure water attain its maximum density?",
+          "opt_a": "$0^\\circ\\text{C}$",
+          "opt_b": "$4^\\circ\\text{C}$",
+          "opt_c": "$10^\\circ\\text{C}$",
+          "opt_d": "$100^\\circ\\text{C}$",
+          "correct_idx": 1,
+          "explanation_tex": "Due to anomalous thermal expansion, water contracts on heating from $0^\\circ\\text{C}$ to $4^\\circ\\text{C}$, reaching maximum density at $4^\\circ\\text{C}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "According to Stefan-Boltzmann law, the radiant energy emitted per second by a blackbody at absolute temperature $T$ is proportional to:",
+          "opt_a": "$T$",
+          "opt_b": "$T^2$",
+          "opt_c": "$T^3$",
+          "opt_d": "$T^4$",
+          "correct_idx": 3,
+          "explanation_tex": "Stefan-Boltzmann law states $H = A\\sigma T^4$ for a perfect blackbody ($e = 1$).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "11. Thermodynamics",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "content": "# 11. Thermodynamics\n\n## Syllabus Topics (PDF)\n- **11.1–11.3** Thermal Equilibrium & Zeroth Law of Thermodynamics\n- **11.4–11.5** Heat, Internal Energy, Work & First Law of Thermodynamics\n- **11.6–11.7** Specific Heat Capacity (Mayer's Relation) & State Variables\n- **11.8** Thermodynamic Processes (Isothermal, Adiabatic, Isochoric, Isobaric, Cyclic)\n- **11.9–11.11** Second Law of Thermodynamics, Reversible/Irreversible Processes & Carnot Engine\n\n## Laws & Relations\n- **Zeroth Law:** Defines temperature; thermal equilibrium is transitive.\n- **First Law:** $\\Delta Q = \\Delta U + \\Delta W = \\Delta U + P\\Delta V$ (conservation of energy; $U$ is a state variable while $Q, W$ are path-dependent).\n- **Mayer's Relation (Ideal Gas):** $C_p - C_v = R$, and $\\gamma = C_p / C_v$.\n\n## Processes & Carnot Engine\n- **Isothermal ($T = \\text{const}$, $\\Delta U = 0$):** $PV = \\text{const}$, $W = \\mu RT \\ln\\left(\\frac{V_2}{V_1}\\right)$.\n- **Adiabatic ($\\Delta Q = 0$):** $PV^\\gamma = \\text{const}$, $TV^{\\gamma-1} = \\text{const}$, $W = \\frac{\\mu R(T_1 - T_2)}{\\gamma - 1}$.\n- **Isochoric ($\\Delta V = 0$):** $W = 0$, $\\Delta Q = \\Delta U = \\mu C_v \\Delta T$.\n- **Isobaric ($P = \\text{const}$):** $W = P(V_2 - V_1) = \\mu R\\Delta T$.\n- **Second Law:** Kelvin-Planck (no engine has $100\\%$ efficiency) & Clausius (heat cannot spontaneously flow from cold to hot).\n- **Carnot Engine Efficiency:** $\\eta = 1 - \\frac{Q_2}{Q_1} = 1 - \\frac{T_2}{T_1}$ (maximum possible efficiency between $T_1$ and $T_2$).",
+      "questions": [
+        {
+          "question_tex": "What is the efficiency $\\eta$ of a Carnot engine operating between a hot reservoir at $T_1$ and cold reservoir at $T_2$?",
+          "opt_a": "$1 - \\frac{T_1}{T_2}$",
+          "opt_b": "$1 - \\frac{T_2}{T_1}$",
+          "opt_c": "$\\frac{T_2}{T_1}$",
+          "opt_d": "$1 + \\frac{T_2}{T_1}$",
+          "correct_idx": 1,
+          "explanation_tex": "For a reversible Carnot cycle, $\\frac{Q_2}{Q_1} = \\frac{T_2}{T_1}$, giving $\\eta = 1 - \\frac{T_2}{T_1}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "For an ideal gas, Mayer's relation between molar specific heats $C_p$ and $C_v$ is:",
+          "opt_a": "$C_p + C_v = R$",
+          "opt_b": "$C_p - C_v = R$",
+          "opt_c": "$C_v - C_p = R$",
+          "opt_d": "$C_p / C_v = R$",
+          "correct_idx": 1,
+          "explanation_tex": "At constant pressure, extra heat is needed for expansion work $R\\Delta T$, yielding $C_p - C_v = R$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In an isothermal expansion of an ideal gas, which quantity remains zero?",
+          "opt_a": "Work done ($\\Delta W$)",
+          "opt_b": "Heat absorbed ($\\Delta Q$)",
+          "opt_c": "Change in internal energy ($\\Delta U$)",
+          "opt_d": "Change in volume ($\\Delta V$)",
+          "correct_idx": 2,
+          "explanation_tex": "Internal energy of an ideal gas depends only on temperature $T$. Since $T$ is constant, $\\Delta U = 0$ and $\\Delta Q = \\Delta W$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "12. Kinetic Theory",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 12. Kinetic Theory\n\n## Syllabus Topics (PDF)\n- **12.1–12.2** Introduction & Molecular Nature of Matter\n- **12.3** Behaviour of Gases (Ideal Gas Equation, Dalton's Law)\n- **12.4** Kinetic Theory of an Ideal Gas (Pressure & Kinetic Interpretation of Temperature)\n- **12.5** Law of Equipartition of Energy\n- **12.6** Specific Heat Capacity (Monatomic, Diatomic, Polyatomic Gases & Solids)\n- **12.7** Mean Free Path\n\n## Key Equations\n- **Ideal Gas Equation:** $PV = \\mu RT = N k_B T$, where $k_B = \\frac{R}{N_A} = 1.38 \\times 10^{-23}\\text{ J K}^{-1}$.\n- **Pressure of Ideal Gas:** $P = \\frac{1}{3} n m \\overline{v^2} = \\frac{1}{3}\\rho v_{\\text{rms}}^2$.\n- **RMS Speed:** $v_{\\text{rms}} = \\sqrt{\\frac{3k_B T}{m}} = \\sqrt{\\frac{3RT}{M}}$.\n- **Kinetic Interpretation of Temperature:** Average translational KE per molecule $E = \\frac{3}{2} k_B T$ (independent of gas identity or pressure).\n\n## Equipartition, Specific Heats & Mean Free Path\n- **Equipartition Theorem:** Each quadratic degree of freedom ($f$) contributes $\\frac{1}{2}k_B T$ per molecule (or $\\frac{1}{2}RT$ per mole).\n- **Monatomic ($f=3$):** $C_v = \\frac{3}{2}R$, $C_p = \\frac{5}{2}R$, $\\gamma = \\frac{5}{3}$.\n- **Rigid Diatomic ($f=5$):** $C_v = \\frac{5}{2}R$, $C_p = \\frac{7}{2}R$, $\\gamma = \\frac{7}{5}$.\n- **Solids (Dulong-Petit Law):** $f = 6$ (3 vibrational modes) $\\implies C = 3R$.\n- **Mean Free Path:** $l = \\frac{1}{\\sqrt{2}\\,n\\pi d^2}$.",
+      "questions": [
+        {
+          "question_tex": "What is the average translational kinetic energy per molecule of an ideal gas at absolute temperature $T$?",
+          "opt_a": "$\\frac{1}{2}k_B T$",
+          "opt_b": "$k_B T$",
+          "opt_c": "$\\frac{3}{2}k_B T$",
+          "opt_d": "$\\frac{5}{2}k_B T$",
+          "correct_idx": 2,
+          "explanation_tex": "With $3$ translational degrees of freedom, equipartition gives $E = 3 \\times \\frac{1}{2}k_B T = \\frac{3}{2}k_B T$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the ratio of specific heats $\\gamma = C_p / C_v$ for a monatomic ideal gas?",
+          "opt_a": "$\\frac{4}{3}$",
+          "opt_b": "$\\frac{7}{5}$",
+          "opt_c": "$\\frac{5}{3}$",
+          "opt_d": "$\\frac{9}{7}$",
+          "correct_idx": 2,
+          "explanation_tex": "For a monatomic gas ($f=3$), $C_v = \\frac{3}{2}R$ and $C_p = \\frac{5}{2}R$, so $\\gamma = \\frac{5}{3}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The mean free path $l$ of gas molecules of diameter $d$ and number density $n$ is given by:",
+          "opt_a": "$\\frac{1}{n\\pi d^2}$",
+          "opt_b": "$\\frac{1}{\\sqrt{2}\\,n\\pi d^2}$",
+          "opt_c": "$\\sqrt{2}\\,n\\pi d^2$",
+          "opt_d": "$\\frac{1}{2n\\pi d}$",
+          "correct_idx": 1,
+          "explanation_tex": "Accounting for relative speeds of colliding molecules gives $l = \\frac{1}{\\sqrt{2}\\,n\\pi d^2}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "13. Oscillations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 13. Oscillations\n\n## Syllabus Topics (PDF)\n- **13.1–13.2** Periodic and Oscillatory Motions (Period, Frequency, Displacement)\n- **13.3–13.4** Simple Harmonic Motion (SHM) & Uniform Circular Motion\n- **13.5** Velocity and Acceleration in SHM\n- **13.6** Force Law for SHM\n- **13.7** Energy in SHM\n- **13.8** The Simple Pendulum\n\n## Kinematics & Force Law of SHM\n- **Displacement:** $x(t) = A\\cos(\\omega t + \\phi)$, where $\\omega = \\frac{2\\pi}{T} = 2\\pi\\nu$.\n- **Velocity:** $v(t) = -\\omega A\\sin(\\omega t + \\phi) = \\pm\\omega\\sqrt{A^2 - x^2}$ (maximum $v_{\\max} = \\omega A$ at $x = 0$).\n- **Acceleration:** $a(t) = -\\omega^2 A\\cos(\\omega t + \\phi) = -\\omega^2 x(t)$ (maximum $a_{\\max} = \\omega^2 A$ at $x = \\pm A$).\n- **Force Law:** $F = -kx$ with $k = m\\omega^2$.\n\n## Energy & Time Periods\n- **Kinetic Energy:** $K = \\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}m\\omega^2 A^2 \\sin^2(\\omega t + \\phi)$.\n- **Potential Energy:** $U = \\frac{1}{2}kx^2 = \\frac{1}{2}m\\omega^2 A^2 \\cos^2(\\omega t + \\phi)$.\n- **Total Mechanical Energy:** $E = K + U = \\frac{1}{2}kA^2 = \\frac{1}{2}m\\omega^2 A^2$ (constant; $K$ and $U$ oscillate with frequency $2\\nu$).\n- **Spring-Mass System:** $T = 2\\pi\\sqrt{\\frac{m}{k}}$.\n- **Simple Pendulum (small angle):** $T = 2\\pi\\sqrt{\\frac{L}{g}}$ (independent of bob mass and small amplitude).",
+      "questions": [
+        {
+          "question_tex": "What is the time period of a simple pendulum of length $L$ for small oscillations?",
+          "opt_a": "$2\\pi\\sqrt{\\frac{g}{L}}$",
+          "opt_b": "$2\\pi\\sqrt{\\frac{L}{g}}$",
+          "opt_c": "$\\frac{1}{2\\pi}\\sqrt{\\frac{L}{g}}$",
+          "opt_d": "$2\\pi\\frac{L}{g}$",
+          "correct_idx": 1,
+          "explanation_tex": "Restoring torque $\\tau \\approx -mgL\\theta$ gives $\\omega = \\sqrt{g/L}$, hence $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In SHM with amplitude $A$ and angular frequency $\\omega$, what is the maximum speed of the particle?",
+          "opt_a": "$\\omega^2 A$",
+          "opt_b": "$\\omega A$",
+          "opt_c": "$\\frac{A}{\\omega}$",
+          "opt_d": "$\\frac{1}{2}\\omega A$",
+          "correct_idx": 1,
+          "explanation_tex": "Since $v = \\pm\\omega\\sqrt{A^2 - x^2}$, speed is maximum at the mean position $x = 0$, giving $v_{\\max} = \\omega A$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If a particle executes SHM with frequency $\\nu$, what is the frequency with which its kinetic energy oscillates?",
+          "opt_a": "$\\nu / 2$",
+          "opt_b": "$\\nu$",
+          "opt_c": "$2\\nu$",
+          "opt_d": "$4\\nu$",
+          "correct_idx": 2,
+          "explanation_tex": "$K \\propto \\sin^2(\\omega t) = \\frac{1 - \\cos(2\\omega t)}{2}$, so kinetic energy oscillates at frequency $2\\nu$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "14. Waves",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 14. Waves\n\n## Syllabus Topics (PDF)\n- **14.1–14.2** Introduction, Transverse and Longitudinal Waves\n- **14.3** Displacement Relation in a Progressive Wave\n- **14.4** Speed of a Travelling Wave (String & Sound with Laplace Correction)\n- **14.5** Principle of Superposition of Waves\n- **14.6** Reflection of Waves (Standing Waves & Normal Modes in Strings and Pipes)\n- **14.7** Beats\n\n## Progressive Waves & Wave Speed\n- **Travelling Wave (+x direction):** $y(x,t) = a\\sin(kx - \\omega t + \\phi)$, where $k = \\frac{2\\pi}{\\lambda}$ (angular wave number), $\\omega = 2\\pi\\nu$, and wave speed $v = \\frac{\\omega}{k} = \\nu\\lambda$.\n- **Transverse Wave on Stretched String:** $v = \\sqrt{\\frac{T}{\\mu}}$ ($T$ = tension, $\\mu$ = mass per unit length).\n- **Longitudinal Wave (Sound):**\n  - Solid bar: $v = \\sqrt{Y/\\rho}$; Fluid: $v = \\sqrt{B/\\rho}$.\n  - **Laplace Correction (Adiabatic in Gases):** $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$ ($\\approx 331\\text{ m s}^{-1}$ in air at STP).\n\n## Standing Waves, Normal Modes & Beats\n- **Standing Wave:** $y(x,t) = [2a\\sin(kx)]\\cos(\\omega t)$; distance between consecutive nodes or antinodes is $\\frac{\\lambda}{2}$.\n- **Stretched String (fixed ends) & Open Organ Pipe:** $\\nu_n = \\frac{nv}{2L}$ ($n = 1, 2, 3, \\dots$; all harmonics).\n- **Closed Organ Pipe (one end closed):** $\\nu_n = \\frac{(2n - 1)v}{4L}$ (odd harmonics only: $1 : 3 : 5 : \\dots$).\n- **Beats:** $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2|$.",
+      "questions": [
+        {
+          "question_tex": "What is the beat frequency heard when two sound waves of frequencies $\\nu_1$ and $\\nu_2$ interfere?",
+          "opt_a": "$\\frac{\\nu_1 + \\nu_2}{2}$",
+          "opt_b": "$|\\nu_1 - \\nu_2|$",
+          "opt_c": "$\\nu_1 + \\nu_2$",
+          "opt_d": "$2|\\nu_1 - \\nu_2|$",
+          "correct_idx": 1,
+          "explanation_tex": "Superposition of two nearly equal frequencies produces amplitude modulation at beat frequency $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2|$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "According to Laplace's correction, the speed of sound in an ideal gas of pressure $P$, density $\\rho$, and adiabatic index $\\gamma$ is:",
+          "opt_a": "$\\sqrt{\\frac{P}{\\rho}}$",
+          "opt_b": "$\\sqrt{\\frac{\\gamma P}{\\rho}}$",
+          "opt_c": "$\\sqrt{\\frac{\\rho}{\\gamma P}}$",
+          "opt_d": "$\\frac{\\gamma P}{\\rho}$",
+          "correct_idx": 1,
+          "explanation_tex": "Sound propagation in gases is adiabatic ($B_{\\text{ad}} = \\gamma P$), giving $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In a pipe closed at one end of length $L$, the ratio of frequencies of successive normal modes (harmonics) is:",
+          "opt_a": "$1 : 2 : 3 : 4$",
+          "opt_b": "$1 : 3 : 5 : 7$",
+          "opt_c": "$2 : 4 : 6 : 8$",
+          "opt_d": "$1 : 4 : 9 : 16$",
+          "correct_idx": 1,
+          "explanation_tex": "A closed pipe has a node at the closed end and antinode at the open end, supporting only odd harmonics $\\nu = \\frac{(2n-1)v}{4L}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "1. Some Basic Concepts of Chemistry",
+      "valuation_marks": 8,
+      "est_hours": 8.0,
+      "content": "# 1. Some Basic Concepts of Chemistry\n\n## Syllabus Topics (PDF — Unit 1)\n- **1.1–1.2** Importance of Chemistry & Nature of Matter\n- **1.3–1.4** Properties of Matter, SI Measurement & Uncertainty (Significant Figures)\n- **1.5–1.6** Laws of Chemical Combinations & Dalton's Atomic Theory\n- **1.7–1.8** Atomic/Molecular Masses, Mole Concept & Molar Masses\n- **1.9–1.10** Percentage Composition, Empirical/Molecular Formula & Stoichiometry\n\n## Laws of Chemical Combination\n1. **Law of Conservation of Mass (Lavoisier):** Matter is neither created nor destroyed in a chemical reaction.\n2. **Law of Definite Proportions (Proust):** A given compound always contains the same elements in the exact same proportion by weight.\n3. **Law of Multiple Proportions (Dalton):** When two elements form more than one compound, masses of one element combining with a fixed mass of the other bear simple whole-number ratios.\n4. **Gay-Lussac's Law of Gaseous Volumes** & **Avogadro's Law:** Equal volumes of gases at the same $T$ and $P$ contain equal numbers of molecules.\n\n## Mole Concept & Concentration Terms\n- **Avogadro Constant:** $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$; $n = \\frac{\\text{Mass}}{\\text{Molar mass}} = \\frac{N}{N_A}$.\n- **Mass Percent of Element:** $\\frac{\\text{Mass of element in 1 mol compound}}{\\text{Molar mass of compound}} \\times 100$.\n- **Molecular Formula:** $n \\times (\\text{Empirical Formula})$, where $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$.\n- **Limiting Reagent:** Reactant consumed completely first, limiting the amount of product formed.\n- **Molarity ($M$):** $\\frac{\\text{Moles of solute}}{\\text{Volume of solution in L}}$ (temperature dependent); Dilution: $M_1 V_1 = M_2 V_2$.\n- **Molality ($m$):** $\\frac{\\text{Moles of solute}}{\\text{Mass of solvent in kg}}$ (independent of temperature).\n- **Mole Fraction:** $x_A = \\frac{n_A}{n_A + n_B}$, with $x_A + x_B = 1$.",
+      "questions": [
+        {
+          "question_tex": "Which concentration term is independent of temperature?",
+          "opt_a": "Molarity ($M$)",
+          "opt_b": "Normality ($N$)",
+          "opt_c": "Molality ($m$)",
+          "opt_d": "Volume percentage ($v/v$)",
+          "correct_idx": 2,
+          "explanation_tex": "Molality ($m = \\text{moles of solute} / \\text{kg of solvent}$) depends only on mass, which does not change with temperature.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the molarity of a solution prepared by dissolving $4\\text{ g}$ of $\\text{NaOH}$ (molar mass $40\\text{ g mol}^{-1}$) in enough water to make $250\\text{ mL}$ of solution?",
+          "opt_a": "$0.1\\text{ M}$",
+          "opt_b": "$0.2\\text{ M}$",
+          "opt_c": "$0.4\\text{ M}$",
+          "opt_d": "$1.0\\text{ M}$",
+          "correct_idx": 2,
+          "explanation_tex": "Moles of $\\text{NaOH} = \\frac{4}{40} = 0.1\\text{ mol}$. Volume $= 0.25\\text{ L}$, so $M = \\frac{0.1}{0.25} = 0.4\\text{ M}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The reactant that is completely consumed first in a chemical reaction and limits the amount of product formed is called the:",
+          "opt_a": "Catalyst",
+          "opt_b": "Limiting reagent",
+          "opt_c": "Excess reagent",
+          "opt_d": "Stoichiometric coefficient",
+          "correct_idx": 1,
+          "explanation_tex": "The limiting reagent runs out first and determines the maximum theoretical yield of products.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "2. Structure of Atom",
+      "valuation_marks": 10,
+      "est_hours": 11.0,
+      "content": "# 2. Structure of Atom\n\n## Syllabus Topics (PDF — Unit 2)\n- **2.1–2.2** Discovery of Sub-atomic Particles & Atomic Models (Thomson, Rutherford)\n- **2.3** Developments Leading to Bohr's Model (EM Radiation, Planck's Quantum Theory, Photoelectric Effect, Atomic Spectra)\n- **2.4** Bohr's Model for Hydrogen Atom\n- **2.5** Towards Quantum Mechanical Model (de Broglie, Heisenberg Uncertainty Principle)\n- **2.6** Quantum Mechanical Model (Schrödinger Equation, Quantum Numbers, Orbitals, Aufbau, Pauli, Hund)\n\n## Bohr Model & Wave-Particle Duality\n- **Planck's Quantum:** $E = h\\nu = \\frac{hc}{\\lambda}$ ($h = 6.626 \\times 10^{-34}\\text{ J s}$).\n- **Photoelectric Equation:** $h\\nu = h\\nu_0 + \\frac{1}{2}m_e v^2$.\n- **Bohr's Hydrogen Atom:**\n  - Quantized angular momentum: $m_e v r = n\\frac{h}{2\\pi}$ ($n = 1, 2, 3, \\dots$).\n  - Radius: $r_n = 52.9\\,n^2\\text{ pm}$; Energy: $E_n = -2.18 \\times 10^{-18}\\frac{Z^2}{n^2}\\text{ J}$ ($= -13.6\\frac{Z^2}{n^2}\\text{ eV}$).\n  - Rydberg Formula: $\\bar{\\nu} = 109677\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ cm}^{-1}$ (Lyman $n_1=1$, Balmer $n_1=2$, Paschen $n_1=3$).\n- **de Broglie Wavelength:** $\\lambda = \\frac{h}{mv} = \\frac{h}{p}$.\n- **Heisenberg Uncertainty Principle:** $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$.\n\n## Quantum Mechanical Model & Electronic Configuration\n- **Four Quantum Numbers:**\n  - Principal ($n = 1, 2, \\dots$): shell size & energy.\n  - Azimuthal ($l = 0, \\dots, n-1$): subshell shape ($s, p, d, f$); orbital angular momentum $= \\sqrt{l(l+1)}\\frac{h}{2\\pi}$.\n  - Magnetic ($m_l = -l, \\dots, +l$): spatial orientation ($2l+1$ orbitals).\n  - Spin ($m_s = +\\frac{1}{2}, -\\frac{1}{2}$).\n- **Nodes:** Radial nodes $= n - l - 1$; Angular nodes $= l$; Total nodes $= n - 1$.\n- **Filling Rules:** Aufbau $(n+l)$ rule, Pauli Exclusion Principle (max 2 $e^-$ per orbital with opposite spins), Hund's Rule of Maximum Multiplicity. Half-filled ($d^5$) and fully-filled ($d^{10}$) subshells have extra stability (e.g., $\\text{Cr}: [\\text{Ar}]3d^5 4s^1$, $\\text{Cu}: [\\text{Ar}]3d^{10} 4s^1$).",
+      "questions": [
+        {
+          "question_tex": "According to Heisenberg's uncertainty principle, the product of uncertainties in position ($\\Delta x$) and momentum ($\\Delta p_x$) satisfies:",
+          "opt_a": "$\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{2\\pi}$",
+          "opt_b": "$\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$",
+          "opt_c": "$\\Delta x \\cdot \\Delta p_x \\le \\frac{h}{4\\pi}$",
+          "opt_d": "$\\Delta x \\cdot \\Delta p_x = h$",
+          "correct_idx": 1,
+          "explanation_tex": "Heisenberg's uncertainty principle states $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot \\Delta v_x \\ge \\frac{h}{4\\pi m}$).",
+          "marks": 1
+        },
+        {
+          "question_tex": "How many total nodes (radial + angular) are present in a $3p$ orbital?",
+          "opt_a": "1",
+          "opt_b": "2",
+          "opt_c": "3",
+          "opt_d": "0",
+          "correct_idx": 1,
+          "explanation_tex": "Total nodes $= n - 1$. For a $3p$ orbital ($n=3, l=1$), radial nodes $= 3-1-1 = 1$, angular nodes $= 1$, total $= 2$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which ground-state valence electronic configuration correctly represents Chromium ($Z = 24$)?",
+          "opt_a": "$[\\text{Ar}]3d^4 4s^2$",
+          "opt_b": "$[\\text{Ar}]3d^5 4s^1$",
+          "opt_c": "$[\\text{Ar}]3d^6 4s^0$",
+          "opt_d": "$[\\text{Ar}]3d^3 4s^2 4p^1$",
+          "correct_idx": 1,
+          "explanation_tex": "Symmetry and exchange energy stabilize the half-filled $3d^5$ subshell, giving $\\text{Cr}: [\\text{Ar}]3d^5 4s^1$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "3. Classification of Elements and Periodicity in Properties",
+      "valuation_marks": 7,
+      "est_hours": 7.5,
+      "content": "# 3. Classification of Elements and Periodicity in Properties\n\n## Syllabus Topics (PDF — Unit 3)\n- **3.1–3.2** Need & Genesis of Periodic Classification (Dobereiner, Newlands, Mendeleev)\n- **3.3–3.4** Modern Periodic Law & IUPAC Nomenclature for $Z > 100$\n- **3.5–3.6** Electronic Configurations & $s$-, $p$-, $d$-, $f$-Block Elements\n- **3.7** Periodic Trends in Physical and Chemical Properties\n\n## Modern Periodic Table & Blocks\n- **Modern Periodic Law (Moseley):** Physical and chemical properties of elements are periodic functions of their **atomic numbers** ($Z$).\n- **Structure:** $7$ periods (horizontal rows) and $18$ groups (vertical columns).\n- **Blocks:**\n  - **$s$-block (Groups 1–2):** $ns^{1-2}$, reactive metals, low ionization enthalpy.\n  - **$p$-block (Groups 13–18):** $ns^2 np^{1-6}$; together with $s$-block form Representative (Main Group) elements.\n  - **$d$-block (Groups 3–12):** $(n-1)d^{1-10} ns^{0-2}$, transition metals, variable oxidation states, coloured ions.\n  - **$f$-block:** Lanthanoids ($4f$) and Actinoids ($5f$), inner-transition elements.\n- **IUPAC Roots ($Z > 100$):** 0=nil, 1=un, 2=bi, 3=tri, 4=quad, 5=pent, 6=hex, 7=sept, 8=oct, 9=enn (e.g., $Z=104$ = Unnilquadium, Unq).\n\n## Periodic Trends\n- **Atomic Radius:** Decreases across a period (increasing effective nuclear charge $Z_{\\text{eff}}$); increases down a group (new shell). Cations are smaller and anions are larger than parent atoms. For isoelectronic species, higher $Z \\implies$ smaller radius.\n- **Ionization Enthalpy ($\\Delta_i H$):** Generally increases across a period (exceptions: $\\text{Be} > \\text{B}$ and $\\text{N} > \\text{O}$ due to full $2s^2$ and half-filled $2p^3$) and decreases down a group.\n- **Electron Gain Enthalpy ($\\Delta_{eg} H$):** Becomes more negative across a period; **Chlorine** has more negative $\\Delta_{eg} H$ than **Fluorine** (compact $2p$ inter-electronic repulsion).\n- **Electronegativity:** Increases across a period, decreases down a group (Fluorine is highest: $4.0$ on Pauling scale).\n- **Nature of Oxides:** Left (metallic) $\\to$ basic ($\\text{Na}_2\\text{O}$); Right (non-metallic) $\\to$ acidic ($\\text{Cl}_2\\text{O}_7$); Centre $\\to$ amphoteric ($\\text{Al}_2\\text{O}_3, \\text{As}_2\\text{O}_3$) or neutral ($\\text{CO, NO, N}_2\\text{O}$).\n- **Diagonal Relationship:** $\\text{Li–Mg}$, $\\text{Be–Al}$, $\\text{B–Si}$ share similar properties due to similar charge/radius ratio.",
+      "questions": [
+        {
+          "question_tex": "Which element has the most negative electron gain enthalpy in the periodic table?",
+          "opt_a": "Fluorine ($\\text{F}$)",
+          "opt_b": "Chlorine ($\\text{Cl}$)",
+          "opt_c": "Oxygen ($\\text{O}$)",
+          "opt_d": "Bromine ($\\text{Br}$)",
+          "correct_idx": 1,
+          "explanation_tex": "Chlorine has a more negative electron gain enthalpy than fluorine because adding an electron to fluorine's compact $2p$ subshell causes strong inter-electronic repulsion.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Among the isoelectronic ions $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^-, \\text{Na}^+$, which has the smallest ionic radius?",
+          "opt_a": "$\\text{N}^{3-}$",
+          "opt_b": "$\\text{O}^{2-}$",
+          "opt_c": "$\\text{F}^-$",
+          "opt_d": "$\\text{Na}^+$",
+          "correct_idx": 3,
+          "explanation_tex": "All four ions have $10$ electrons; $\\text{Na}^+$ has the highest nuclear charge ($Z = 11$), pulling electrons closest to the nucleus.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Why is the first ionization enthalpy of Nitrogen ($Z=7$) higher than that of Oxygen ($Z=8$)?",
+          "opt_a": "Nitrogen has a larger atomic radius",
+          "opt_b": "Nitrogen has a stable half-filled $2p^3$ configuration",
+          "opt_c": "Oxygen has a fully-filled $2p^6$ configuration",
+          "opt_d": "Nitrogen is more electronegative than oxygen",
+          "correct_idx": 1,
+          "explanation_tex": "Nitrogen's half-filled $2p^3$ subshell has extra stability, whereas oxygen ($2p^4$) has paired electrons in one $2p$ orbital experiencing repulsion.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "4. Chemical Bonding and Molecular Structure",
+      "valuation_marks": 11,
+      "est_hours": 12.0,
+      "content": "# 4. Chemical Bonding and Molecular Structure\n\n## Syllabus Topics (PDF — Unit 4)\n- **4.1–4.2** Kössel-Lewis Approach, Octet Rule, Formal Charge & Ionic Bond (Lattice Enthalpy)\n- **4.3** Bond Parameters (Length, Angle, Enthalpy, Order, Resonance, Dipole Moment, Fajan's Rules)\n- **4.4** VSEPR Theory\n- **4.5–4.6** Valence Bond Theory ($\\sigma, \\pi$ bonds) & Hybridisation ($sp, sp^2, sp^3, sp^3d, sp^3d^2$)\n- **4.7–4.8** Molecular Orbital Theory (MOT) & Homonuclear Diatomic Molecules\n- **4.9** Hydrogen Bonding (Intermolecular & Intramolecular)\n\n## Bond Parameters & VSEPR\n- **Formal Charge:** $\\text{FC} = V - L - \\frac{1}{2}S$.\n- **Dipole Moment:** $\\mu = Q \\times r$ (unit: Debye, $1\\text{ D} = 3.33564 \\times 10^{-30}\\text{ C m}$). Symmetric molecules like $\\text{BeF}_2, \\text{BF}_3, \\text{CH}_4, \\text{CO}_2$ have $\\mu = 0$.\n- **VSEPR Repulsion Order:** $\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$.\n  - $\\text{CH}_4$ ($sp^3$, 0 lp): Tetrahedral ($109.5^\\circ$).\n  - $\\text{NH}_3$ ($sp^3$, 1 lp): Trigonal pyramidal ($107^\\circ$).\n  - $\\text{H}_2\\text{O}$ ($sp^3$, 2 lp): Bent ($104.5^\\circ$).\n  - $\\text{PCl}_5$ ($sp^3d$): Trigonal bipyramidal; $\\text{SF}_6$ ($sp^3d^2$): Octahedral.\n\n## Molecular Orbital Theory (MOT) & H-Bonding\n- **Bond Order:** $\\text{BO} = \\frac{1}{2}(N_b - N_a)$. Higher BO $\\implies$ shorter bond length & higher bond enthalpy.\n- **MO Filling Order:**\n  - Up to $\\text{N}_2$ ($\\le 14\\,e^-$): $\\sigma 1s < \\sigma^* 1s < \\sigma 2s < \\sigma^* 2s < (\\pi 2p_x = \\pi 2p_y) < \\sigma 2p_z < (\\pi^* 2p_x = \\pi^* 2p_y) < \\sigma^* 2p_z$.\n  - $\\text{O}_2, \\text{F}_2$ ($> 14\\,e^-$): $\\sigma 2p_z$ lies below $\\pi 2p_x, \\pi 2p_y$.\n  - $\\text{O}_2$ has $\\text{BO} = 2$ and $2$ unpaired electrons in $\\pi^* 2p$ $\\implies$ **paramagnetic**.\n- **Hydrogen Bonding:** Strongest with $\\text{F, O, N}$. **Intermolecular** (e.g., $\\text{HF}, \\text{H}_2\\text{O}$, alcohols — raises boiling point) vs **Intramolecular** (e.g., $o$-nitrophenol).",
+      "questions": [
+        {
+          "question_tex": "According to Molecular Orbital Theory, what is the bond order and magnetic character of the $\\text{O}_2$ molecule?",
+          "opt_a": "Bond order $2$, diamagnetic",
+          "opt_b": "Bond order $2$, paramagnetic",
+          "opt_c": "Bond order $2.5$, paramagnetic",
+          "opt_d": "Bond order $3$, diamagnetic",
+          "correct_idx": 1,
+          "explanation_tex": "$\\text{O}_2$ has $N_b = 10$ and $N_a = 6$, giving $\\text{BO} = \\frac{10-6}{2} = 2$, with two unpaired electrons in $\\pi^* 2p_x$ and $\\pi^* 2p_y$ orbitals (paramagnetic).",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the hybridisation of the central atom and molecular geometry of $\\text{SF}_6$?",
+          "opt_a": "$sp^3d$, trigonal bipyramidal",
+          "opt_b": "$sp^3d^2$, octahedral",
+          "opt_c": "$sp^3$, tetrahedral",
+          "opt_d": "$sp^3d^2$, square pyramidal",
+          "correct_idx": 1,
+          "explanation_tex": "Sulphur in $\\text{SF}_6$ forms $6$ bond pairs and $0$ lone pairs, giving $sp^3d^2$ hybridisation and regular octahedral geometry.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which molecule exhibits intramolecular hydrogen bonding?",
+          "opt_a": "$\\text{H}_2\\text{O}$",
+          "opt_b": "$\\text{HF}$",
+          "opt_c": "$o$-nitrophenol",
+          "opt_d": "$p$-nitrophenol",
+          "correct_idx": 2,
+          "explanation_tex": "In $o$-nitrophenol, the $-\\text{OH}$ and $-\\text{NO}_2$ groups are adjacent, allowing hydrogen bonding within the same molecule.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "5. States of Matter",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 5. States of Matter\n\n## Syllabus Topics (PDF — Unit 5)\n- **5.1–5.3** Intermolecular Forces, Thermal Energy & Their Balance\n- **5.4–5.6** Gaseous State, Gas Laws (Boyle, Charles, Gay-Lussac, Avogadro, Dalton) & Ideal Gas Equation\n- **5.7–5.8** Kinetic Energy, Molecular Speeds & Kinetic Molecular Theory of Gases\n- **5.9–5.10** Behaviour of Real Gases (van der Waals Equation) & Liquefaction of Gases\n- **5.11** Liquid State (Vapour Pressure, Surface Tension, Viscosity)\n\n## Gas Laws & Ideal Gas Equation\n- **Intermolecular Forces:** Dispersion (London) forces, Dipole-dipole, Dipole-induced dipole, Hydrogen bonding.\n- **Boyle's Law ($T, n$ const):** $p_1 V_1 = p_2 V_2$.\n- **Charles' Law ($p, n$ const):** $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$.\n- **Combined Gas Law:** $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$; **Ideal Gas:** $pV = nRT$ ($R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1} = 0.08314\\text{ bar L K}^{-1}\\text{ mol}^{-1}$).\n- **Dalton's Law of Partial Pressures:** $p_{\\text{total}} = p_1 + p_2 + \\dots$; $p_i = x_i p_{\\text{total}}$.\n\n## Real Gases, Liquefaction & Liquids\n- **Compressibility Factor:** $Z = \\frac{pV}{nRT}$ ($Z = 1$ for ideal gas; real gases approach ideal behaviour at **low pressure and high temperature**).\n- **van der Waals Equation:** $\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$, where $a$ measures intermolecular attraction and $b$ is excluded volume.\n- **Critical Constants ($\\text{CO}_2$: $T_c = 30.98^\\circ\\text{C}$):** A gas cannot be liquefied above $T_c$ regardless of pressure.\n- **Liquids:** Boiling occurs when vapour pressure equals external pressure. Surface tension and viscosity **decrease** with increase in temperature.",
+      "questions": [
+        {
+          "question_tex": "Under which conditions does a real gas behave most closely like an ideal gas?",
+          "opt_a": "High pressure and low temperature",
+          "opt_b": "Low pressure and high temperature",
+          "opt_c": "High pressure and high temperature",
+          "opt_d": "Low pressure and low temperature",
+          "correct_idx": 1,
+          "explanation_tex": "At low pressure and high temperature, intermolecular attractions and molecular volume become negligible, so $Z = \\frac{pV}{nRT} \\to 1$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In the van der Waals equation $\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$, the constant $a$ accounts for:",
+          "opt_a": "Finite volume of gas molecules",
+          "opt_b": "Intermolecular attractive forces",
+          "opt_c": "Average kinetic energy of molecules",
+          "opt_d": "Viscosity of the gas",
+          "correct_idx": 1,
+          "explanation_tex": "The pressure correction term $\\frac{an^2}{V^2}$ accounts for attractive intermolecular forces between gas molecules.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How does the viscosity of a liquid typically change when its temperature increases?",
+          "opt_a": "Increases rapidly",
+          "opt_b": "Remains constant",
+          "opt_c": "Decreases",
+          "opt_d": "First increases then decreases",
+          "correct_idx": 2,
+          "explanation_tex": "Higher temperature increases kinetic energy of molecules, helping them overcome intermolecular forces so viscosity decreases.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "6. Thermodynamics",
+      "valuation_marks": 9,
+      "est_hours": 10.0,
+      "content": "# 6. Thermodynamics\n\n## Syllabus Topics (PDF — Unit 6)\n- **6.1–6.2** Thermodynamic Terms (System, State Functions, Extensive/Intensive) & First Law Applications\n- **6.3** Calorimetry (Measurement of $\\Delta U$ and $\\Delta H$)\n- **6.4–6.5** Reaction Enthalpy, Standard Enthalpies (Formation, Combustion, Atomization, Bond, Lattice) & Hess's Law\n- **6.6** Spontaneity & Entropy ($\\Delta S$)\n- **6.7** Gibbs Energy Change ($\\Delta G$) and Equilibrium\n\n## First Law & Enthalpy (IUPAC Sign Convention)\n- **First Law:** $\\Delta U = q + w$ ($q > 0$ heat absorbed by system; $w > 0$ work done **on** system).\n- **Pressure-Volume Work:** Irreversible $w = -p_{\\text{ex}}\\Delta V$; Reversible isothermal ideal gas $w_{\\text{rev}} = -2.303\\,nRT\\log\\left(\\frac{V_f}{V_i}\\right)$.\n- **Enthalpy ($H = U + pV$):** $\\Delta H = q_p = \\Delta U + \\Delta n_g RT$ (at constant $T, p$).\n- **Heat Capacity:** $C_p - C_v = R$ (for 1 mole of ideal gas).\n- **Hess's Law:** Total enthalpy change of a reaction is independent of the pathway; $\\Delta_r H^\\circ = \\sum a_i \\Delta_f H^\\circ(\\text{products}) - \\sum b_i \\Delta_f H^\\circ(\\text{reactants})$.\n- **Using Bond Enthalpies (gaseous):** $\\Delta_r H^\\circ = \\sum \\text{BE}(\\text{reactants}) - \\sum \\text{BE}(\\text{products})$.\n\n## Entropy, Gibbs Energy & Spontaneity\n- **Entropy Change:** $\\Delta S = \\frac{q_{\\text{rev}}}{T}$; for spontaneous process, $\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} > 0$.\n- **Gibbs Energy:** $\\Delta G = \\Delta H - T\\Delta S$ (at constant $T, p$):\n  - $\\Delta G < 0$: Spontaneous; $\\Delta G = 0$: Equilibrium; $\\Delta G > 0$: Non-spontaneous.\n- **Link to Equilibrium Constant:** $\\Delta_r G^\\circ = -RT\\ln K = -2.303\\,RT\\log K$.",
+      "questions": [
+        {
+          "question_tex": "For a reaction involving ideal gases at constant temperature and pressure, the relation between $\\Delta H$ and $\\Delta U$ is:",
+          "opt_a": "$\\Delta H = \\Delta U - \\Delta n_g RT$",
+          "opt_b": "$\\Delta H = \\Delta U + \\Delta n_g RT$",
+          "opt_c": "$\\Delta H = \\Delta U + RT$",
+          "opt_d": "$\\Delta H = \\Delta U \\cdot \\Delta n_g RT$",
+          "correct_idx": 1,
+          "explanation_tex": "From $H = U + pV$ and $p\\Delta V = \\Delta n_g RT$, we get $\\Delta H = \\Delta U + \\Delta n_g RT$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "A process is spontaneous at constant temperature and pressure when:",
+          "opt_a": "$\\Delta G > 0$",
+          "opt_b": "$\\Delta G = 0$",
+          "opt_c": "$\\Delta G < 0$",
+          "opt_d": "$\\Delta H > 0$ and $\\Delta S < 0$",
+          "correct_idx": 2,
+          "explanation_tex": "At constant $T$ and $p$, $\\Delta G = \\Delta H - T\\Delta S < 0$ is the criterion for spontaneity.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How is standard Gibbs energy change $\\Delta_r G^\\circ$ related to the equilibrium constant $K$?",
+          "opt_a": "$\\Delta_r G^\\circ = RT\\ln K$",
+          "opt_b": "$\\Delta_r G^\\circ = -RT\\ln K$",
+          "opt_c": "$\\Delta_r G^\\circ = -\\frac{RT}{K}$",
+          "opt_d": "$\\Delta_r G^\\circ = -2.303\\,K\\log T$",
+          "correct_idx": 1,
+          "explanation_tex": "At equilibrium $\\Delta_r G = 0$ and $Q = K$, giving $\\Delta_r G^\\circ = -RT\\ln K$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "name": "7. Equilibrium",
+      "valuation_marks": 11,
+      "est_hours": 12.0,
+      "content": "# 7. Equilibrium\n\n## Syllabus Topics (PDF — Unit 7)\n- **7.1–7.2** Physical & Chemical Dynamic Equilibrium\n- **7.3–7.5** Law of Chemical Equilibrium, $K_c, K_p$, Homogeneous & Heterogeneous Equilibria\n- **7.6–7.7** Applications of $K$, Reaction Quotient $Q$ & Gibbs Energy\n- **7.8** Le Chatelier's Principle (Factors Affecting Equilibria)\n- **7.9–7.11** Ionic Equilibrium, Acids & Bases (Arrhenius, Brönsted-Lowry, Lewis), $pH$, $K_a, K_b, K_w$, Salt Hydrolysis\n- **7.12–7.13** Buffer Solutions & Solubility Product ($K_{sp}$)\n\n## Chemical Equilibrium\n- For $aA + bB \\rightleftharpoons cC + dD$: $K_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}$ and $K_p = K_c(RT)^{\\Delta n}$.\n- **Direction via $Q_c$:** $Q_c < K_c \\implies$ forward; $Q_c > K_c \\implies$ reverse; $Q_c = K_c \\implies$ equilibrium.\n- **Le Chatelier's Principle:** System shifts to counteract changes in concentration, pressure, or temperature. **Catalyst** speeds up forward and reverse rates equally without altering $K$ or equilibrium composition.\n\n## Ionic Equilibrium, Acids-Bases, Buffers & $K_{sp}$\n- **Acids & Bases:** Brönsted-Lowry (acid = proton donor, base = proton acceptor; conjugate pairs differ by $1\\text{ H}^+$); Lewis (acid = $e^-$-pair acceptor, base = $e^-$-pair donor).\n- **Water & pH ($298\\text{ K}$):** $K_w = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$; $\\text{pH} = -\\log[\\text{H}^+]$; $\\text{pH} + \\text{pOH} = 14$; $K_a \\cdot K_b = K_w$.\n- **Buffer Solutions:** Resist pH change on small acid/base addition. Henderson-Hasselbalch (acidic buffer): $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{Salt}]}{[\\text{Acid}]}$.\n- **Solubility Product ($K_{sp}$):** For $M_x X_y(s) \\rightleftharpoons xM^{y+} + yX^{x-}$, $K_{sp} = [M^{y+}]^x [X^{x-}]^y = x^x y^y S^{x+y}$. Precipitation occurs when ionic product $Q_{sp} > K_{sp}$. Common ion effect suppresses solubility.",
+      "questions": [
+        {
+          "question_tex": "For a gaseous equilibrium with change in moles of gas $\\Delta n$, how are $K_p$ and $K_c$ related?",
+          "opt_a": "$K_p = K_c (RT)^{-\\Delta n}$",
+          "opt_b": "$K_p = K_c (RT)^{\\Delta n}$",
+          "opt_c": "$K_p = K_c + \\Delta n RT$",
+          "opt_d": "$K_p = \\frac{K_c}{RT}$",
+          "correct_idx": 1,
+          "explanation_tex": "Substituting $p_i = c_i RT$ into $K_p$ yields $K_p = K_c (RT)^{\\Delta n}$ where $\\Delta n = \\sum n_{\\text{gas products}} - \\sum n_{\\text{gas reactants}}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the conjugate base of the Brönsted-Lowry acid $\\text{H}_2\\text{SO}_4$?",
+          "opt_a": "$\\text{SO}_4^{2-}$",
+          "opt_b": "$\\text{HSO}_4^-$",
+          "opt_c": "$\\text{H}_3\\text{SO}_4^+$",
+          "opt_d": "$\\text{H}_2\\text{O}$",
+          "correct_idx": 1,
+          "explanation_tex": "Removing one proton ($\\text{H}^+$) from $\\text{H}_2\\text{SO}_4$ gives its conjugate base $\\text{HSO}_4^-$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How does adding a catalyst affect a chemical reaction at equilibrium?",
+          "opt_a": "Increases equilibrium constant $K_c$",
+          "opt_b": "Shifts equilibrium towards products",
+          "opt_c": "Helps attain equilibrium faster without changing $K_c$",
+          "opt_d": "Decreases the enthalpy change $\\Delta H$",
+          "correct_idx": 2,
+          "explanation_tex": "A catalyst lowers activation energy equally for forward and reverse reactions, leaving $K_c$ and equilibrium composition unchanged.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "1. Sets",
+      "valuation_marks": 6,
+      "est_hours": 6.0,
+      "content": "# 1. Sets\n\n## Syllabus Topics (PDF)\n- **1.1–1.2** Introduction, Sets and their Representations (Roster & Set-builder)\n- **1.3–1.5** Empty Set, Finite & Infinite Sets, Equal Sets\n- **1.6–1.8** Subsets, Power Set, Universal Set\n- **1.9–1.11** Venn Diagrams, Operations on Sets ($\\cup, \\cap, -$) & Complement\n- **1.12** Practical Problems on Union and Intersection of Sets\n\n## Key Results & Formulas\n- **Subsets & Power Set:** If $n(A) = m$, the power set $P(A)$ has $n(P(A)) = 2^m$ subsets (including $\\emptyset$ and $A$).\n- **De Morgan's Laws:** $(A \\cup B)' = A' \\cap B'$ and $(A \\cap B)' = A' \\cup B'$.\n- **Distributive Laws:** $A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)$ and $A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$.\n- **Cardinality (Two Sets):** $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.\n- **Cardinality (Three Sets):** $n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(B \\cap C) - n(C \\cap A) + n(A \\cap B \\cap C)$.",
+      "questions": [
+        {
+          "question_tex": "For any two finite sets $A$ and $B$, what is $n(A \\cup B)$?",
+          "opt_a": "$n(A) + n(B)$",
+          "opt_b": "$n(A) + n(B) - n(A \\cap B)$",
+          "opt_c": "$n(A) + n(B) + n(A \\cap B)$",
+          "opt_d": "$n(A) - n(B)$",
+          "correct_idx": 1,
+          "explanation_tex": "By the inclusion-exclusion principle, $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If a finite set $A$ has $m$ elements, how many elements does its power set $P(A)$ contain?",
+          "opt_a": "$m^2$",
+          "opt_b": "$2m$",
+          "opt_c": "$2^m$",
+          "opt_d": "$2^m - 1$",
+          "correct_idx": 2,
+          "explanation_tex": "Each of the $m$ elements can either be included or excluded in a subset, giving $2^m$ subsets in $P(A)$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "By De Morgan's law, $(A \\cup B)'$ is equal to:",
+          "opt_a": "$A' \\cup B'$",
+          "opt_b": "$A' \\cap B'$",
+          "opt_c": "$A \\cap B'$",
+          "opt_d": "$(A \\cap B)'$",
+          "correct_idx": 1,
+          "explanation_tex": "De Morgan's law states that the complement of a union is the intersection of complements: $(A \\cup B)' = A' \\cap B'$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "2. Relations and Functions",
+      "valuation_marks": 7,
+      "est_hours": 7.0,
+      "content": "# 2. Relations and Functions\n\n## Syllabus Topics (PDF)\n- **2.1–2.2** Introduction & Cartesian Product of Sets ($A \\times B$)\n- **2.3** Relations (Domain, Codomain, Range)\n- **2.4** Functions, Graphs of Standard Real Functions & Algebra of Real Functions\n\n## Core Concepts\n- **Cartesian Product:** $A \\times B = \\{(a, b) : a \\in A, b \\in B\\}$; $n(A \\times B) = n(A) \\cdot n(B)$.\n- **Relation:** Any subset $R \\subseteq A \\times B$. Total number of relations from $A$ to $B$ is $2^{n(A)n(B)}$.\n- **Function ($f: A \\to B$):** A relation in which every element of $A$ has **one and only one** image in $B$. Range $\\subseteq$ Codomain.\n- **Standard Real Functions:**\n  - Identity ($f(x) = x$), Constant ($f(x) = c$), Polynomial, Rational ($f(x)/g(x)$, $g(x) \\ne 0$).\n  - Modulus: $|x| = x$ ($x \\ge 0$), $-x$ ($x < 0$).\n  - Signum: $\\text{sgn}(x) = 1$ ($x>0$), $0$ ($x=0$), $-1$ ($x<0$).\n  - Greatest Integer Function: $[x]$ = greatest integer $\\le x$ (step function).",
+      "questions": [
+        {
+          "question_tex": "If $n(A) = p$ and $n(B) = q$, what is the total number of relations from $A$ to $B$?",
+          "opt_a": "$pq$",
+          "opt_b": "$2^{p+q}$",
+          "opt_c": "$2^{pq}$",
+          "opt_d": "$p^q$",
+          "correct_idx": 2,
+          "explanation_tex": "Since $n(A \\times B) = pq$, the number of subsets (relations) of $A \\times B$ is $2^{pq}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the domain of the real function $f(x) = \\sqrt{9 - x^2}$?",
+          "opt_a": "$(-3, 3)$",
+          "opt_b": "$[-3, 3]$",
+          "opt_c": "$[0, 3]$",
+          "opt_d": "$(-\\infty, -3] \\cup [3, \\infty)$",
+          "correct_idx": 1,
+          "explanation_tex": "For real values, $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$, i.e., $[-3, 3]$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the range of the signum function $f(x) = \\frac{|x|}{x}$ for $x \\ne 0$ and $f(0) = 0$?",
+          "opt_a": "$\\mathbb{R}$",
+          "opt_b": "$[-1, 1]$",
+          "opt_c": "$\\{-1, 0, 1\\}$",
+          "opt_d": "$\\{0, 1\\}$",
+          "correct_idx": 2,
+          "explanation_tex": "The signum function only takes three discrete values: $-1$ (for $x < 0$), $0$ (for $x = 0$), and $+1$ (for $x > 0$).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "3. Trigonometric Functions",
+      "valuation_marks": 9,
+      "est_hours": 11.0,
+      "content": "# 3. Trigonometric Functions\n\n## Syllabus Topics (PDF)\n- **3.1–3.2** Introduction & Angles (Degree, Radian, Arc Length $l = r\\theta$)\n- **3.3** Trigonometric Functions (Signs in Quadrants, Domain & Range)\n- **3.4** Trigonometric Functions of Sum and Difference of Two Angles\n- **3.5** Trigonometric Equations (Principal & General Solutions)\n\n## Key Identities\n- **Angle Conversion:** $\\pi\\text{ rad} = 180^\\circ$; $l = r\\theta$ ($\\theta$ in radians).\n- **Compound Angles:**\n  - $\\sin(x \\pm y) = \\sin x\\cos y \\pm \\cos x\\sin y$\n  - $\\cos(x \\pm y) = \\cos x\\cos y \\mp \\sin x\\sin y$\n  - $\\tan(x \\pm y) = \\frac{\\tan x \\pm \\tan y}{1 \\mp \\tan x\\tan y}$\n- **Double & Triple Angles:**\n  - $\\sin 2x = 2\\sin x\\cos x = \\frac{2\\tan x}{1 + \\tan^2 x}$\n  - $\\cos 2x = \\cos^2 x - \\sin^2 x = 2\\cos^2 x - 1 = 1 - 2\\sin^2 x = \\frac{1 - \\tan^2 x}{1 + \\tan^2 x}$\n  - $\\sin 3x = 3\\sin x - 4\\sin^3 x$; $\\cos 3x = 4\\cos^3 x - 3\\cos x$.\n- **Sum-to-Product:** $\\sin x + \\sin y = 2\\sin\\frac{x+y}{2}\\cos\\frac{x-y}{2}$; $\\cos x - \\cos y = -2\\sin\\frac{x+y}{2}\\sin\\frac{x-y}{2}$.\n\n## General Solutions of Trigonometric Equations ($n \\in \\mathbb{Z}$)\n- $\\sin x = \\sin y \\implies x = n\\pi + (-1)^n y$\n- $\\cos x = \\cos y \\implies x = 2n\\pi \\pm y$\n- $\\tan x = \\tan y \\implies x = n\\pi + y$",
+      "questions": [
+        {
+          "question_tex": "Which identity is equal to $\\cos 2x$?",
+          "opt_a": "$\\frac{1 - \\tan^2 x}{1 + \\tan^2 x}$",
+          "opt_b": "$\\frac{2\\tan x}{1 + \\tan^2 x}$",
+          "opt_c": "$\\frac{2\\tan x}{1 - \\tan^2 x}$",
+          "opt_d": "$2\\sin x \\cos x$",
+          "correct_idx": 0,
+          "explanation_tex": "$\\cos 2x = \\cos^2 x - \\sin^2 x = \\frac{1 - \\tan^2 x}{1 + \\tan^2 x}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the general solution of $\\cos x = \\cos y$ for $n \\in \\mathbb{Z}$?",
+          "opt_a": "$x = n\\pi + (-1)^n y$",
+          "opt_b": "$x = 2n\\pi \\pm y$",
+          "opt_c": "$x = n\\pi + y$",
+          "opt_d": "$x = n\\pi \\pm y$",
+          "correct_idx": 1,
+          "explanation_tex": "Cosine is even and $2\\pi$-periodic, so $\\cos x = \\cos y \\iff x = 2n\\pi \\pm y$, $n \\in \\mathbb{Z}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the radian measure corresponding to $135^\\circ$?",
+          "opt_a": "$\\frac{2\\pi}{3}$",
+          "opt_b": "$\\frac{3\\pi}{4}$",
+          "opt_c": "$\\frac{5\\pi}{6}$",
+          "opt_d": "$\\frac{5\\pi}{4}$",
+          "correct_idx": 1,
+          "explanation_tex": "$135^\\circ \\times \\frac{\\pi}{180^\\circ} = \\frac{3\\pi}{4}\\text{ radians}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "4. Principle of Mathematical Induction",
+      "valuation_marks": 4,
+      "est_hours": 5.0,
+      "content": "# 4. Principle of Mathematical Induction\n\n## Syllabus Topics (PDF)\n- **4.1** Introduction\n- **4.2** Motivation (Domino Analogy)\n- **4.3** The Principle of Mathematical Induction (PMI)\n\n## Method of Proof by Induction\nTo prove a statement $P(n)$ holds for all natural numbers $n \\in \\mathbb{N}$:\n1. **Base Step:** Verify that $P(1)$ is true.\n2. **Inductive Hypothesis:** Assume $P(k)$ is true for some positive integer $k$.\n3. **Inductive Step:** Prove that $P(k) \\implies P(k+1)$ is true.\n4. **Conclusion:** By PMI, $P(n)$ is true for all $n \\in \\mathbb{N}$.\n\n## Classic Results Proved by PMI\n- $\\sum_{r=1}^n r = \\frac{n(n+1)}{2}$\n- $\\sum_{r=1}^n r^2 = \\frac{n(n+1)(2n+1)}{6}$\n- $\\sum_{r=1}^n r^3 = \\left[\\frac{n(n+1)}{2}\\right]^2$\n- Divisibility statements (e.g., $x^n - y^n$ is divisible by $x - y$) and inequalities (e.g., $2^n > n$).",
+      "questions": [
+        {
+          "question_tex": "For all $n \\ge 1$, what is the sum $1^2 + 2^2 + 3^2 + \\dots + n^2$?",
+          "opt_a": "$\\frac{n(n+1)}{2}$",
+          "opt_b": "$\\frac{n(n+1)(2n+1)}{6}$",
+          "opt_c": "$\\left[\\frac{n(n+1)}{2}\\right]^2$",
+          "opt_d": "$\\frac{n(n+1)(n+2)}{3}$",
+          "correct_idx": 1,
+          "explanation_tex": "Proved by PMI: $\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In proving a statement $P(n)$ for all $n \\in \\mathbb{N}$ by mathematical induction, after verifying $P(1)$ is true, we must prove:",
+          "opt_a": "$P(2)$ is true",
+          "opt_b": "$P(k)$ is true for all $k$",
+          "opt_c": "If $P(k)$ is true, then $P(k+1)$ is true",
+          "opt_d": "$P(k+1)$ implies $P(k)$",
+          "correct_idx": 2,
+          "explanation_tex": "The inductive step proves the implication $P(k) \\implies P(k+1)$ for an arbitrary positive integer $k$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "For every positive integer $n$, $10^{2n-1} + 1$ is always divisible by:",
+          "opt_a": "$9$",
+          "opt_b": "$11$",
+          "opt_c": "$7$",
+          "opt_d": "$13$",
+          "correct_idx": 1,
+          "explanation_tex": "For $n=1$: $10^1 + 1 = 11$, divisible by $11$. By induction, $10^{2(k+1)-1} + 1 = 100(10^{2k-1}+1) - 99$, which is divisible by $11$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "5. Complex Numbers and Quadratic Equations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 5. Complex Numbers and Quadratic Equations\n\n## Syllabus Topics (PDF)\n- **5.1–5.2** Introduction & Complex Numbers ($z = a + ib$)\n- **5.3** Algebra of Complex Numbers & Powers of $i$\n- **5.4** Modulus and Conjugate of a Complex Number\n- **5.5** Argand Plane and Polar Representation\n- **5.6** Quadratic Equations with Negative Discriminant\n\n## Core Formulas\n- **Imaginary Unit:** $i = \\sqrt{-1}$, $i^2 = -1$, $i^3 = -i$, $i^4 = 1$.\n- **Modulus & Conjugate:** For $z = a + ib$, $|z| = \\sqrt{a^2 + b^2}$, $\\bar{z} = a - ib$, and $z\\bar{z} = |z|^2$.\n- **Multiplicative Inverse:** $z^{-1} = \\frac{\\bar{z}}{|z|^2} = \\frac{a - ib}{a^2 + b^2}$ ($z \\ne 0$).\n- **Modulus Properties:** $|z_1 z_2| = |z_1||z_2|$, $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$.\n- **Polar Form:** $z = r(\\cos\\theta + i\\sin\\theta)$, where $r = |z|$ and $\\theta \\in (-\\pi, \\pi]$ is the principal argument.\n- **Quadratic Equations:** For $ax^2 + bx + c = 0$ with $D = b^2 - 4ac < 0$, roots are $x = \\frac{-b \\pm i\\sqrt{4ac - b^2}}{2a}$.",
+      "questions": [
+        {
+          "question_tex": "What is the multiplicative inverse of the complex number $z = 2 - 3i$?",
+          "opt_a": "$\\frac{2}{13} + \\frac{3}{13}i$",
+          "opt_b": "$\\frac{2}{13} - \\frac{3}{13}i$",
+          "opt_c": "$\\frac{2}{5} + \\frac{3}{5}i$",
+          "opt_d": "$2 + 3i$",
+          "correct_idx": 0,
+          "explanation_tex": "$z^{-1} = \\frac{\\bar{z}}{|z|^2} = \\frac{2 + 3i}{2^2 + (-3)^2} = \\frac{2}{13} + \\frac{3}{13}i$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the value of $i^{19}$?",
+          "opt_a": "$1$",
+          "opt_b": "$-1$",
+          "opt_c": "$i$",
+          "opt_d": "$-i$",
+          "correct_idx": 3,
+          "explanation_tex": "Since $19 = 4(4) + 3$, $i^{19} = (i^4)^4 \\cdot i^3 = 1 \\cdot (-i) = -i$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What are the roots of the quadratic equation $x^2 + x + 1 = 0$?",
+          "opt_a": "$\\frac{-1 \\pm \\sqrt{3}}{2}$",
+          "opt_b": "$\\frac{-1 \\pm i\\sqrt{3}}{2}$",
+          "opt_c": "$\\frac{1 \\pm i\\sqrt{3}}{2}$",
+          "opt_d": "$\\pm i\\sqrt{3}$",
+          "correct_idx": 1,
+          "explanation_tex": "Discriminant $D = 1^2 - 4(1)(1) = -3$, so $x = \\frac{-1 \\pm \\sqrt{-3}}{2} = \\frac{-1 \\pm i\\sqrt{3}}{2}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "6. Linear Inequalities",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 6. Linear Inequalities\n\n## Syllabus Topics (PDF)\n- **6.1–6.2** Introduction & Types of Inequalities\n- **6.3** Algebraic Solutions of Linear Inequalities in One Variable & Number Line Representation\n- **6.4** Graphical Solution of Linear Inequalities in Two Variables\n- **6.5** Solution of System of Linear Inequalities in Two Variables\n\n## Rules & Graphical Method\n- **Rule 1:** Adding/subtracting the same number on both sides preserves the inequality sign.\n- **Rule 2:** Multiplying/dividing by a **positive** number preserves the sign; multiplying/dividing by a **negative** number **reverses** the inequality sign.\n- **Two Variables ($ax + by < c$ or $\\le c$):**\n  - Draw the boundary line $ax + by = c$ (dashed for strict $<, >$; solid for $\\le, \\ge$).\n  - Test a point not on the line (usually $(0,0)$) to choose the valid half-plane.\n  - For a system of inequalities, the solution region is the **intersection** (common shaded region) of all individual half-planes.",
+      "questions": [
+        {
+          "question_tex": "If $-12x > 30$ and $x$ is an integer, what is the largest possible value of $x$?",
+          "opt_a": "$-2$",
+          "opt_b": "$-3$",
+          "opt_c": "$2$",
+          "opt_d": "$3$",
+          "correct_idx": 1,
+          "explanation_tex": "Dividing by $-12$ reverses the sign: $x < -2.5$. The largest integer less than $-2.5$ is $-3$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "For real $x$, what is the solution set of $4x + 3 < 6x + 7$?",
+          "opt_a": "$(-\\infty, -2)$",
+          "opt_b": "$(-2, \\infty)$",
+          "opt_c": "$[-2, \\infty)$",
+          "opt_d": "$(2, \\infty)$",
+          "correct_idx": 1,
+          "explanation_tex": "$4x + 3 < 6x + 7 \\implies -4 < 2x \\implies x > -2$, i.e., $(-2, \\infty)$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "When graphing a strict linear inequality $ax + by < c$ in the $xy$-plane, the boundary line $ax + by = c$ is drawn as:",
+          "opt_a": "A solid line included in the solution",
+          "opt_b": "A dotted/dashed line excluded from the solution",
+          "opt_c": "A vertical line only",
+          "opt_d": "Only in the first quadrant",
+          "correct_idx": 1,
+          "explanation_tex": "Strict inequalities ($<$ or $>$) exclude points on the boundary line, so it is drawn dashed/dotted.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "7. Permutations and Combinations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 7. Permutations and Combinations\n\n## Syllabus Topics (PDF)\n- **7.1–7.2** Introduction & Fundamental Principle of Counting (Multiplication Principle)\n- **7.3** Permutations (Distinct Objects, Repetition Allowed, Identical Objects)\n- **7.4** Combinations & Identities\n\n## Key Formulas\n- **Factorial:** $n! = n(n-1)\\cdots 1$, with $0! = 1$.\n- **Permutations (Order Matters):**\n  - Distinct objects without repetition: ${}^n P_r = \\frac{n!}{(n-r)!}$ ($0 \\le r \\le n$).\n  - With repetition allowed: $n^r$.\n  - With identical objects ($p_1, p_2, \\dots, p_k$ repeats): $\\frac{n!}{p_1!\\,p_2!\\cdots p_k!}$.\n- **Combinations (Order Does Not Matter):**\n  - ${}^n C_r = \\frac{n!}{r!(n-r)!} = \\frac{{}^n P_r}{r!}$.\n  - **Symmetry:** ${}^n C_r = {}^n C_{n-r}$; if ${}^n C_a = {}^n C_b$ then $a = b$ or $a + b = n$.\n  - **Pascal's Identity:** ${}^n C_r + {}^n C_{r-1} = {}^{n+1} C_r$.",
+      "questions": [
+        {
+          "question_tex": "How many distinct permutations can be formed using all letters of the word ALLAHABAD?",
+          "opt_a": "$9!$",
+          "opt_b": "$7560$",
+          "opt_c": "$15120$",
+          "opt_d": "$3780$",
+          "correct_idx": 1,
+          "explanation_tex": "There are $9$ letters with $4$ A's and $2$ L's: $\\frac{9!}{4!\\,2!} = \\frac{362880}{48} = 7560$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If ${}^n C_8 = {}^n C_2$, what is the value of $n$?",
+          "opt_a": "$6$",
+          "opt_b": "$8$",
+          "opt_c": "$10$",
+          "opt_d": "$16$",
+          "correct_idx": 2,
+          "explanation_tex": "Since ${}^n C_a = {}^n C_b$ with $a \\ne b$ implies $n = a + b$, we get $n = 8 + 2 = 10$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "According to Pascal's identity, ${}^n C_r + {}^n C_{r-1}$ equals:",
+          "opt_a": "${}^{n+1} C_{r-1}$",
+          "opt_b": "${}^{n+1} C_r$",
+          "opt_c": "${}^{n+1} C_{r+1}$",
+          "opt_d": "${}^n C_{r+1}$",
+          "correct_idx": 1,
+          "explanation_tex": "Pascal's rule states ${}^n C_r + {}^n C_{r-1} = {}^{n+1} C_r$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "8. Binomial Theorem",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 8. Binomial Theorem\n\n## Syllabus Topics (PDF)\n- **8.1** Introduction & Pascal's Triangle\n- **8.2** Binomial Theorem for Positive Integral Indices\n- **8.3** General and Middle Terms\n\n## Expansion & Key Terms\n- **Binomial Expansion ($n \\in \\mathbb{N}$):** $(a + b)^n = \\sum_{r=0}^n {}^n C_r\\, a^{n-r} b^r$ (has $n + 1$ terms).\n- **Special Cases:**\n  - $(1 + x)^n = \\sum_{r=0}^n {}^n C_r\\, x^r$.\n  - Sum of binomial coefficients: $\\sum_{r=0}^n {}^n C_r = 2^n$; alternating sum $= 0$.\n- **General Term ($(r+1)\\text{th}$ term):** $T_{r+1} = {}^n C_r\\, a^{n-r} b^r$.\n- **Middle Term(s) in $(a + b)^n$:**\n  - If $n$ is **even**: one middle term, $\\left(\\frac{n}{2} + 1\\right)\\text{th}$ term.\n  - If $n$ is **odd**: two middle terms, $\\left(\\frac{n+1}{2}\\right)\\text{th}$ and $\\left(\\frac{n+3}{2}\\right)\\text{th}$ terms.",
+      "questions": [
+        {
+          "question_tex": "What is the general term $T_{r+1}$ in the binomial expansion of $(a + b)^n$?",
+          "opt_a": "${}^n C_r\\, a^{n-r} b^r$",
+          "opt_b": "${}^n C_{r+1}\\, a^{n-r} b^r$",
+          "opt_c": "${}^n C_r\\, a^r b^{n-r}$",
+          "opt_d": "${}^n C_{r-1}\\, a^{n-r+1} b^{r-1}$",
+          "correct_idx": 0,
+          "explanation_tex": "In $(a + b)^n$, the $(r+1)\\text{th}$ term is $T_{r+1} = {}^n C_r\\, a^{n-r} b^r$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How many terms are in the expansion of $(x + y)^{12}$?",
+          "opt_a": "$11$",
+          "opt_b": "$12$",
+          "opt_c": "$13$",
+          "opt_d": "$24$",
+          "correct_idx": 2,
+          "explanation_tex": "For any positive integer $n$, $(a+b)^n$ has $n + 1$ terms, so $(x+y)^{12}$ has $13$ terms.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the sum of all binomial coefficients ${}^n C_0 + {}^n C_1 + \\dots + {}^n C_n$?",
+          "opt_a": "$n^2$",
+          "opt_b": "$2^n$",
+          "opt_c": "$2^{n-1}$",
+          "opt_d": "$n!$",
+          "correct_idx": 1,
+          "explanation_tex": "Setting $a = 1, b = 1$ in $(a+b)^n$ gives $(1+1)^n = 2^n = \\sum_{r=0}^n {}^n C_r$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "9. Sequences and Series",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "content": "# 9. Sequences and Series\n\n## Syllabus Topics (PDF)\n- **9.1–9.3** Introduction, Sequences & Series\n- **9.4** Arithmetic Progression (A.P.) & Arithmetic Mean (A.M.)\n- **9.5** Geometric Progression (G.P.) & Geometric Mean (G.M.)\n- **9.6** Relationship Between A.M. and G.M.\n- **9.7** Sum to $n$ Terms of Special Series\n\n## Progressions & Means\n- **A.P. (first term $a$, common difference $d$):**\n  - $n\\text{th}$ term: $a_n = a + (n-1)d$.\n  - Sum of $n$ terms: $S_n = \\frac{n}{2}[2a + (n-1)d] = \\frac{n}{2}(a + l)$.\n- **G.P. (first term $a$, common ratio $r$):**\n  - $n\\text{th}$ term: $a_n = ar^{n-1}$.\n  - Sum of $n$ terms ($r \\ne 1$): $S_n = \\frac{a(r^n - 1)}{r - 1} = \\frac{a(1 - r^n)}{1 - r}$.\n  - Infinite G.P. ($|r| < 1$): $S_\\infty = \\frac{a}{1 - r}$.\n- **AM-GM Inequality:** For any positive real numbers $a, b$, $A = \\frac{a+b}{2} \\ge G = \\sqrt{ab}$.\n- **Special Series Sums:**\n  - $\\sum_{k=1}^n k = \\frac{n(n+1)}{2}$, $\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}$, $\\sum_{k=1}^n k^3 = \\left[\\frac{n(n+1)}{2}\\right]^2$.",
+      "questions": [
+        {
+          "question_tex": "For any two positive real numbers $a$ and $b$, how are their Arithmetic Mean ($A$) and Geometric Mean ($G$) related?",
+          "opt_a": "$A < G$",
+          "opt_b": "$A \\ge G$",
+          "opt_c": "$A \\le G$",
+          "opt_d": "$A = 2G$",
+          "correct_idx": 1,
+          "explanation_tex": "$A - G = \\frac{a+b}{2} - \\sqrt{ab} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2} \\ge 0 \\implies A \\ge G$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the sum to infinity of a geometric progression with first term $a$ and common ratio $r$ satisfying $|r| < 1$?",
+          "opt_a": "$\\frac{a}{1 + r}$",
+          "opt_b": "$\\frac{a}{1 - r}$",
+          "opt_c": "$\\frac{a(1 - r)}{r}$",
+          "opt_d": "$\\frac{r}{1 - a}$",
+          "correct_idx": 1,
+          "explanation_tex": "As $n \\to \\infty$, $r^n \\to 0$ for $|r| < 1$, so $S_\\infty = \\frac{a}{1 - r}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the sum of cubes of the first $n$ natural numbers, $1^3 + 2^3 + \\dots + n^3$?",
+          "opt_a": "$\\frac{n(n+1)}{2}$",
+          "opt_b": "$\\frac{n(n+1)(2n+1)}{6}$",
+          "opt_c": "$\\left[\\frac{n(n+1)}{2}\\right]^2$",
+          "opt_d": "$n^2(n+1)^2$",
+          "correct_idx": 2,
+          "explanation_tex": "The sum of the first $n$ cubes equals the square of the sum of the first $n$ natural numbers: $\\left[\\frac{n(n+1)}{2}\\right]^2$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "10. Straight Lines",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "content": "# 10. Straight Lines\n\n## Syllabus Topics (PDF)\n- **10.1–10.2** Introduction & Slope of a Line (Parallel/Perpendicular Conditions, Angle Between Lines)\n- **10.3** Various Forms of the Equation of a Line (Point-slope, Two-point, Slope-intercept, Intercept, Normal)\n- **10.4** General Equation of a Line ($Ax + By + C = 0$)\n- **10.5** Distance of a Point From a Line & Distance Between Parallel Lines\n\n## Key Formulas\n- **Slope:** $m = \\tan\\theta = \\frac{y_2 - y_1}{x_2 - x_1}$. Parallel: $m_1 = m_2$; Perpendicular: $m_1 m_2 = -1$.\n- **Acute Angle $\\theta$ Between Two Lines:** $\\tan\\theta = \\left|\\frac{m_2 - m_1}{1 + m_1 m_2}\\right|$.\n- **Equation Forms:**\n  - Point-slope: $y - y_0 = m(x - x_0)$; Slope-intercept: $y = mx + c$.\n  - Intercept form: $\\frac{x}{a} + \\frac{y}{b} = 1$; Normal form: $x\\cos\\omega + y\\sin\\omega = p$.\n- **Distance from Point $(x_1, y_1)$ to $Ax + By + C = 0$:** $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$.\n- **Distance Between Parallel Lines $Ax + By + C_1 = 0$ and $Ax + By + C_2 = 0$:** $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$.",
+      "questions": [
+        {
+          "question_tex": "What is the perpendicular distance $d$ of a line $Ax + By + C = 0$ from a point $(x_1, y_1)$?",
+          "opt_a": "$\\frac{|Ax_1 + By_1 + C|}{A + B}$",
+          "opt_b": "$\\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$",
+          "opt_c": "$\\frac{Ax_1 + By_1 + C}{A^2 + B^2}$",
+          "opt_d": "$\\frac{|C|}{\\sqrt{A^2 + B^2}}$",
+          "correct_idx": 1,
+          "explanation_tex": "The perpendicular distance from $(x_1, y_1)$ to $Ax + By + C = 0$ is $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Two non-vertical lines with slopes $m_1$ and $m_2$ are perpendicular if and only if:",
+          "opt_a": "$m_1 = m_2$",
+          "opt_b": "$m_1 m_2 = 1$",
+          "opt_c": "$m_1 m_2 = -1$",
+          "opt_d": "$m_1 + m_2 = 0$",
+          "correct_idx": 2,
+          "explanation_tex": "For perpendicular lines $\\theta_2 = \\theta_1 + 90^\\circ$, so $m_2 = -\\cot\\theta_1 = -1/m_1 \\implies m_1 m_2 = -1$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the distance between the parallel lines $3x - 4y + 7 = 0$ and $3x - 4y + 5 = 0$?",
+          "opt_a": "$\\frac{2}{5}$",
+          "opt_b": "$\\frac{12}{5}$",
+          "opt_c": "$2$",
+          "opt_d": "$\\frac{2}{7}$",
+          "correct_idx": 0,
+          "explanation_tex": "$d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}} = \\frac{|7 - 5|}{\\sqrt{3^2 + (-4)^2}} = \\frac{2}{5}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "11. Conic Sections",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "content": "# 11. Conic Sections\n\n## Syllabus Topics (PDF)\n- **11.1–11.2** Introduction & Sections of a Cone\n- **11.3** Circle\n- **11.4** Parabola\n- **11.5** Ellipse\n- **11.6** Hyperbola\n\n## Standard Equations & Key Parameters\n- **Circle:** $(x - h)^2 + (y - k)^2 = r^2$ (centre $(h, k)$, radius $r$).\n- **Parabola ($y^2 = 4ax$, $a > 0$):** Vertex $(0,0)$, Focus $(a, 0)$, Directrix $x = -a$, Latus rectum $= 4a$.\n- **Ellipse ($\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, $a > b$):**\n  - Foci $(\\pm c, 0)$ where $c^2 = a^2 - b^2$; Eccentricity $e = \\frac{c}{a} < 1$.\n  - Major axis $= 2a$, Minor axis $= 2b$, Latus rectum $= \\frac{2b^2}{a}$.\n- **Hyperbola ($\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$):**\n  - Foci $(\\pm c, 0)$ where $c^2 = a^2 + b^2$; Eccentricity $e = \\frac{c}{a} > 1$.\n  - Transverse axis $= 2a$, Conjugate axis $= 2b$, Latus rectum $= \\frac{2b^2}{a}$.",
+      "questions": [
+        {
+          "question_tex": "What is the length of the latus rectum of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ (with $a > b$)?",
+          "opt_a": "$4a$",
+          "opt_b": "$\\frac{2b^2}{a}$",
+          "opt_c": "$\\frac{b^2}{a}$",
+          "opt_d": "$\\frac{2a^2}{b}$",
+          "correct_idx": 1,
+          "explanation_tex": "For an ellipse with semi-major axis $a$ and semi-minor axis $b$, the latus rectum length is $\\frac{2b^2}{a}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "For the parabola $y^2 = 12x$, what are the coordinates of its focus and the length of its latus rectum?",
+          "opt_a": "Focus $(3, 0)$, latus rectum $12$",
+          "opt_b": "Focus $(0, 3)$, latus rectum $12$",
+          "opt_c": "Focus $(6, 0)$, latus rectum $6$",
+          "opt_d": "Focus $(12, 0)$, latus rectum $3$",
+          "correct_idx": 0,
+          "explanation_tex": "Comparing with $y^2 = 4ax$ gives $4a = 12 \\implies a = 3$, so focus is $(3, 0)$ and latus rectum is $4a = 12$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the eccentricity $e$ of a hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$?",
+          "opt_a": "$e = 0$",
+          "opt_b": "$0 < e < 1$",
+          "opt_c": "$e = 1$",
+          "opt_d": "$e > 1$",
+          "correct_idx": 3,
+          "explanation_tex": "For a hyperbola $c = \\sqrt{a^2 + b^2} > a$, hence eccentricity $e = c/a > 1$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "12. Introduction to Three Dimensional Geometry",
+      "valuation_marks": 5,
+      "est_hours": 5.0,
+      "content": "# 12. Introduction to Three Dimensional Geometry\n\n## Syllabus Topics (PDF)\n- **12.1–12.2** Introduction, Coordinate Axes & Coordinate Planes (8 Octants)\n- **12.3** Coordinates of a Point in Space\n- **12.4** Distance Between Two Points\n- **12.5** Section Formula (Internal, External, Midpoint & Centroid)\n\n## Core Formulas\n- **Coordinate Planes:** $XY$-plane ($z = 0$), $YZ$-plane ($x = 0$), $ZX$-plane ($y = 0$). Three planes divide space into **8 octants**.\n- **Distance Formula:** $PQ = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.\n- **Section Formula (Internal division in ratio $m : n$):** $\\left(\\frac{mx_2 + nx_1}{m+n}, \\frac{my_2 + ny_1}{m+n}, \\frac{mz_2 + nz_1}{m+n}\\right)$ (replace $+$ with $-$ for external division).\n- **Midpoint:** $\\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}, \\frac{z_1+z_2}{2}\\right)$.\n- **Centroid of Triangle:** $\\left(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3}, \\frac{z_1+z_2+z_3}{3}\\right)$.",
+      "questions": [
+        {
+          "question_tex": "What is the distance between two points $P(x_1, y_1, z_1)$ and $Q(x_2, y_2, z_2)$ in 3D space?",
+          "opt_a": "$\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$",
+          "opt_b": "$|x_2-x_1| + |y_2-y_1| + |z_2-z_1|$",
+          "opt_c": "$(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2$",
+          "opt_d": "$\\sqrt{x_1 x_2 + y_1 y_2 + z_1 z_2}$",
+          "correct_idx": 0,
+          "explanation_tex": "Extending Pythagoras' theorem to three dimensions gives $PQ = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "A point lies on the $XZ$-plane. What can be said about its $y$-coordinate?",
+          "opt_a": "$y = 1$",
+          "opt_b": "$y = 0$",
+          "opt_c": "$x = 0$",
+          "opt_d": "$z = 0$",
+          "correct_idx": 1,
+          "explanation_tex": "Every point in the $XZ$-plane has coordinates of the form $(x, 0, z)$, so $y = 0$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Into how many octants do the three mutually perpendicular coordinate planes divide 3D space?",
+          "opt_a": "$4$",
+          "opt_b": "$6$",
+          "opt_c": "$8$",
+          "opt_d": "$12$",
+          "correct_idx": 2,
+          "explanation_tex": "The $XY$, $YZ$, and $ZX$ planes divide space into $2^3 = 8$ octants.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "13. Limits and Derivatives",
+      "valuation_marks": 9,
+      "est_hours": 11.0,
+      "content": "# 13. Limits and Derivatives\n\n## Syllabus Topics (PDF)\n- **13.1–13.2** Introduction & Intuitive Idea of Derivatives\n- **13.3** Limits (Algebra of Limits, Polynomial & Rational Functions)\n- **13.4** Limits of Trigonometric Functions (Sandwich Theorem)\n- **13.5** Derivatives (First Principle, Product & Quotient Rules, Standard Derivatives)\n\n## Standard Limits\n- $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$\n- $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$ and $\\lim_{x \\to 0} \\frac{1 - \\cos x}{x} = 0$\n\n## Derivatives & Rules\n- **First Principle:** $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h}$.\n- **Product Rule:** $(uv)' = u'v + uv'$; **Quotient Rule:** $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.\n- **Standard Derivatives:**\n  - $\\frac{d}{dx}(x^n) = nx^{n-1}$\n  - $\\frac{d}{dx}(\\sin x) = \\cos x$, $\\frac{d}{dx}(\\cos x) = -\\sin x$, $\\frac{d}{dx}(\\tan x) = \\sec^2 x$\n  - $\\frac{d}{dx}(\\cot x) = -\\csc^2 x$, $\\frac{d}{dx}(\\sec x) = \\sec x\\tan x$, $\\frac{d}{dx}(\\csc x) = -\\csc x\\cot x$.",
+      "questions": [
+        {
+          "question_tex": "Evaluate $\\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x}$.",
+          "opt_a": "$1$",
+          "opt_b": "$2$",
+          "opt_c": "$4$",
+          "opt_d": "$0$",
+          "correct_idx": 1,
+          "explanation_tex": "$\\lim_{x \\to 0} \\frac{\\sin 4x}{4x} \\cdot \\frac{2x}{\\sin 2x} \\cdot 2 = 1 \\cdot 1 \\cdot 2 = 2$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the derivative of $f(x) = \\tan x$ with respect to $x$?",
+          "opt_a": "$\\cot x$",
+          "opt_b": "$\\sec x \\tan x$",
+          "opt_c": "$\\sec^2 x$",
+          "opt_d": "$-\\csc^2 x$",
+          "correct_idx": 2,
+          "explanation_tex": "By quotient rule on $\\frac{\\sin x}{\\cos x}$: $\\frac{\\cos^2 x + \\sin^2 x}{\\cos^2 x} = \\sec^2 x$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a}$ for any positive integer $n$?",
+          "opt_a": "$a^{n-1}$",
+          "opt_b": "$n a^{n-1}$",
+          "opt_c": "$n a^n$",
+          "opt_d": "$(n-1)a^n$",
+          "correct_idx": 1,
+          "explanation_tex": "Standard algebraic limit theorem: $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "14. Mathematical Reasoning",
+      "valuation_marks": 4,
+      "est_hours": 4.0,
+      "content": "# 14. Mathematical Reasoning\n\n## Syllabus Topics (PDF)\n- **14.1–14.2** Introduction & Mathematically Acceptable Statements\n- **14.3** New Statements from Old (Negation, Compound Statements)\n- **14.4** Special Words/Phrases ('And', 'Or', Quantifiers $\\forall, \\exists$)\n- **14.5** Implications (If-then, Converse, Contrapositive, If and only if)\n- **14.6** Validating Statements (Direct, Contrapositive, Contradiction, Counterexample)\n\n## Key Logical Rules\n- **Statement:** A sentence that is definitively either true or false, not both.\n- **Connectives:**\n  - \"$p$ and $q$\" ($p \\land q$) is true only when **both** $p$ and $q$ are true.\n  - \"$p$ or $q$\" ($p \\lor q$) is true when at least one of $p, q$ is true.\n- **Implication ($p \\Rightarrow q$):**\n  - **Converse:** $q \\Rightarrow p$.\n  - **Contrapositive:** $\\sim q \\Rightarrow \\sim p$ (logically equivalent to $p \\Rightarrow q$).\n  - **Biconditional ($p \\Leftrightarrow q$):** \"$p$ if and only if $q$\".\n- **Validation:** A single **counterexample** suffices to disprove a universal statement.",
+      "questions": [
+        {
+          "question_tex": "What is the contrapositive of the implication $p \\Rightarrow q$?",
+          "opt_a": "$q \\Rightarrow p$",
+          "opt_b": "$\\sim p \\Rightarrow \\sim q$",
+          "opt_c": "$\\sim q \\Rightarrow \\sim p$",
+          "opt_d": "$p \\land \\sim q$",
+          "correct_idx": 2,
+          "explanation_tex": "The contrapositive of 'If $p$ then $q$' is 'If not $q$ then not $p$' ($\\sim q \\Rightarrow \\sim p$), which is logically equivalent to $p \\Rightarrow q$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which of the following is the converse of $p \\Rightarrow q$?",
+          "opt_a": "$\\sim q \\Rightarrow \\sim p$",
+          "opt_b": "$q \\Rightarrow p$",
+          "opt_c": "$\\sim p \\Rightarrow q$",
+          "opt_d": "$p \\lor q$",
+          "correct_idx": 1,
+          "explanation_tex": "Swapping hypothesis and conclusion gives the converse: $q \\Rightarrow p$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "A compound statement with the connective 'AND' ($p \\land q$) is true when:",
+          "opt_a": "At least one component is true",
+          "opt_b": "Both component statements are true",
+          "opt_c": "Both component statements are false",
+          "opt_d": "Exactly one component is true",
+          "correct_idx": 1,
+          "explanation_tex": "Conjunction $p \\land q$ is true if and only if both $p$ and $q$ are true.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "15. Statistics",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 15. Statistics\n\n## Syllabus Topics (PDF)\n- **15.1–15.3** Introduction, Measures of Dispersion & Range\n- **15.4** Mean Deviation (About Mean & About Median)\n- **15.5** Variance and Standard Deviation\n- **15.6** Analysis of Frequency Distributions (Coefficient of Variation)\n\n## Core Formulas\n- **Range:** Maximum value $-$ Minimum value.\n- **Mean Deviation about $a$ (Mean $\\bar{x}$ or Median $M$):**\n  - Ungrouped: $\\text{M.D.}(a) = \\frac{1}{n}\\sum_{i=1}^n |x_i - a|$; Grouped: $\\frac{1}{N}\\sum f_i |x_i - a|$.\n- **Variance ($\\sigma^2$):**\n  - Ungrouped: $\\sigma^2 = \\frac{1}{n}\\sum_{i=1}^n (x_i - \\bar{x})^2 = \\frac{1}{n}\\sum x_i^2 - \\bar{x}^2$.\n  - Grouped: $\\sigma^2 = \\frac{1}{N}\\sum f_i (x_i - \\bar{x})^2$.\n- **Standard Deviation:** $\\sigma = \\sqrt{\\text{Variance}}$. Adding a constant leaves $\\sigma$ unchanged; multiplying by $k$ scales $\\sigma$ by $|k|$.\n- **Coefficient of Variation (C.V.):** $\\text{C.V.} = \\frac{\\sigma}{\\bar{x}} \\times 100$ (lower C.V. $\\implies$ more consistent/less variable).",
+      "questions": [
+        {
+          "question_tex": "If the variance of a dataset is $36$, what is its standard deviation $\\sigma$?",
+          "opt_a": "$18$",
+          "opt_b": "$6$",
+          "opt_c": "$1296$",
+          "opt_d": "$36$",
+          "correct_idx": 1,
+          "explanation_tex": "Standard deviation is the positive square root of variance: $\\sigma = \\sqrt{36} = 6$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "How is the Coefficient of Variation (C.V.) defined for a distribution with mean $\\bar{x}$ and standard deviation $\\sigma$?",
+          "opt_a": "$\\frac{\\bar{x}}{\\sigma} \\times 100$",
+          "opt_b": "$\\frac{\\sigma}{\\bar{x}} \\times 100$",
+          "opt_c": "$\\frac{\\sigma^2}{\\bar{x}} \\times 100$",
+          "opt_d": "$\\sigma \\cdot \\bar{x}$",
+          "correct_idx": 1,
+          "explanation_tex": "Coefficient of variation is the dimensionless ratio $\\text{C.V.} = \\frac{\\sigma}{\\bar{x}} \\times 100$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If each observation in a dataset with variance $16$ is multiplied by $3$, what is the new variance?",
+          "opt_a": "$16$",
+          "opt_b": "$48$",
+          "opt_c": "$144$",
+          "opt_d": "$19$",
+          "correct_idx": 2,
+          "explanation_tex": "Scaling every observation by $k$ multiplies variance by $k^2$, so new variance $= 3^2 \\times 16 = 144$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "16. Probability",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 16. Probability\n\n## Syllabus Topics (PDF)\n- **16.1–16.2** Introduction, Random Experiments & Sample Space\n- **16.3** Events (Impossible, Sure, Simple, Compound, Mutually Exclusive, Exhaustive)\n- **16.4** Axiomatic Approach to Probability\n\n## Axioms & Theorems\n- **Axioms:** For any event $E \\subseteq S$: $0 \\le P(E) \\le 1$, $P(S) = 1$, and for mutually exclusive events $A \\cap B = \\emptyset$, $P(A \\cup B) = P(A) + P(B)$.\n- **Equally Likely Outcomes:** $P(E) = \\frac{n(E)}{n(S)}$.\n- **Addition Theorem:** $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.\n- **Complementary Event:** $P(\\text{not } A) = P(A') = 1 - P(A)$.\n- **De Morgan's Probability Laws:** $P(A' \\cap B') = 1 - P(A \\cup B)$ and $P(A' \\cup B') = 1 - P(A \\cap B)$.",
+      "questions": [
+        {
+          "question_tex": "For any two events $A$ and $B$ in a sample space $S$, what is $P(A \\cup B)$?",
+          "opt_a": "$P(A) + P(B)$",
+          "opt_b": "$P(A) + P(B) - P(A \\cap B)$",
+          "opt_c": "$P(A) \\cdot P(B)$",
+          "opt_d": "$1 - P(A \\cap B)$",
+          "correct_idx": 1,
+          "explanation_tex": "By the addition theorem of probability, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Two events $A$ and $B$ are mutually exclusive if:",
+          "opt_a": "$A \\cup B = S$",
+          "opt_b": "$A \\cap B = \\emptyset$",
+          "opt_c": "$P(A) = P(B)$",
+          "opt_d": "$A \\subseteq B$",
+          "correct_idx": 1,
+          "explanation_tex": "Mutually exclusive events cannot occur simultaneously, meaning $A \\cap B = \\emptyset$ and $P(A \\cap B) = 0$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If $P(A) = 0.42$, $P(B) = 0.48$, and $P(A \\cap B) = 0.16$, what is $P(A \\cup B)$?",
+          "opt_a": "$0.90$",
+          "opt_b": "$0.74$",
+          "opt_c": "$0.64$",
+          "opt_d": "$0.26$",
+          "correct_idx": 1,
+          "explanation_tex": "$P(A \\cup B) = 0.42 + 0.48 - 0.16 = 0.74$.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "1. The Living World",
+      "valuation_marks": 3,
+      "est_hours": 4.0,
+      "content": "# 1. The Living World\n\n## Syllabus Topics (PDF — Unit I)\n- **1.1** What is 'Living'?\n- **1.2** Diversity in the Living World (Binomial Nomenclature)\n- **1.3** Taxonomic Categories (Taxonomic Hierarchy)\n- **1.4** Taxonomical Aids (Herbarium, Botanical Gardens, Museums, Zoological Parks, Keys)\n\n## Core Concepts\n- **Defining Properties of Life:** Metabolism, cellular organisation, and consciousness (self-consciousness in humans). Growth and reproduction are **non-defining** (non-living objects grow by accretion; mules/worker bees are sterile).\n- **Binomial Nomenclature (Carolus Linnaeus):** Each scientific name has two Latinised parts: *Genus* (capitalised) + *species epithet* (lowercase), italicised in print or separately underlined when handwritten (e.g., *Mangifera indica* Linn.). Rules governed by **ICBN** (plants) and **ICZN** (animals).\n- **Taxonomic Hierarchy (Descending):** Kingdom $\\to$ Phylum/Division $\\to$ Class $\\to$ Order $\\to$ Family $\\to$ Genus $\\to$ Species (basic unit of classification).\n- **Taxonomical Aids:** Herbarium (dried, pressed plant specimens), Botanical gardens (living plants, e.g., Kew, IBG Howrah), Zoological parks (*ex-situ* animals), Analytical **Key** (based on contrasting pairs called **couplets**, each statement is a **lead**), Flora, Manuals, Monographs.",
+      "questions": [
+        {
+          "question_tex": "Which of the following is considered a defining property of all living organisms without exception?",
+          "opt_a": "Reproduction",
+          "opt_b": "External growth",
+          "opt_c": "Cellular organisation and metabolism",
+          "opt_d": "Locomotion",
+          "correct_idx": 2,
+          "explanation_tex": "Cellular organisation, metabolism, and consciousness are defining properties of life, whereas sterile organisms like mules do not reproduce.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In the taxonomic hierarchy, which sequence is arranged in correct descending order?",
+          "opt_a": "Kingdom $\\to$ Class $\\to$ Phylum $\\to$ Order $\\to$ Family $\\to$ Genus $\\to$ Species",
+          "opt_b": "Kingdom $\\to$ Phylum $\\to$ Class $\\to$ Order $\\to$ Family $\\to$ Genus $\\to$ Species",
+          "opt_c": "Kingdom $\\to$ Phylum $\\to$ Order $\\to$ Class $\\to$ Family $\\to$ Species $\\to$ Genus",
+          "opt_d": "Phylum $\\to$ Kingdom $\\to$ Class $\\to$ Family $\\to$ Order $\\to$ Genus $\\to$ Species",
+          "correct_idx": 1,
+          "explanation_tex": "The seven obligate categories from highest to lowest are Kingdom, Phylum/Division, Class, Order, Family, Genus, and Species.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In a taxonomical key, each contrasting pair of characters used for identification is called a:",
+          "opt_a": "Taxon",
+          "opt_b": "Monograph",
+          "opt_c": "Couplet",
+          "opt_d": "Lead",
+          "correct_idx": 2,
+          "explanation_tex": "Keys are based on contrasting characters generally in a pair called a couplet, and each statement in the key is called a lead.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "2. Biological Classification",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 2. Biological Classification\n\n## Syllabus Topics (PDF — Unit I)\n- **2.1** Kingdom Monera (Archaebacteria, Eubacteria, Mycoplasma)\n- **2.2** Kingdom Protista (Chrysophytes, Dinoflagellates, Euglenoids, Slime Moulds, Protozoans)\n- **2.3** Kingdom Fungi (Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes)\n- **2.4–2.5** Kingdom Plantae & Kingdom Animalia\n- **2.6** Viruses, Viroids and Lichens\n\n## Five-Kingdom Classification (R.H. Whittaker, 1969)\nCriteria: Cell structure, thallus organisation, mode of nutrition, reproduction, phylogenetic relationships.\n- **Monera (Prokaryotes):** Archaebacteria (halophiles, thermoacidophiles, methanogens); Eubacteria (cyanobacteria with heterocysts like *Nostoc*/*Anabaena* for $N_2$ fixation); **Mycoplasma** (smallest living cells, lack cell wall, survive without $O_2$).\n- **Protista (Unicellular Eukaryotes):** Chrysophytes (diatoms — silica shells form diatomaceous earth), Dinoflagellates (red tide — *Gonyaulax*), Euglenoids (pellicle, mixotrophic), Slime moulds, Protozoans.\n- **Fungi (Heterotrophic, Chitin cell wall):** Sexual cycle: Plasmogamy $\\to$ Karyogamy $\\to$ Meiosis. Classes: Phycomycetes (aseptate/coenocytic, *Rhizopus*), Ascomycetes (sac fungi, *Yeast*, *Penicillium*, *Neurospora*), Basidiomycetes (mushrooms, *Puccinia*), Deuteromycetes (imperfect fungi, sexual stage unknown).\n- **Acellular & Symbiotic:** Viruses (obligate parasites; D.J. Ivanowsky, M.W. Beijerinck, W.M. Stanley), **Viroids** (T.O. Diener — free RNA lacking protein coat, potato spindle tuber disease), **Lichens** (algal phycobiont + fungal mycobiont; pollution indicators).",
+      "questions": [
+        {
+          "question_tex": "Which organisms are the smallest known living cells that completely lack a cell wall and can survive without oxygen?",
+          "opt_a": "Cyanobacteria",
+          "opt_b": "Methanogens",
+          "opt_c": "Mycoplasma",
+          "opt_d": "Diatoms",
+          "correct_idx": 2,
+          "explanation_tex": "Mycoplasma are wall-less prokaryotes capable of surviving without oxygen and are pathogenic to plants and animals.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Viroids, discovered by T.O. Diener in 1971, differ from viruses because viroids consist of:",
+          "opt_a": "DNA molecules without a protein coat",
+          "opt_b": "Free RNA of low molecular weight without a protein coat",
+          "opt_c": "Only infectious protein molecules",
+          "opt_d": "Double-stranded RNA enclosed in a capsid",
+          "correct_idx": 1,
+          "explanation_tex": "Viroids are infectious agents smaller than viruses, composed solely of free low-molecular-weight RNA lacking a protein coat.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which fungal class is commonly known as 'imperfect fungi' because only asexual or vegetative phases are known?",
+          "opt_a": "Phycomycetes",
+          "opt_b": "Ascomycetes",
+          "opt_c": "Basidiomycetes",
+          "opt_d": "Deuteromycetes",
+          "correct_idx": 3,
+          "explanation_tex": "Deuteromycetes reproduce only by asexual spores (conidia); once sexual stages are discovered, members are moved to Ascomycetes or Basidiomycetes.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "3. Plant Kingdom",
+      "valuation_marks": 5,
+      "est_hours": 6.5,
+      "content": "# 3. Plant Kingdom\n\n## Syllabus Topics (PDF — Unit I)\n- **3.1** Algae (Chlorophyceae, Phaeophyceae, Rhodophyceae)\n- **3.2** Bryophytes (Liverworts & Mosses)\n- **3.3** Pteridophytes\n- **3.4** Gymnosperms\n- **3.5** Angiosperms\n- **3.6** Plant Life Cycles and Alternation of Generations\n\n## Major Plant Groups\n- **Algae:**\n  - *Chlorophyceae* (Green): Chl $a, b$; starch stored in pyrenoids; cellulose wall (*Chlamydomonas, Volvox, Spirogyra*).\n  - *Phaeophyceae* (Brown): Chl $a, c$, fucoxanthin; mannitol/laminarin; algin wall (*Ectocarpus, Laminaria, Sargassum*).\n  - *Rhodophyceae* (Red): Chl $a, d$, phycoerythrin; floridean starch; agar from *Gelidium*/*Gracilaria*.\n- **Bryophytes (\"Amphibians of Plant Kingdom\"):** Dominant gametophyte; depend on water for fertilisation; lack true roots/vascular tissue. Liverworts (*Marchantia*) and Mosses (*Funaria, Sphagnum* — protonema + leafy stage).\n- **Pteridophytes:** First terrestrial plants with vascular tissues (xylem & phloem); dominant sporophyte. Mostly homosporous; *Selaginella* & *Salvinia* are **heterosporous** (precursor to seed habit).\n- **Gymnosperms:** Naked ovules/seeds (*Cycas* — coralloid roots with $N_2$-fixing cyanobacteria; *Pinus* — mycorrhiza; *Sequoia*).\n- **Angiosperms:** Enclosed seeds in fruits; unique **double fertilisation** (syngamy $\\to$ diploid zygote $2n$; triple fusion $\\to$ triploid PEN $3n$).\n- **Life Cycles:** Haplontic (most algae), Diplontic (*Fucus*, gymnosperms, angiosperms), Haplo-diplontic (bryophytes, pteridophytes, *Ectocarpus*, *Polysiphonia*, kelps).",
+      "questions": [
+        {
+          "question_tex": "Which stored food material is characteristic of red algae (Rhodophyceae)?",
+          "opt_a": "Mannitol and laminarin",
+          "opt_b": "Floridean starch",
+          "opt_c": "True starch in pyrenoids",
+          "opt_d": "Glycogen only",
+          "correct_idx": 1,
+          "explanation_tex": "Red algae store food as floridean starch, which is structurally very similar to amylopectin and glycogen.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which pair of pteridophytes is heterosporous, representing an important evolutionary step toward the seed habit?",
+          "opt_a": "Equisetum and Dryopteris",
+          "opt_b": "Selaginella and Salvinia",
+          "opt_c": "Lycopodium and Pteris",
+          "opt_d": "Psilotum and Adiantum",
+          "correct_idx": 1,
+          "explanation_tex": "Genera like *Selaginella* and *Salvinia* produce two kinds of spores — macro (large) and micro (small) spores.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In angiosperms, double fertilisation results in the formation of:",
+          "opt_a": "Two diploid zygotes",
+          "opt_b": "A diploid zygote and a triploid primary endosperm nucleus (PEN)",
+          "opt_c": "A haploid embryo and a diploid endosperm",
+          "opt_d": "A diploid endosperm and a triploid zygote",
+          "correct_idx": 1,
+          "explanation_tex": "One male gamete fuses with the egg (syngamy $\\to 2n$ zygote) and the other fuses with the diploid secondary nucleus (triple fusion $\\to 3n$ PEN).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "4. Animal Kingdom",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "content": "# 4. Animal Kingdom\n\n## Syllabus Topics (PDF — Unit I)\n- **4.1** Basis of Classification (Levels of Organisation, Symmetry, Germ Layers, Coelom, Segmentation, Notochord)\n- **4.2** Classification of Animals (Porifera to Chordata)\n\n## Non-Chordate Phyla Highlights\n- **Porifera:** Cellular level, asymmetrical, water canal system (ostia $\\to$ spongocoel $\\to$ osculum), choanocytes (*Sycon, Spongilla*).\n- **Coelenterata (Cnidaria):** Tissue level, radial, diploblastic, cnidoblasts, polyp & medusa metagenesis (*Obelia, Hydra, Aurelia*).\n- **Ctenophora:** Exclusively marine, comb plates (8 rows), bioluminescence (*Pleurobrachia*).\n- **Platyhelminthes:** Bilateral, triploblastic, acoelomate, flame cells for osmoregulation (*Taenia, Fasciola*).\n- **Aschelminthes:** Pseudocoelomate, complete alimentary canal (*Ascaris, Wuchereria*).\n- **Annelida:** True coelomate, metameric segmentation, nephridia, closed circulation (*Pheretima, Nereis, Hirudinaria*).\n- **Arthropoda:** Largest phylum, chitinous exoskeleton, jointed appendages, Malpighian tubules (*Apis, Anopheles, Limulus*).\n- **Mollusca:** Second largest phylum, muscular foot, mantle, radula (*Pila, Octopus*).\n- **Echinodermata:** Adults radial (larvae bilateral), calcareous ossicles, **water vascular system** (*Asterias*).\n- **Hemichordata:** Proboscis, collar, trunk; stomochord (*Balanoglossus*).\n\n## Phylum Chordata\nFundamental features: Notochord, dorsal hollow nerve cord, paired pharyngeal gill slits, post-anal tail.\n- **Subphyla:** Urochordata (*Ascidia*), Cephalochordata (*Branchiostoma*), Vertebrata:\n  - Cyclostomata (jawless, *Petromyzon*); Chondrichthyes (cartilaginous, placoid scales, no air bladder, *Scoliodon*); Osteichthyes (bony, operculum, air bladder); Amphibia (3-chambered heart, moist skin); Reptilia (dry scaly skin, 3-chambered heart except crocodile = 4); Aves (feathers, pneumatic bones, warm-blooded, 4-chambered heart); Mammalia (mammary glands, hair, viviparous except *Ornithorhynchus*).",
+      "questions": [
+        {
+          "question_tex": "Which phylum is uniquely characterised by a water vascular system used for locomotion, food capture, and respiration?",
+          "opt_a": "Porifera",
+          "opt_b": "Mollusca",
+          "opt_c": "Echinodermata",
+          "opt_d": "Coelenterata",
+          "correct_idx": 2,
+          "explanation_tex": "Echinoderms possess a unique water vascular system (not to be confused with the water canal system of Porifera).",
+          "marks": 1
+        },
+        {
+          "question_tex": "Flame cells (solenocytes) serve as osmoregulatory and excretory structures in:",
+          "opt_a": "Annelida",
+          "opt_b": "Platyhelminthes",
+          "opt_c": "Arthropoda",
+          "opt_d": "Aschelminthes",
+          "correct_idx": 1,
+          "explanation_tex": "Specialised flame cells help in osmoregulation and excretion in flatworms (Platyhelminthes).",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which group of animals is pseudocoelomate?",
+          "opt_a": "Platyhelminthes",
+          "opt_b": "Aschelminthes",
+          "opt_c": "Annelida",
+          "opt_d": "Mollusca",
+          "correct_idx": 1,
+          "explanation_tex": "In Aschelminthes, the body cavity is not lined by mesoderm; instead, mesoderm appears as scattered pouches between ectoderm and endoderm.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "5. Morphology of Flowering Plants",
+      "valuation_marks": 5,
+      "est_hours": 6.5,
+      "content": "# 5. Morphology of Flowering Plants\n\n## Syllabus Topics (PDF — Unit II)\n- **5.1–5.3** The Root, The Stem, The Leaf (Venation, Phyllotaxy, Modifications)\n- **5.4–5.5** The Inflorescence (Racemose & Cymose) & The Flower (Symmetry, Aestivation, Placentation)\n- **5.6–5.7** The Fruit & The Seed (Dicot & Monocot)\n- **5.8–5.9** Semi-technical Description & Important Families (Fabaceae, Solanaceae, Liliaceae)\n\n## Core Morphology Concepts\n- **Roots:** Tap root (dicots), Fibrous root (monocots), Adventitious (banyan prop roots, maize stilt roots, *Rhizophora* pneumatophores).\n- **Phyllotaxy:** Alternate (*China rose, mustard*), Opposite (*Calotropis, guava*), Whorled (*Alstonia*).\n- **Flower Ovary Positions:** Hypogynous (superior ovary — mustard, brinjal), Perigynous (half-inferior — plum, rose, peach), Epigynous (inferior — guava, cucumber, ray florets of sunflower).\n- **Aestivation:** Valvate (*Calotropis*), Twisted (China rose, cotton), Imbricate (*Cassia, gulmohur*), Vexillary/Papilionaceous (pea, bean).\n- **Placentation:** Marginal (pea), Axile (tomato, lemon), Parietal (mustard, *Argemone*), Free central (*Dianthus, Primrose*), Basal (sunflower, marigold).\n- **Key Families:**\n  - **Fabaceae:** Zygomorphic, vexillary corolla, diadelphous stamens $(9)+1$, marginal placentation.\n  - **Solanaceae:** Actinomorphic, gamosepalous/gamopetalous, epipetalous stamens, swollen axile placenta.\n  - **Liliaceae:** Trimerous, perianth $P_{(3+3)}$, epiphyllous stamens, tricarpellary syncarpous superior ovary.",
+      "questions": [
+        {
+          "question_tex": "Pneumatophores (respiratory roots growing vertically upwards out of marshy soil) are found in:",
+          "opt_a": "Banyan",
+          "opt_b": "Maize",
+          "opt_c": "Rhizophora",
+          "opt_d": "Turnip",
+          "correct_idx": 2,
+          "explanation_tex": "In swampy areas, *Rhizophora* develops negatively geotropic roots called pneumatophores to obtain oxygen for respiration.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Vexillary aestivation and diadelphous stamens $(9)+1$ are diagnostic features of which family?",
+          "opt_a": "Solanaceae",
+          "opt_b": "Fabaceae",
+          "opt_c": "Liliaceae",
+          "opt_d": "Brassicaceae",
+          "correct_idx": 1,
+          "explanation_tex": "Family Fabaceae (pea, bean) has papilionaceous corolla (standard, wings, keel — vexillary aestivation) and diadelphous stamens.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which type of placentation is seen in *Dianthus* and *Primrose*?",
+          "opt_a": "Axile",
+          "opt_b": "Parietal",
+          "opt_c": "Free central",
+          "opt_d": "Basal",
+          "correct_idx": 2,
+          "explanation_tex": "In free central placentation, ovules are borne on a central axis with septa absent, as in *Dianthus* and *Primrose*.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "6. Anatomy of Flowering Plants",
+      "valuation_marks": 5,
+      "est_hours": 6.5,
+      "content": "# 6. Anatomy of Flowering Plants\n\n## Syllabus Topics (PDF — Unit II)\n- **6.1** The Tissues (Meristematic & Permanent: Simple and Complex)\n- **6.2** The Tissue System (Epidermal, Ground, Vascular)\n- **6.3** Anatomy of Dicotyledonous and Monocotyledonous Plants (Root, Stem, Leaf)\n- **6.4** Secondary Growth (Vascular Cambium, Cork Cambium, Heartwood/Sapwood)\n\n## Tissues & Vascular Bundles\n- **Meristems:** Apical, Intercalary (grasses), Lateral (vascular & cork cambium).\n- **Simple Permanent:** Parenchyma (living, thin walls), Collenchyma (living, thickened corners — mechanical support in young dicot stems), Sclerenchyma (dead, lignified — fibres & sclereids).\n- **Complex Tissues:** Xylem (tracheids, vessels, xylem fibres, xylem parenchyma; angiosperms have vessels) and Phloem (sieve tube elements — enucleate at maturity, companion cells, phloem parenchyma, phloem fibres).\n- **Vascular Bundles:** Radial (roots), Conjoint open (with cambium — dicot stems), Conjoint closed (no cambium — monocot stems).\n\n## Dicot vs Monocot & Secondary Growth\n- **Roots:** Exarch protoxylem; Casparian strips (suberin) in endodermis. Dicot root: 2–4 xylem patches, small pith; Monocot root: polyarch ($>6$), large pith.\n- **Stems:** Endarch protoxylem. Dicot stem: vascular bundles in a ring (open); Monocot stem: scattered closed bundles, water-containing cavities.\n- **Leaves:** Dicot (dorsiventral, palisade + spongy mesophyll); Monocot (isobilateral, bulliform cells for leaf rolling).\n- **Secondary Growth (Dicots):** Vascular cambium forms secondary xylem (inside) and secondary phloem (outside); cork cambium (phellogen) forms phellem (cork) and phelloderm — together called **periderm**. Lenticels permit gas exchange.",
+      "questions": [
+        {
+          "question_tex": "Casparian strips made of waxy suberin are characteristically present in the:",
+          "opt_a": "Epidermis of stems",
+          "opt_b": "Endodermis of roots",
+          "opt_c": "Pericycle of leaves",
+          "opt_d": "Hypodermis of monocot stems",
+          "correct_idx": 1,
+          "explanation_tex": "Tangential and radial walls of root endodermal cells have suberin-impregnated Casparian strips that regulate water entry into the stele.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Conjoint, closed, and scattered vascular bundles without cambium are characteristic of:",
+          "opt_a": "Dicot root",
+          "opt_b": "Monocot root",
+          "opt_c": "Dicot stem",
+          "opt_d": "Monocot stem",
+          "correct_idx": 3,
+          "explanation_tex": "Monocot stems lack cambium (closed bundles) and have vascular bundles scattered throughout the ground tissue.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Together, phellogen (cork cambium), phellem (cork), and phelloderm (secondary cortex) are collectively known as:",
+          "opt_a": "Stele",
+          "opt_b": "Periderm",
+          "opt_c": "Bark",
+          "opt_d": "Heartwood",
+          "correct_idx": 1,
+          "explanation_tex": "Phellogen, phellem, and phelloderm collectively constitute the periderm formed during secondary growth.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "7. Structural Organisation in Animals",
+      "valuation_marks": 5,
+      "est_hours": 6.5,
+      "content": "# 7. Structural Organisation in Animals\n\n## Syllabus Topics (PDF — Unit II)\n- **7.1** Animal Tissues (Epithelial, Connective, Muscular, Neural)\n- **7.2** Organ and Organ System\n- **7.3** Earthworm (*Pheretima posthuma*)\n- **7.4** Cockroach (*Periplaneta americana*)\n- **7.5** Frogs (*Rana tigrina*)\n\n## Animal Tissues\n- **Epithelial:** Simple (squamous — alveoli/blood vessels; cuboidal — PCT/ducts; columnar — stomach/intestine; ciliated — bronchioles/fallopian tubes) and Compound (skin, buccal cavity). Cell junctions: **Tight** (prevent leaking), **Adhering** (cementing), **Gap** (rapid ion/molecule communication).\n- **Connective:** Loose (areolar, adipose), Dense (regular — tendons muscle-to-bone, ligaments bone-to-bone; irregular — skin), Specialised (cartilage — chondrocytes; bone — osteocytes; blood).\n- **Muscular:** Skeletal (striated, voluntary), Smooth (non-striated, involuntary, fusiform), Cardiac (striated, involuntary, intercalated discs).\n- **Neural:** Neurons (excitable) + Neuroglia ($>50\\%$ of neural tissue volume, supportive).\n\n## Type Studies (PDF)\n- **Earthworm (*Pheretima*):** Metameric segments (100–120), clitellum (segments 14–16), closed circulation, typhlosole (26–35) increases absorption, nephridia (excretion), hermaphrodite.\n- **Cockroach (*Periplaneta americana*):** Head, thorax, abdomen; chitinous exoskeleton (sclerites); open circulatory system (haemolymph, 13-chambered heart); 10 pairs of spiracles; **Malpighian tubules** (100–150, uricotelic); mosaic vision (2000 ommatidia per compound eye).\n- **Frog (*Rana tigrina*):** Poikilothermic; cutaneous & pulmonary respiration; 3-chambered heart (2 atria, 1 ventricle) with renal & hepatic portal systems; ureotelic; external fertilisation.",
+      "questions": [
+        {
+          "question_tex": "Which cell junctions facilitate rapid transfer of ions and small molecules between adjoining cells?",
+          "opt_a": "Tight junctions",
+          "opt_b": "Adhering junctions",
+          "opt_c": "Gap junctions",
+          "opt_d": "Desmosomes only",
+          "correct_idx": 2,
+          "explanation_tex": "Gap junctions connect the cytoplasm of adjoining cells for rapid transfer of ions, small molecules, and sometimes big molecules.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What are the primary excretory organs in cockroach (*Periplaneta americana*)?",
+          "opt_a": "Nephridia",
+          "opt_b": "Flame cells",
+          "opt_c": "Malpighian tubules",
+          "opt_d": "Green glands",
+          "correct_idx": 2,
+          "explanation_tex": "In cockroach, 100–150 yellow filamentous Malpighian tubules at the midgut-hindgut junction convert nitrogenous waste into uric acid.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Dense regular connective tissue that attaches skeletal muscles to bones is called a:",
+          "opt_a": "Ligament",
+          "opt_b": "Tendon",
+          "opt_c": "Areolar tissue",
+          "opt_d": "Cartilage",
+          "correct_idx": 1,
+          "explanation_tex": "Tendons attach skeletal muscles to bones, whereas ligaments attach one bone to another bone.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "8. Cell: The Unit of Life",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 8. Cell: The Unit of Life\n\n## Syllabus Topics (PDF — Unit III)\n- **8.1–8.3** What is a Cell?, Cell Theory & Overview of Cell\n- **8.4** Prokaryotic Cells (Cell Envelope, Mesosomes, Ribosomes, Inclusion Bodies)\n- **8.5** Eukaryotic Cells (Membrane, Wall, Endomembrane System, Mitochondria, Plastids, Ribosomes, Cytoskeleton, Cilia/Flagella, Centrosome, Nucleus)\n\n## Cell Theory & Prokaryotes\n- **Cell Theory:** Schleiden (1838) & Schwann (1839); Rudolf Virchow (1855) added *Omnis cellula-e cellula* (all cells arise from pre-existing cells).\n- **Prokaryotes:** No membrane-bound organelles or nuclear envelope; circular genomic DNA + plasmids; **70S ribosomes** ($50\\text{S} + 30\\text{S}$); **mesosomes** (infoldings of plasma membrane aiding cell wall formation, DNA replication, respiration).\n\n## Eukaryotic Cell Organelles\n- **Plasma Membrane (Fluid Mosaic Model, Singer & Nicolson, 1972):** Phospholipid bilayer + integral/peripheral proteins; quasi-fluid nature enables lateral protein movement and active/passive transport.\n- **Endomembrane System (coordinated):** ER (RER = protein synthesis; SER = lipid/steroid synthesis), Golgi apparatus (packaging, glycosylation), Lysosomes (acid hydrolases), Vacuoles (tonoplast membrane).\n- **Semi-autonomous Organelles (Double membrane, circular DNA, 70S ribosomes):**\n  - **Mitochondria:** Aerobic respiration, cristae, ATP production (\"powerhouse\").\n  - **Chloroplasts:** Thylakoids (grana — light reaction) & Stroma (dark reaction/Calvin cycle).\n- **Cytoskeleton & Cilia/Flagella:** $9 + 2$ axoneme arrangement of microtubules; Centrioles have $9 + 0$ cartwheel organisation.\n- **Nucleus:** Chromatin (DNA + histones), nucleolus (rRNA synthesis), chromosomes classified by centromere position (metacentric, sub-metacentric, acrocentric, telocentric).",
+      "questions": [
+        {
+          "question_tex": "Who modified the cell theory with the statement 'Omnis cellula-e cellula' (new cells arise from pre-existing cells)?",
+          "opt_a": "Matthias Schleiden",
+          "opt_b": "Theodore Schwann",
+          "opt_c": "Rudolf Virchow",
+          "opt_d": "Robert Brown",
+          "correct_idx": 2,
+          "explanation_tex": "Rudolf Virchow (1855) explained that cells divide and new cells are formed from pre-existing cells.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which set of organelles constitutes the coordinated endomembrane system of eukaryotic cells?",
+          "opt_a": "Mitochondria, chloroplast, peroxisome, nucleus",
+          "opt_b": "Endoplasmic reticulum, Golgi complex, lysosomes, vacuoles",
+          "opt_c": "Ribosomes, centrosome, cilia, flagella",
+          "opt_d": "Nucleus, mitochondria, ER, ribosomes",
+          "correct_idx": 1,
+          "explanation_tex": "ER, Golgi apparatus, lysosomes, and vacuoles have coordinated functions and together form the endomembrane system.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The core (axoneme) of eukaryotic cilia and flagella shows which arrangement of microtubules?",
+          "opt_a": "$9 + 0$",
+          "opt_b": "$9 + 2$",
+          "opt_c": "$8 + 2$",
+          "opt_d": "$7 + 2$",
+          "correct_idx": 1,
+          "explanation_tex": "Eukaryotic cilia and flagella have nine doublets of radially arranged peripheral microtubules and a pair of centrally located microtubules ($9 + 2$).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "9. Biomolecules",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 9. Biomolecules\n\n## Syllabus Topics (PDF — Unit III)\n- **9.1–9.3** Chemical Analysis (Acid-soluble vs Acid-insoluble pools), Primary & Secondary Metabolites, Biomacromolecules\n- **9.4–9.6** Proteins, Polysaccharides & Nucleic Acids\n- **9.7–9.8** Structure of Proteins & Bonds Linking Monomers\n- **9.9–9.11** Dynamic State of Body Constituents, Metabolic Basis & The Living State\n- **9.12** Enzymes (Action, Factors, Classification, Co-factors)\n\n## Biomolecules & Bonds\n- **Acid-soluble pool ($18$–$800\\text{ Da}$):** Amino acids, sugars, nucleotides (micromolecules). **Acid-insoluble fraction:** Proteins, nucleic acids, polysaccharides (macromolecules $>10000\\text{ Da}$) + lipids (vesicles from membranes, though MW $<800\\text{ Da}$).\n- **Amino Acids:** $\\alpha$-carbon with $-\\text{NH}_2$, $-\\text{COOH}$, $-\\text{H}$, and variable $-R$ group; exist as **zwitterions** at isoelectric pH.\n- **Proteins:** Heteropolymers of amino acids linked by **peptide bonds** ($-\\text{CO}-\\text{NH}-$). Levels: Primary (sequence), Secondary ($\\alpha$-helix/$\\beta$-sheet), Tertiary (3D catalytic form), Quaternary (e.g., Haemoglobin: $2\\alpha + 2\\beta$). Most abundant animal protein: **Collagen**; Biosphere: **RuBisCO**.\n- **Polysaccharides:** Linked by **glycosidic bonds** (Starch — helical, traps $I_2$; Cellulose — unbranched $\\beta$-glucose; Glycogen; Inulin — fructose polymer; Chitin).\n- **Nucleic Acids:** Polynucleotides linked by **$3'-5'$ phosphodiester bonds**. Watson-Crick B-DNA: right-handed double helix, $10$ bp/turn ($34\\text{ \\AA}$ pitch), $A=T$ (2 H-bonds), $G\\equiv C$ (3 H-bonds).\n\n## Enzymes\n- Protein catalysts (except **ribozymes** — catalytic RNAs) that lower activation energy without altering equilibrium.\n- **Michaelis Constant ($K_m$):** Substrate concentration at which reaction velocity reaches $\\frac{1}{2}V_{\\max}$.\n- **Competitive Inhibition:** Inhibitor resembles substrate (e.g., malonate inhibits succinic dehydrogenase).\n- **Six Enzyme Classes:** Oxidoreductases, Transferases, Hydrolases, Lyases, Isomerases, Ligases.\n- **Co-factors (bound to apoenzyme $\\to$ holoenzyme):** Prosthetic groups (tightly bound organic, e.g., haem), Co-enzymes (transient organic, e.g., NAD/NADP), Metal ions (e.g., $\\text{Zn}^{2+}$ for carboxypeptidase).",
+      "questions": [
+        {
+          "question_tex": "Which is the most abundant protein in the entire biosphere?",
+          "opt_a": "Collagen",
+          "opt_b": "Haemoglobin",
+          "opt_c": "RuBisCO",
+          "opt_d": "Insulin",
+          "correct_idx": 2,
+          "explanation_tex": "Ribulose bisphosphate Carboxylase-Oxygenase (RuBisCO) is the most abundant protein in the biosphere, while collagen is most abundant in the animal world.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Inhibition of succinic dehydrogenase by malonate (which closely resembles the substrate succinate) is an example of:",
+          "opt_a": "Allosteric activation",
+          "opt_b": "Competitive inhibition",
+          "opt_c": "Feedback activation",
+          "opt_d": "Denaturation",
+          "correct_idx": 1,
+          "explanation_tex": "Malonate competes with succinate for the active site of succinic dehydrogenase, illustrating competitive inhibition.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In a DNA strand, adjacent nucleotides are covalently joined together by:",
+          "opt_a": "Peptide bonds",
+          "opt_b": "Glycosidic bonds",
+          "opt_c": "Phosphodiester bonds",
+          "opt_d": "Disulphide bonds",
+          "correct_idx": 2,
+          "explanation_tex": "The $3'$-carbon of one pentose sugar links via a phosphate group to the $5'$-carbon of the next sugar by a phosphodiester bond.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "10. Cell Cycle and Cell Division",
+      "valuation_marks": 5,
+      "est_hours": 5.5,
+      "content": "# 10. Cell Cycle and Cell Division\n\n## Syllabus Topics (PDF — Unit III)\n- **10.1** Cell Cycle (Interphase: $G_1, S, G_2$, $G_0$ quiescent stage, M Phase)\n- **10.2–10.3** M Phase (Mitosis) & Significance of Mitosis\n- **10.4–10.5** Meiosis (Meiosis I & II) & Significance of Meiosis\n\n## Cell Cycle & Mitosis\n- **Interphase ($>95\\%$ duration):**\n  - **$G_1$:** Metabolically active, cell growth (no DNA replication).\n  - **$S$ (Synthesis):** DNA doubles ($2C \\to 4C$), chromosome number stays $2n$; centriole duplicates in cytoplasm.\n  - **$G_2$:** Protein synthesis in preparation for mitosis.\n  - **$G_0$ (Quiescent):** Metabolically active, non-dividing (e.g., adult heart cells).\n- **Mitosis (Equational Division):** Prophase (condensation), Metaphase (chromosomes align at equatorial plate — best stage to study morphology), Anaphase (centromeres split, chromatids move to poles), Telophase (nuclear envelope reforms) + Cytokinesis (cell furrow in animals; cell plate in plants).\n\n## Meiosis (Reductional Division)\nProduces 4 haploid ($n$) gametes from one diploid ($2n$) cell.\n- **Prophase I (5 Substages):**\n  1. **Leptotene:** Chromosome compaction begins.\n  2. **Zygotene:** Homologous chromosomes pair (**synapsis**) via synaptonemal complex $\\to$ **bivalents/tetrads**.\n  3. **Pachytene:** **Crossing over** between non-sister chromatids of homologous chromosomes catalysed by **recombinase**.\n  4. **Diplotene:** Synaptonemal complex dissolves; X-shaped **chiasmata** visible.\n  5. **Diakinesis:** Terminalisation of chiasmata, nucleolus/nuclear envelope disappear.\n- **Anaphase I:** Homologous chromosomes separate (centromeres do **not** split). **Anaphase II:** Sister chromatids separate as centromeres split.",
+      "questions": [
+        {
+          "question_tex": "During which substage of Prophase I does crossing over between non-sister chromatids of homologous chromosomes occur?",
+          "opt_a": "Leptotene",
+          "opt_b": "Zygotene",
+          "opt_c": "Pachytene",
+          "opt_d": "Diakinesis",
+          "correct_idx": 2,
+          "explanation_tex": "Crossing over (exchange of genetic material mediated by recombinase) takes place during the Pachytene substage of Prophase I.",
+          "marks": 1
+        },
+        {
+          "question_tex": "If a diploid cell has $2n$ chromosomes and $2C$ DNA content in $G_1$ phase, what will be its chromosome number and DNA content immediately after $S$ phase?",
+          "opt_a": "$4n$ chromosomes and $4C$ DNA",
+          "opt_b": "$2n$ chromosomes and $4C$ DNA",
+          "opt_c": "$2n$ chromosomes and $2C$ DNA",
+          "opt_d": "$4n$ chromosomes and $2C$ DNA",
+          "correct_idx": 1,
+          "explanation_tex": "During S phase, DNA content doubles ($2C \\to 4C$), but chromosome number remains unchanged ($2n$).",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which stage of mitosis is ideal for studying the morphology of chromosomes?",
+          "opt_a": "Prophase",
+          "opt_b": "Metaphase",
+          "opt_c": "Anaphase",
+          "opt_d": "Telophase",
+          "correct_idx": 1,
+          "explanation_tex": "At metaphase, chromosome condensation is complete and chromosomes lie clearly aligned at the equatorial metaphase plate.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "11. Transport in Plants",
+      "valuation_marks": 4,
+      "est_hours": 5.5,
+      "content": "# 11. Transport in Plants\n\n## Syllabus Topics (PDF — Unit IV)\n- **11.1** Means of Transport (Diffusion, Facilitated Diffusion, Active Transport)\n- **11.2** Plant-Water Relations (Water Potential, Osmosis, Plasmolysis, Imbibition)\n- **11.3** Long Distance Transport of Water (Apoplast, Symplast, Root Pressure, Transpiration Pull)\n- **11.4** Transpiration (Stomatal Opening/Closing)\n- **11.5–11.6** Uptake of Mineral Nutrients & Phloem Transport (Pressure Flow Hypothesis)\n\n## Key Concepts\n- **Short-Distance Transport:** Simple diffusion (passive, down gradient); Facilitated diffusion (membrane proteins — porins/aquaporins, saturable; symport, antiport, uniport); Active transport (uses ATP, pumps uphill).\n- **Water Potential ($\\Psi_w$):** $\\Psi_w = \\Psi_s + \\Psi_p$. Pure water at standard temperature & atmospheric pressure has $\\Psi_w = 0$. Adding solutes lowers $\\Psi_s$ (always negative); water moves from higher $\\Psi_w$ to lower $\\Psi_w$.\n- **Plasmolysis:** Cell in hypertonic solution loses water and protoplast shrinks away from wall (reversible in hypotonic solution).\n- **Water Pathways in Root:** **Apoplast** (cell walls & intercellular spaces; blocked by Casparian strip at endodermis) and **Symplast** (cytoplasm via plasmodesmata).\n- **Ascent of Sap:** **Cohesion-Tension-Transpiration Pull** model accounts for tall trees (up to $15\\text{ m/h}$); **Root pressure** drives guttation (liquid droplets via hydathodes).\n- **Phloem Transport (Bidirectional):** **Münch Pressure Flow (Mass Flow) Hypothesis** — active loading of sucrose at source lowers $\\Psi_w$, water enters from xylem creating high turgor pressure that pushes sap to sink, where sucrose is unloaded.",
+      "questions": [
+        {
+          "question_tex": "What is the water potential ($\\Psi_w$) of pure water at standard temperature and atmospheric pressure?",
+          "opt_a": "$-1\\text{ MPa}$",
+          "opt_b": "$0$",
+          "opt_c": "$+1\\text{ MPa}$",
+          "opt_d": "Infinity",
+          "correct_idx": 1,
+          "explanation_tex": "By convention, pure water at standard temperature without external pressure has the maximum water potential of zero ($\\Psi_w = 0$).",
+          "marks": 1
+        },
+        {
+          "question_tex": "In roots, the apoplastic movement of water is interrupted and forced into the symplast at the endodermis by:",
+          "opt_a": "Plasmodesmata",
+          "opt_b": "Casparian strips",
+          "opt_c": "Root hairs",
+          "opt_d": "Lenticels",
+          "correct_idx": 1,
+          "explanation_tex": "Impervious suberised Casparian strips in the endodermis block the apoplast, forcing water through cell membranes into the symplast.",
+          "marks": 1
+        },
+        {
+          "question_tex": "According to the Pressure Flow (Mass Flow) hypothesis, translocation of sucrose in phloem occurs:",
+          "opt_a": "Unidirectionally from root to shoot only",
+          "opt_b": "From source to sink down a hydrostatic turgor pressure gradient",
+          "opt_c": "Solely by simple diffusion without water involvement",
+          "opt_d": "By transpiration pull inside dead vessels",
+          "correct_idx": 1,
+          "explanation_tex": "Active loading of sucrose at the source draws in water osmotically, generating high turgor pressure that drives bulk flow toward the sink.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "12. Mineral Nutrition",
+      "valuation_marks": 4,
+      "est_hours": 5.0,
+      "content": "# 12. Mineral Nutrition\n\n## Syllabus Topics (PDF — Unit IV)\n- **12.1** Methods to Study Mineral Requirements (Hydroponics — Julius von Sachs)\n- **12.2** Essential Mineral Elements (Macronutrients, Micronutrients, Deficiency Symptoms, Toxicity)\n- **12.3–12.5** Mechanism of Absorption, Translocation & Soil as Reservoir\n- **12.6** Metabolism of Nitrogen (Nitrogen Cycle, Biological $N_2$ Fixation, Nodule Formation)\n\n## Essential Elements & Roles\n- **Macronutrients ($>10\\text{ mmol kg}^{-1}$ dry matter, 9):** $\\text{C, H, O, N, P, S, K, Ca, Mg}$.\n- **Micronutrients ($<10\\text{ mmol kg}^{-1}$, 8):** $\\text{Fe, Mn, Cu, Mo, Zn, B, Cl, Ni}$.\n- **Key Specific Roles:** $\\text{Mg}$ (chlorophyll ring, ribosome structure), $\\text{K}^+$ (stomatal opening/closing, anion-cation balance), $\\text{Ca}^{2+}$ (middle lamella calcium pectate, mitotic spindle), $\\text{Mn}$ & $\\text{Cl}$ (photolysis of water), $\\text{Mo}$ (nitrogenase & nitrate reductase), $\\text{Zn}$ (auxin synthesis).\n- **Deficiency Symptoms:** Chlorosis ($\\text{N, K, Mg, S, Fe, Mn, Zn, Mo}$), Necrosis ($\\text{Ca, Mg, Cu, K}$). Mobile elements ($\\text{N, K, Mg}$) show deficiency first in **older leaves**; immobile elements ($\\text{Ca, S}$) in **young leaves**.\n\n## Biological Nitrogen Fixation\n- **Nitrogenase** ($\\text{Mo-Fe}$ protein, strictly anaerobic) reduces $N_2$ to $\\text{NH}_3$:\n  $$\\text{N}_2 + 8e^- + 8\\text{H}^+ + 16\\text{ATP} \\to 2\\text{NH}_3 + \\text{H}_2 + 16\\text{ADP} + 16\\text{P}_i$$\n- **Symbionts:** *Rhizobium* in legume root nodules; *Frankia* in non-legume *Alnus*. **Leghaemoglobin** acts as an oxygen scavenger to protect nitrogenase.\n- **Assimilation:** Reductive amination and transamination; transported as amides (asparagine, glutamine) or ureides (soyabean).",
+      "questions": [
+        {
+          "question_tex": "How many ATP molecules are required by the nitrogenase complex to produce two molecules of $\\text{NH}_3$ from one molecule of $\\text{N}_2$?",
+          "opt_a": "$4\\text{ ATP}$",
+          "opt_b": "$8\\text{ ATP}$",
+          "opt_c": "$16\\text{ ATP}$",
+          "opt_d": "$32\\text{ ATP}$",
+          "correct_idx": 2,
+          "explanation_tex": "Biological nitrogen fixation requires $8\\text{ ATP}$ per $\\text{NH}_3$, hence $16\\text{ ATP}$ per $\\text{N}_2$ molecule reduced.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the primary role of leghaemoglobin in legume root nodules?",
+          "opt_a": "Supplies oxygen to nitrogenase",
+          "opt_b": "Acts as an oxygen scavenger to maintain anaerobic conditions for nitrogenase",
+          "opt_c": "Converts ammonia into nitrate",
+          "opt_d": "Absorbs sunlight for root photosynthesis",
+          "correct_idx": 1,
+          "explanation_tex": "Nitrogenase is highly sensitive to molecular oxygen; pink pigment leghaemoglobin scavenges $\\text{O}_2$ to protect it.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Deficiency symptoms of relatively immobile elements like Calcium ($\\text{Ca}$) appear first in:",
+          "opt_a": "Senescent (older) leaves",
+          "opt_b": "Young leaves and growing tips",
+          "opt_c": "Root cortex only",
+          "opt_d": "Mature bark",
+          "correct_idx": 1,
+          "explanation_tex": "Immobile structural elements like $\\text{Ca}$ cannot be remobilised from older tissues, so deficiency appears first in young tissues.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "13. Photosynthesis in Higher Plants",
+      "valuation_marks": 6,
+      "est_hours": 7.5,
+      "content": "# 13. Photosynthesis in Higher Plants\n\n## Syllabus Topics (PDF — Unit IV)\n- **13.1–13.4** Early Experiments, Site of Photosynthesis & Photosynthetic Pigments\n- **13.5–13.6** Light Reaction & Electron Transport (Non-cyclic, Cyclic, Chemiosmotic Hypothesis)\n- **13.7** Biosynthetic Phase (Calvin / $C_3$ Cycle)\n- **13.8–13.9** The $C_4$ (Hatch-Slack) Pathway & Photorespiration\n- **13.10** Factors Affecting Photosynthesis (Blackman's Law of Limiting Factors)\n\n## Light Reaction & Chemiosmosis\n- **Pigments:** Chlorophyll $a$ (chief reaction centre — PS II $P_{680}$, PS I $P_{700}$); accessory pigments Chl $b$, xanthophylls, carotenoids (broaden spectrum & prevent photo-oxidation).\n- **Non-Cyclic Photophosphorylation (Z-scheme):** Involves PS II + PS I; photolysis of water ($2\\text{H}_2\\text{O} \\to 4\\text{H}^+ + \\text{O}_2 + 4e^-$) occurs on inner side of thylakoid membrane; produces **ATP, NADPH, and $\\text{O}_2$**.\n- **Cyclic Photophosphorylation:** PS I only (stroma lamellae); produces **ATP only** (no NADPH or $\\text{O}_2$).\n- **Chemiosmosis:** Proton gradient across thylakoid membrane (high $\\text{H}^+$ in lumen) drives ATP synthesis via $CF_0$-$CF_1$ ATP synthase.\n\n## Calvin Cycle ($C_3$), $C_4$ Pathway & Photorespiration\n- **$C_3$ Cycle (Stroma):** Carboxylation (RuBP + $\\text{CO}_2 \\xrightarrow{\\text{RuBisCO}}$ 2 × 3-PGA) $\\to$ Reduction $\\to$ Regeneration. To fix $6\\text{ CO}_2$ into $1$ glucose requires **$18\\text{ ATP}$ and $12\\text{ NADPH}$**.\n- **$C_4$ Pathway (Maize, Sugarcane, Sorghum):** **Kranz anatomy** (mesophyll + bundle sheath cells). Primary $\\text{CO}_2$ acceptor in mesophyll is **PEP** (via PEPcase $\\to$ 4C OAA); Calvin cycle occurs in bundle sheath where $\\text{CO}_2$ is concentrated $\\implies$ **no photorespiration**, higher productivity.\n- **Photorespiration ($C_2$ cycle):** Occurs in $C_3$ plants when RuBisCO binds $\\text{O}_2$; wastes ATP and releases $\\text{CO}_2$ with no sugar synthesis.",
+      "questions": [
+        {
+          "question_tex": "How many ATP and NADPH molecules are required in the Calvin ($C_3$) cycle to synthesise one molecule of glucose from $6\\text{ CO}_2$?",
+          "opt_a": "$12\\text{ ATP}$ and $12\\text{ NADPH}$",
+          "opt_b": "$18\\text{ ATP}$ and $12\\text{ NADPH}$",
+          "opt_c": "$12\\text{ ATP}$ and $18\\text{ NADPH}$",
+          "opt_d": "$30\\text{ ATP}$ and $12\\text{ NADPH}$",
+          "correct_idx": 1,
+          "explanation_tex": "Each $\\text{CO}_2$ fixed requires $3\\text{ ATP}$ and $2\\text{ NADPH}$, so $6\\text{ CO}_2$ require $18\\text{ ATP}$ and $12\\text{ NADPH}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In $C_4$ plants exhibiting Kranz anatomy, what is the primary $\\text{CO}_2$ acceptor in mesophyll cells?",
+          "opt_a": "RuBP (5-carbon)",
+          "opt_b": "PEP (3-carbon phosphoenolpyruvate)",
+          "opt_c": "3-PGA (3-carbon)",
+          "opt_d": "OAA (4-carbon)",
+          "correct_idx": 1,
+          "explanation_tex": "Mesophyll cells of $C_4$ plants use PEP carboxylase (PEPcase) to fix $\\text{CO}_2$ onto 3-carbon PEP, forming 4-carbon oxaloacetic acid (OAA).",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which products are generated during cyclic photophosphorylation?",
+          "opt_a": "ATP, NADPH, and $\\text{O}_2$",
+          "opt_b": "ATP and NADPH only",
+          "opt_c": "ATP only",
+          "opt_d": "NADPH and $\\text{O}_2$ only",
+          "correct_idx": 2,
+          "explanation_tex": "Cyclic photophosphorylation involves only PS I without water splitting or NADP reductase, yielding ATP only.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "14. Respiration in Plants",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 14. Respiration in Plants\n\n## Syllabus Topics (PDF — Unit IV)\n- **14.1** Do Plants Breathe?\n- **14.2** Glycolysis (EMP Pathway)\n- **14.3** Fermentation (Alcoholic & Lactic Acid)\n- **14.4** Aerobic Respiration (Krebs/TCA Cycle & Electron Transport System / Oxidative Phosphorylation)\n- **14.5–14.7** Respiratory Balance Sheet, Amphibolic Pathway & Respiratory Quotient (RQ)\n\n## Pathways & Energy Yield\n- **Glycolysis (Cytoplasm, oxygen-independent):** $1\\text{ Glucose} \\to 2\\text{ Pyruvic acid} + 2\\text{ ATP (net)} + 2\\text{ NADH}$.\n- **Fermentation (Anaerobic):** Incomplete oxidation yielding only **$2\\text{ ATP}$** net per glucose (Yeast: ethanol + $\\text{CO}_2$; Muscles/bacteria: lactic acid).\n- **Link Reaction (Mitochondrial matrix):** Pyruvate $\\xrightarrow{\\text{Pyruvate dehydrogenase}}$ Acetyl-CoA + $\\text{CO}_2$ + NADH.\n- **TCA / Krebs Cycle (Matrix):** Acetyl-CoA (2C) + OAA (4C) $\\to$ Citric acid (6C). Per pyruvate: $4\\text{ NADH} + 1\\text{ FADH}_2 + 1\\text{ GTP (ATP)} + 3\\text{ CO}_2$ (including link reaction).\n- **ETS & Oxidative Phosphorylation (Inner mitochondrial membrane):** Complexes I–IV transfer electrons to terminal acceptor **$\\text{O}_2$** (forming $\\text{H}_2\\text{O}$); Complex V ($F_0$-$F_1$ ATP synthase) makes ATP. $1\\text{ NADH} \\approx 3\\text{ ATP}$, $1\\text{ FADH}_2 \\approx 2\\text{ ATP}$. Net theoretical aerobic yield: **$38\\text{ ATP}$** per glucose (NCERT balance sheet).\n- **Amphibolic Pathway:** Intermediates serve both catabolism and anabolism (e.g., Acetyl-CoA for fatty acids).\n- **Respiratory Quotient:** $\\text{RQ} = \\frac{\\text{Volume of CO}_2\\text{ evolved}}{\\text{Volume of O}_2\\text{ consumed}}$: Carbohydrates $= 1.0$, Fats $\\approx 0.7$, Proteins $\\approx 0.9$.",
+      "questions": [
+        {
+          "question_tex": "What is the Respiratory Quotient (RQ) when carbohydrates are completely oxidised as the respiratory substrate?",
+          "opt_a": "$0.7$",
+          "opt_b": "$0.9$",
+          "opt_c": "$1.0$",
+          "opt_d": "Infinity",
+          "correct_idx": 2,
+          "explanation_tex": "In complete oxidation of glucose, $6\\text{ CO}_2$ are evolved for $6\\text{ O}_2$ consumed, giving $\\text{RQ} = 6/6 = 1.0$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In the mitochondrial electron transport system (ETS), which molecule serves as the final electron acceptor?",
+          "opt_a": "$\\text{NAD}^+$",
+          "opt_b": "Cytochrome $c$",
+          "opt_c": "Molecular oxygen ($\\text{O}_2$)",
+          "opt_d": "Pyruvic acid",
+          "correct_idx": 2,
+          "explanation_tex": "Oxygen acts as the terminal hydrogen/electron acceptor at Complex IV (cytochrome $c$ oxidase), forming water.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Where in the cell does glycolysis (EMP pathway) take place?",
+          "opt_a": "Mitochondrial matrix",
+          "opt_b": "Inner mitochondrial membrane",
+          "opt_c": "Cytoplasm",
+          "opt_d": "Chloroplast stroma",
+          "correct_idx": 2,
+          "explanation_tex": "Glycolysis occurs in the cytoplasm of all living organisms and does not require oxygen.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "15. Plant Growth and Development",
+      "valuation_marks": 5,
+      "est_hours": 5.5,
+      "content": "# 15. Plant Growth and Development\n\n## Syllabus Topics (PDF — Unit IV)\n- **15.1** Growth (Arithmetic & Geometric Growth Rates)\n- **15.2–15.3** Differentiation, Dedifferentiation, Redifferentiation & Development (Plasticity)\n- **15.4** Plant Growth Regulators (Auxins, Gibberellins, Cytokinins, Ethylene, Abscisic Acid)\n- **15.5–15.6** Photoperiodism & Vernalisation\n\n## Growth Equations & Plasticity\n- **Arithmetic Growth:** $L_t = L_0 + rt$ (linear curve, e.g., root elongation).\n- **Geometric Growth:** $W_1 = W_0 e^{rt}$ (sigmoid S-curve: lag, log/exponential, stationary phases).\n- **Plasticity:** Ability to form different structures in response to environment/life phase (heterophylly in cotton, coriander, larkspur, buttercup).\n\n## Five Plant Growth Regulators (PGRs)\n1. **Auxins (IAA, IBA, 2,4-D):** Apical dominance, rooting in stem cuttings, parthenocarpy (tomatoes), weedicide (2,4-D kills dicot weeds), xylem differentiation.\n2. **Gibberellins ($\\text{GA}_3$):** Stem/internode elongation, **bolting** (rosette plants like beet/cabbage), breaks seed dormancy, accelerates malting.\n3. **Cytokinins (Kinetin, Zeatin):** Cell division, overcomes apical dominance, delays leaf senescence (nutrient mobilisation).\n4. **Ethylene (Gaseous):** Fruit ripening (respiratory climactic), horizontal growth of seedlings, breaks seed/bud dormancy, promotes female flowers in cucumbers (Ethephon).\n5. **Abscisic Acid (ABA — Stress Hormone):** Stomatal closure during drought, induces seed dormancy, antagonises gibberellins.\n- **Photoperiodism:** Flowering response to light/dark duration (SDP, LDP, DNP; perceived by **leaves**). **Vernalisation:** Cold treatment promoting flowering.",
+      "questions": [
+        {
+          "question_tex": "Which plant growth regulator is known as the 'stress hormone' because it stimulates stomatal closure during water stress?",
+          "opt_a": "Auxin",
+          "opt_b": "Gibberellin",
+          "opt_c": "Abscisic acid (ABA)",
+          "opt_d": "Cytokinin",
+          "correct_idx": 2,
+          "explanation_tex": "ABA increases plant tolerance to various stresses by closing stomata and inducing seed dormancy.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which gaseous PGR promotes rapid fruit ripening and enhances the respiratory climactic?",
+          "opt_a": "Zeatin",
+          "opt_b": "Ethylene",
+          "opt_c": "IAA",
+          "opt_d": "$\\text{GA}_3$",
+          "correct_idx": 1,
+          "explanation_tex": "Ethylene is a gaseous hormone widely used (via ethephon) to hasten fruit ripening in tomatoes and apples.",
+          "marks": 1
+        },
+        {
+          "question_tex": "In plants, the site of perception of light/dark duration for photoperiodism is the:",
+          "opt_a": "Shoot apex",
+          "opt_b": "Root tip",
+          "opt_c": "Leaves",
+          "opt_d": "Flowers",
+          "correct_idx": 2,
+          "explanation_tex": "Leaves perceive photoperiodic stimuli and transmit a hypothetical hormonal substance (florigen) to shoot apices to induce flowering.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "16. Digestion and Absorption",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 16. Digestion and Absorption\n\n## Syllabus Topics (PDF — Unit V)\n- **16.1** Digestive System (Alimentary Canal, Dental Formula, Histology, Digestive Glands)\n- **16.2** Digestion of Food (Buccal Cavity, Stomach, Small Intestine)\n- **16.3** Absorption of Digested Products\n- **16.4** Disorders of Digestive System\n\n## Anatomy & Enzymes\n- **Human Adult Dental Formula:** $\\frac{2123}{2123}$ (thecodont, diphyodont, heterodont).\n- **Alimentary Wall Layers (outer $\\to$ inner):** Serosa $\\to$ Muscularis $\\to$ Submucosa (Brunner's glands in duodenum) $\\to$ Mucosa (villi & microvilli).\n- **Buccal Cavity (pH $6.8$):** Salivary amylase hydrolyses $\\sim 30\\%$ starch into maltose; lysozyme is antibacterial.\n- **Stomach (pH $1.8$):** Oxyntic/parietal cells secrete **HCl** and **Intrinsic Factor** (for Vitamin $B_{12}$ absorption); peptic/chief cells secrete **pepsinogen** ($\\xrightarrow{\\text{HCl}}$ pepsin $\\to$ proteoses/peptones). Infants have **rennin** for milk protein.\n- **Small Intestine (pH $7.8$):**\n  - **Bile (Liver, no enzymes):** Bile salts emulsify fats and activate lipases.\n  - **Pancreatic Juice:** Trypsinogen (activated by **enterokinase** of intestinal mucosa to trypsin), chymotrypsinogen, procarboxypeptidases, amylase, lipases, nucleases.\n  - **Succus entericus (Intestinal juice):** Disaccharidases (maltase, lactase, sucrase), dipeptidases, lipases, nucleosidases.\n- **Absorption:** Fatty acids & glycerol form micelles $\\to$ **chylomicrons** absorbed into **lacteals** (lymph vessels).\n- **Disorders:** Jaundice, vomiting, diarrhoea, constipation, indigestion, PEM (Kwashiorkor & Marasmus).",
+      "questions": [
+        {
+          "question_tex": "Which enzyme secreted by the intestinal mucosa activates pancreatic trypsinogen into active trypsin?",
+          "opt_a": "Pepsin",
+          "opt_b": "Enterokinase",
+          "opt_c": "Chymotrypsin",
+          "opt_d": "Amylase",
+          "correct_idx": 1,
+          "explanation_tex": "Enterokinase (enteropeptidase) converts inactive trypsinogen into active trypsin, which then activates other pancreatic proenzymes.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Parietal (oxyntic) cells of the gastric glands secrete HCl and which factor essential for Vitamin $B_{12}$ absorption?",
+          "opt_a": "Pepsinogen",
+          "opt_b": "Mucus",
+          "opt_c": "Intrinsic factor",
+          "opt_d": "Bile salts",
+          "correct_idx": 2,
+          "explanation_tex": "Oxyntic cells secrete both hydrochloric acid and Castle's intrinsic factor required for intestinal absorption of Vitamin $B_{12}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Fat-coated protein globules formed in intestinal mucosa for absorption into lymph vessels (lacteals) are called:",
+          "opt_a": "Chyme",
+          "opt_b": "Chylomicrons",
+          "opt_c": "Bolus",
+          "opt_d": "Crypts of Lieberkühn",
+          "correct_idx": 1,
+          "explanation_tex": "Reformed triglycerides are coated with protein to form chylomicrons, which enter lacteals in the intestinal villi.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "17. Breathing and Exchange of Gases",
+      "valuation_marks": 5,
+      "est_hours": 5.5,
+      "content": "# 17. Breathing and Exchange of Gases\n\n## Syllabus Topics (PDF — Unit V)\n- **17.1–17.2** Respiratory Organs & Mechanism of Breathing (Volumes & Capacities)\n- **17.3–17.4** Exchange of Gases (Partial Pressures) & Transport of $\\text{O}_2$ and $\\text{CO}_2$\n- **17.5–17.6** Regulation of Respiration & Respiratory Disorders\n\n## Respiratory Volumes & Capacities\n- **Tidal Volume (TV):** $\\sim 500\\text{ mL}$ ($6000$–$8000\\text{ mL/min}$).\n- **IRV:** $2500$–$3000\\text{ mL}$; **ERV:** $1000$–$1100\\text{ mL}$; **Residual Volume (RV):** $1100$–$1200\\text{ mL}$.\n- **Inspiratory Capacity (IC):** $\\text{TV} + \\text{IRV}$; **FRC:** $\\text{ERV} + \\text{RV}$.\n- **Vital Capacity (VC):** $\\text{ERV} + \\text{TV} + \\text{IRV}$; **Total Lung Capacity (TLC):** $\\text{VC} + \\text{RV}$.\n\n## Gas Exchange, Transport & Regulation\n- **Alveolar Partial Pressures:** $p\\text{O}_2 = 104\\text{ mm Hg}$, $p\\text{CO}_2 = 40\\text{ mm Hg}$ (deoxygenated blood: $p\\text{O}_2 = 40$, $p\\text{CO}_2 = 45$).\n- **$\\text{O}_2$ Transport:** $97\\%$ as oxyhaemoglobin (sigmoid dissociation curve; high $p\\text{O}_2$, low $p\\text{CO}_2$, low $\\text{H}^+$, low temp favour association), $3\\%$ dissolved in plasma. $100\\text{ mL}$ oxygenated blood delivers $\\sim 5\\text{ mL O}_2$ to tissues.\n- **$\\text{CO}_2$ Transport:** $\\sim 70\\%$ as **bicarbonate** ($\\text{HCO}_3^-$ via carbonic anhydrase), $20$–$25\\%$ as carbamino-haemoglobin, $7\\%$ dissolved in plasma.\n- **Regulation:** Respiratory rhythm centre in **medulla**, pneumotaxic centre in **pons**, chemosensitive area responds primarily to $\\text{CO}_2$ and $\\text{H}^+$.\n- **Disorders:** Asthma, **Emphysema** (alveolar walls damaged, mainly from smoking), Occupational respiratory disorders.",
+      "questions": [
+        {
+          "question_tex": "Approximately what percentage of $\\text{CO}_2$ is transported in human blood in the form of bicarbonate ions ($\\text{HCO}_3^-$)?",
+          "opt_a": "$7\\%$",
+          "opt_b": "$20$–$25\\%$",
+          "opt_c": "$70\\%$",
+          "opt_d": "$97\\%$",
+          "correct_idx": 2,
+          "explanation_tex": "Nearly $70\\%$ of $\\text{CO}_2$ is carried as bicarbonate ions formed rapidly by carbonic anhydrase inside RBCs.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Vital Capacity (VC) of the lungs is equal to:",
+          "opt_a": "$\\text{TV} + \\text{IRV}$",
+          "opt_b": "$\\text{ERV} + \\text{RV}$",
+          "opt_c": "$\\text{ERV} + \\text{TV} + \\text{IRV}$",
+          "opt_d": "$\\text{ERV} + \\text{TV} + \\text{IRV} + \\text{RV}$",
+          "correct_idx": 2,
+          "explanation_tex": "Vital capacity is the maximum volume of air a person can breathe in after a forced expiration: $\\text{VC} = \\text{ERV} + \\text{TV} + \\text{IRV}$.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which chronic respiratory disorder involves damage to alveolar walls resulting in decreased respiratory surface, largely caused by cigarette smoking?",
+          "opt_a": "Asthma",
+          "opt_b": "Emphysema",
+          "opt_c": "Silicosis",
+          "opt_d": "Pneumonia",
+          "correct_idx": 1,
+          "explanation_tex": "Emphysema destroys alveolar walls, severely reducing surface area for gas exchange.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "18. Body Fluids and Circulation",
+      "valuation_marks": 6,
+      "est_hours": 6.5,
+      "content": "# 18. Body Fluids and Circulation\n\n## Syllabus Topics (PDF — Unit V)\n- **18.1–18.2** Blood (Plasma, Formed Elements, Blood Groups, Coagulation) & Lymph\n- **18.3–18.4** Human Circulatory System (Cardiac Cycle, ECG) & Double Circulation\n- **18.5–18.6** Regulation of Cardiac Activity & Circulatory Disorders\n\n## Blood & Coagulation\n- **Composition:** $55\\%$ Plasma ($90$–$92\\%$ water, fibrinogens for clotting, globulins for defence, albumins for osmotic balance) + $45\\%$ Formed elements (RBCs: $5$–$5.5\\text{ million/mm}^3$, $120$-day lifespan; WBCs: neutrophils most abundant $60$–$65\\%$, basophils secrete histamine/heparin, lymphocytes immunity; Platelets: $1.5$–$3.5\\text{ lakh/mm}^3$).\n- **Blood Groups:** O is universal donor; AB is universal recipient. Rh incompatibility in pregnancy causes **erythroblastosis foetalis** (prevented by anti-Rh antibodies).\n- **Clotting Cascade:** Thrombokinase converts Prothrombin $\\xrightarrow{\\text{Ca}^{2+}}$ Thrombin $\\to$ Fibrinogen $\\to$ Fibrin mesh.\n\n## Heart, Cardiac Cycle & ECG\n- **Conduction System:** **SAN (Pacemaker, $70$–$75\\text{ bpm}$)** $\\to$ AVN $\\to$ Bundle of His $\\to$ Purkinje fibres.\n- **Cardiac Cycle ($0.8\\text{ s}$):** Stroke volume $\\approx 70\\text{ mL}$; Cardiac output $= 70 \\times 72 \\approx 5000\\text{ mL/min}$. Sounds: **Lub** (closure of tricuspid/bicuspid valves), **Dub** (closure of semilunar valves).\n- **ECG Waves:** **P-wave** (atrial depolarisation), **QRS complex** (ventricular depolarisation), **T-wave** (ventricular repolarisation).\n- **Double Circulation:** Pulmonary + Systemic circuits (plus Hepatic portal system).\n- **Disorders:** Hypertension ($\\ge 140/90\\text{ mm Hg}$), CAD (atherosclerosis), Angina, Heart failure.",
+      "questions": [
+        {
+          "question_tex": "In a standard electrocardiogram (ECG), what does the QRS complex represent?",
+          "opt_a": "Depolarisation of the atria",
+          "opt_b": "Depolarisation of the ventricles",
+          "opt_c": "Repolarisation of the ventricles",
+          "opt_d": "Closure of semilunar valves",
+          "correct_idx": 1,
+          "explanation_tex": "P-wave represents atrial depolarisation, QRS complex represents ventricular depolarisation (initiating systole), and T-wave represents ventricular repolarisation.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which structure generates the maximum number of action potentials ($70$–$75\\text{ min}^{-1}$) and acts as the natural pacemaker of the human heart?",
+          "opt_a": "Atrio-ventricular node (AVN)",
+          "opt_b": "Sino-atrial node (SAN)",
+          "opt_c": "Purkinje fibres",
+          "opt_d": "Bundle of His",
+          "correct_idx": 1,
+          "explanation_tex": "The sino-atrial node (SAN) in the right upper corner of the right atrium initiates and maintains the rhythmic contractile activity of the heart.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The first heart sound ('lub') is associated with the closure of which valves?",
+          "opt_a": "Semilunar valves",
+          "opt_b": "Tricuspid and bicuspid (mitral) valves",
+          "opt_c": "Aortic valve only",
+          "opt_d": "Pulmonary valve only",
+          "correct_idx": 1,
+          "explanation_tex": "The first sound 'lub' occurs at the start of ventricular systole when AV valves (tricuspid and bicuspid) close; 'dub' is semilunar closure.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "19. Excretory Products and their Elimination",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "content": "# 19. Excretory Products and their Elimination\n\n## Syllabus Topics (PDF — Unit V)\n- **19.1–19.2** Modes of Excretion, Human Excretory System (Nephron) & Urine Formation\n- **19.3–19.4** Function of the Tubules & Counter-Current Mechanism\n- **19.5–19.6** Regulation of Kidney Function (ADH, RAAS, ANF) & Micturition\n- **19.7–19.8** Role of Other Organs & Excretory Disorders\n\n## Nephron & Urine Formation\n- **Modes:** Ammonotelic (aquatic bony fishes — most toxic), Ureotelic (mammals, adult amphibians), Uricotelic (birds, reptiles, insects — least water loss).\n- **Urine Formation (3 Steps):**\n  1. **Glomerular Filtration:** $\\text{GFR} \\approx 125\\text{ mL/min}$ ($180\\text{ L/day}$); controlled by JGA.\n  2. **Reabsorption ($\\sim 99\\%$):** **PCT** reabsorbs nearly all nutrients & $70$–$80\\%$ electrolytes/water; **Descending limb of Henle's loop** permeable to water; **Ascending limb** impermeable to water, transports electrolytes; **DCT** conditional $\\text{Na}^+$/water reabsorption.\n  3. **Tubular Secretion:** $\\text{H}^+, \\text{K}^+, \\text{NH}_3$ secreted to maintain ionic/acid-base balance.\n- **Counter-Current Mechanism:** Henle's loop + vasa recta build medullary osmolarity gradient ($300 \\to 1200\\text{ mOsmol L}^{-1}$), allowing $4\\times$ urine concentration.\n\n## Hormonal Regulation & Disorders\n- **ADH (Vasopressin):** Increases water reabsorption in DCT/collecting duct.\n- **RAAS:** JGA releases **renin** $\\to$ Angiotensin II (vasoconstrictor + stimulates **aldosterone** for $\\text{Na}^+$/water reabsorption).\n- **ANF (Atrial Natriuretic Factor):** Causes vasodilation, lowers BP — checks RAAS.\n- **Disorders:** Uremia (haemodialysis), Renal calculi, Glomerulonephritis.",
+      "questions": [
+        {
+          "question_tex": "What is the normal Glomerular Filtration Rate (GFR) in a healthy adult human?",
+          "opt_a": "$12.5\\text{ mL/min}$",
+          "opt_b": "$125\\text{ mL/min}$ ($\\sim 180\\text{ L/day}$)",
+          "opt_c": "$500\\text{ mL/min}$",
+          "opt_d": "$1.5\\text{ L/day}$",
+          "correct_idx": 1,
+          "explanation_tex": "Kidneys filter about $125\\text{ mL/min}$ ($180\\text{ L/day}$), of which $99\\%$ is reabsorbed to yield $\\sim 1.5\\text{ L}$ of urine daily.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which segment of the nephron is impermeable to water but allows active or passive transport of electrolytes?",
+          "opt_a": "Proximal convoluted tubule (PCT)",
+          "opt_b": "Descending limb of loop of Henle",
+          "opt_c": "Ascending limb of loop of Henle",
+          "opt_d": "Bowman's capsule",
+          "correct_idx": 2,
+          "explanation_tex": "The ascending limb of Henle's loop is impermeable to water and transports electrolytes outward, diluting the filtrate.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which hormone acts as a check on the Renin-Angiotensin mechanism by causing vasodilation and lowering blood pressure?",
+          "opt_a": "Aldosterone",
+          "opt_b": "ADH (Vasopressin)",
+          "opt_c": "Atrial Natriuretic Factor (ANF)",
+          "opt_d": "Erythropoietin",
+          "correct_idx": 2,
+          "explanation_tex": "Increased blood flow to heart atria triggers ANF release, causing vasodilation and decreasing blood pressure.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "20. Locomotion and Movement",
+      "valuation_marks": 5,
+      "est_hours": 5.5,
+      "content": "# 20. Locomotion and Movement\n\n## Syllabus Topics (PDF — Unit V)\n- **20.1** Types of Movement (Amoeboid, Ciliary, Muscular)\n- **20.2** Muscle (Contractile Proteins & Sliding Filament Theory)\n- **20.3** Skeletal System (Axial & Appendicular — 206 Bones)\n- **20.4** Joints (Fibrous, Cartilaginous, Synovial)\n- **20.5** Disorders of Muscular and Skeletal System\n\n## Muscle Structure & Contraction\n- **Sarcomere:** Functional unit of contraction between two successive **Z-lines** (contains full **A-band** + two half **I-bands**; central **H-zone** has myosin only).\n- **Proteins:** Thin filament = Actin (F-actin) + Tropomyosin + Troponin (masks myosin-binding sites); Thick filament = Meromyosin (myosin heads have ATPase activity).\n- **Sliding Filament Theory:** Action potential releases $\\text{Ca}^{2+}$ from sarcoplasmic reticulum $\\to$ $\\text{Ca}^{2+}$ binds **troponin** $\\to$ exposes actin sites $\\to$ myosin forms cross-bridge & pulls actin inward. During contraction, **I-band and H-zone shorten**, while **A-band retains length**.\n- **Red Fibres:** High myoglobin & mitochondria (aerobic, sustained). **White Fibres:** Low myoglobin, high SR (anaerobic, quick fatigue).\n\n## Skeleton, Joints & Disorders\n- **206 Bones:** Axial ($80$: skull $29$, vertebral column $26$, sternum $1$, ribs $24$ — 1–7 true, 8–10 false, 11–12 floating) + Appendicular ($126$: limbs + pectoral & pelvic girdles).\n- **Joints:** Fibrous (skull sutures — immovable), Cartilaginous (adjacent vertebrae — limited), Synovial (fluid cavity — ball & socket, hinge, pivot, gliding, saddle).\n- **Disorders:** Myasthenia gravis (autoimmune NMJ), Muscular dystrophy (genetic), Tetany (low $\\text{Ca}^{2+}$), Arthritis, Osteoporosis (low oestrogen/bone mass), Gout (uric acid crystals).",
+      "questions": [
+        {
+          "question_tex": "During skeletal muscle contraction according to the sliding filament theory, which band retains its original length?",
+          "opt_a": "I-band",
+          "opt_b": "H-zone",
+          "opt_c": "A-band",
+          "opt_d": "Sarcomere length",
+          "correct_idx": 2,
+          "explanation_tex": "Thin filaments slide over thick filaments so the sarcomere, I-band, and H-zone shorten, while the A-band (length of myosin) remains constant.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Calcium ions ($\\text{Ca}^{2+}$) released during muscle excitation initiate contraction by binding to which protein?",
+          "opt_a": "Myosin head",
+          "opt_b": "Troponin on actin filaments",
+          "opt_c": "Myoglobin",
+          "opt_d": "Collagen",
+          "correct_idx": 1,
+          "explanation_tex": "$\\text{Ca}^{2+}$ binds to a subunit of troponin on actin filaments, removing masking of active sites for myosin cross-bridge formation.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Gout is an inflammatory disorder of joints caused by the accumulation of:",
+          "opt_a": "Lactic acid",
+          "opt_b": "Calcium carbonate",
+          "opt_c": "Uric acid crystals",
+          "opt_d": "Synovial fluid excess",
+          "correct_idx": 2,
+          "explanation_tex": "Gout results from deposition of uric acid crystals inside joints, causing inflammation and pain.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "21. Neural Control and Coordination",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "content": "# 21. Neural Control and Coordination\n\n## Syllabus Topics (PDF — Unit V)\n- **21.1–21.2** Neural System & Human Neural System (CNS, PNS, Somatic & Autonomic)\n- **21.3** Neuron: Generation & Conduction of Nerve Impulse, Synaptic Transmission\n- **21.4** Central Neural System (Forebrain, Midbrain, Hindbrain)\n- **21.5** Reflex Action and Reflex Arc\n- **21.6** Sensory Reception and Processing (Eye & Ear)\n\n## Nerve Impulse & Synapse\n- **Resting Potential (Polarised):** Outer positive, inner negative; maintained by $\\text{Na}^+$/$\\text{K}^+$ pump ($3\\text{ Na}^+$ out for $2\\text{ K}^+$ in).\n- **Action Potential (Depolarisation):** Stimulus causes rapid **$\\text{Na}^+$ influx**; **Repolarisation** occurs via **$\\text{K}^+$ efflux**.\n- **Synapses:** Electrical (rare, fast, direct current flow) vs Chemical (synaptic cleft; neurotransmitters like acetylcholine bind receptors on post-synaptic membrane).\n\n## Brain & Sense Organs\n- **Forebrain:** Cerebrum (corpus callosum links hemispheres; association areas), Thalamus (sensory/motor relay), **Hypothalamus** (thermoregulation, hunger, thirst, neurosecretory hormones), Limbic system (emotions/motivation).\n- **Midbrain:** Corpora quadrigemina.\n- **Hindbrain:** Pons, Cerebellum (balance/posture), **Medulla oblongata** (respiration, cardiovascular reflexes, gastric secretions).\n- **Eye:** Sclera/Cornea $\\to$ Choroid/Iris $\\to$ Retina (**Rods** = scotopic twilight vision, rhodopsin/Vitamin A; **Cones** = photopic daylight/colour vision; **Fovea** = highest visual acuity; Blind spot lacks photoreceptors).\n- **Ear:** Middle ear ossicles (Malleus, Incus, Stapes); Inner ear **Cochlea** (Organ of Corti on basilar membrane — hearing) & **Vestibular apparatus** (semicircular canals + otolith organs saccule/utricle — balance).",
+      "questions": [
+        {
+          "question_tex": "During the generation of a nerve impulse, depolarisation of the axonal membrane is primarily caused by:",
+          "opt_a": "Rapid efflux of $\\text{K}^+$ ions",
+          "opt_b": "Rapid influx of $\\text{Na}^+$ ions",
+          "opt_c": "Active pumping of $\\text{Na}^+$ outward",
+          "opt_d": "Influx of $\\text{Cl}^-$ ions",
+          "correct_idx": 1,
+          "explanation_tex": "A threshold stimulus makes the axonal membrane freely permeable to $\\text{Na}^+$, causing rapid influx of $\\text{Na}^+$ and polarity reversal (depolarisation).",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which region of the human brain contains centres that regulate body temperature, urge for eating, and drinking?",
+          "opt_a": "Cerebellum",
+          "opt_b": "Medulla oblongata",
+          "opt_c": "Hypothalamus",
+          "opt_d": "Pons",
+          "correct_idx": 2,
+          "explanation_tex": "The hypothalamus at the base of the thalamus controls body temperature, hunger, thirst, and pituitary hormone release.",
+          "marks": 1
+        },
+        {
+          "question_tex": "The Organ of Corti, which contains sensory hair cells acting as auditory receptors, is located on the:",
+          "opt_a": "Tympanic membrane",
+          "opt_b": "Basilar membrane of the cochlea",
+          "opt_c": "Semicircular canals",
+          "opt_d": "Fovea centralis",
+          "correct_idx": 1,
+          "explanation_tex": "The Organ of Corti sits on the basilar membrane inside the cochlea and transduces sound vibrations into nerve impulses.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Biology",
+      "name": "22. Chemical Coordination and Integration",
+      "valuation_marks": 6,
+      "est_hours": 6.5,
+      "content": "# 22. Chemical Coordination and Integration\n\n## Syllabus Topics (PDF — Unit V)\n- **22.1** Endocrine Glands and Hormones\n- **22.2** Human Endocrine System (Hypothalamus, Pituitary, Pineal, Thyroid, Parathyroid, Thymus, Adrenal, Pancreas, Testis, Ovary)\n- **22.3** Hormones of Heart, Kidney and Gastrointestinal Tract\n- **22.4** Mechanism of Hormone Action (Membrane-bound vs Intracellular Receptors)\n\n## Major Endocrine Glands & Hormones\n- **Hypothalamus:** Releasing (e.g., GnRH) and Inhibiting (e.g., Somatostatin) hormones regulating anterior pituitary.\n- **Pituitary:**\n  - *Anterior (Adenohypophysis):* GH (excess $\\to$ gigantism/acromegaly; deficit $\\to$ dwarfism), PRL, TSH, ACTH, LH, FSH, MSH.\n  - *Posterior (Neurohypophysis — stores hypothalamic hormones):* **Oxytocin** (uterine contraction, milk ejection) & **ADH/Vasopressin** (deficit $\\to$ Diabetes insipidus).\n- **Pineal:** **Melatonin** (24-hour diurnal rhythm/sleep-wake cycle).\n- **Thyroid:** $T_3, T_4$ (BMR, needs iodine — deficit $\\to$ goitre/cretinism; excess $\\to$ Graves' disease) & **TCT** (lowers blood $\\text{Ca}^{2+}$).\n- **Parathyroid:** **PTH** (hypercalcemic hormone — raises blood $\\text{Ca}^{2+}$).\n- **Thymus:** Thymosins (T-lymphocyte differentiation, degenerates with age).\n- **Adrenal:** Medulla = **Adrenaline & Noradrenaline** (fight-or-flight); Cortex = Glucocorticoids (cortisol), Mineralocorticoids (aldosterone), Androgenic steroids. (Deficiency $\\to$ Addison's disease).\n- **Pancreas (Islets of Langerhans):** $\\alpha$-cells = **Glucagon** (hyperglycemic); $\\beta$-cells = **Insulin** (hypoglycemic; deficit $\\to$ Diabetes mellitus).\n- **Heart/Kidney/GI:** ANF (heart), Erythropoietin (kidney JGA — RBC formation), Gastrin, Secretin, CCK, GIP.\n\n## Mechanism of Hormone Action\n- **Water-soluble (Peptide/Amino-acid derivatives, e.g., FSH, epinephrine):** Bind **membrane-bound receptors** $\\to$ generate **second messengers** (cAMP, $\\text{IP}_3$, $\\text{Ca}^{2+}$).\n- **Lipid-soluble (Steroids & Iodothyronines, e.g., oestrogen, cortisol, $T_3$):** Cross membrane, bind **intracellular receptors** $\\to$ hormone-receptor complex regulates **gene expression** directly.",
+      "questions": [
+        {
+          "question_tex": "Which hormone secreted by the pineal gland regulates the 24-hour diurnal (sleep-wake) rhythm of the body?",
+          "opt_a": "Thyroxine",
+          "opt_b": "Melatonin",
+          "opt_c": "Cortisol",
+          "opt_d": "Thymosin",
+          "correct_idx": 1,
+          "explanation_tex": "The pineal gland secretes melatonin, which plays a key role in maintaining the diurnal rhythm, sleep-wake cycle, and body temperature.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Deficiency of Antidiuretic Hormone (ADH / Vasopressin) impairs kidney water conservation and leads to:",
+          "opt_a": "Diabetes mellitus",
+          "opt_b": "Diabetes insipidus",
+          "opt_c": "Graves' disease",
+          "opt_d": "Addison's disease",
+          "correct_idx": 1,
+          "explanation_tex": "Reduced synthesis or release of ADH causes loss of water and dehydration, known as Diabetes insipidus.",
+          "marks": 1
+        },
+        {
+          "question_tex": "Which class of hormones binds to intracellular receptors and directly regulates gene expression without needing a second messenger?",
+          "opt_a": "Peptide hormones like insulin",
+          "opt_b": "Pituitary hormones like FSH",
+          "opt_c": "Steroid hormones and iodothyronines",
+          "opt_d": "Catecholamines like adrenaline",
+          "correct_idx": 2,
+          "explanation_tex": "Lipid-soluble steroid hormones and iodothyronines enter target cells, bind intracellular receptors, and directly modulate DNA transcription.",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}

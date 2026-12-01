@@ -1,0 +1,594 @@
+{
+  "chapters": [
+    {
+      "subject": "Physics",
+      "name": "1. Units and Measurements",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "questions": [
+        {
+          "question_tex": "Which of the following is a dimensionless physical quantity?",
+          "opt_a": "\\text{Plane angle } (d\\theta = ds/r)",
+          "opt_b": "\\text{Force } (F = ma)",
+          "opt_c": "\\text{Impulse } (J = F\\Delta t)",
+          "opt_d": "\\text{Stress } (\\sigma = F/A)",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{Plane angle } d\\theta = ds/r \\text{ is a ratio of two lengths } [L]/[L], \\text{ making it dimensionless with unit radian (rad).}",
+          "marks": 1
+        },
+        {
+          "question_tex": "How many significant figures are present in the measurement } 0.002308\\text{ m?",
+          "opt_a": "7",
+          "opt_b": "6",
+          "opt_c": "4",
+          "opt_d": "3",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{For a number less than 1, leading zeros to the right of the decimal and left of the first non-zero digit are not significant. Thus 2, 3, 0, 8 give 4 significant figures.}",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "2. Motion in a Straight Line",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "If the position of an object is } x = a + bt^2 \\text{ with } a=8.5\\text{ m and } b=2.5\\text{ m s}^{-2}, \\text{ what is its instantaneous velocity at } t = 2.0\\text{ s?",
+          "opt_a": "5.0\\text{ m s}^{-1}",
+          "opt_b": "10.0\\text{ m s}^{-1}",
+          "opt_c": "15.0\\text{ m s}^{-1}",
+          "opt_d": "18.5\\text{ m s}^{-1}",
+          "correct_idx": 1,
+          "explanation_tex": "v = \\frac{dx}{dt} = 2bt. \\text{ At } t = 2.0\\text{ s, } v = 2(2.5)(2.0) = 10.0\\text{ m s}^{-1}.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What does the area under a velocity-time (v-t) graph over a time interval represent?",
+          "opt_a": "\\text{Instantaneous acceleration}",
+          "opt_b": "\\text{Average speed}",
+          "opt_c": "\\text{Displacement}",
+          "opt_d": "\\text{Rate of change of acceleration}",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{The area under the } v\\text{-}t \\text{ curve between } t_1 \\text{ and } t_2 \\text{ equals the displacement } \\Delta x = \\int_{t_1}^{t_2} v\\,dt.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "3. Motion in a Plane",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "questions": [
+        {
+          "question_tex": "For a projectile launched at angle } \\theta_0 \\text{ with speed } v_0, \\text{ what is its maximum height } h_m?",
+          "opt_a": "\\frac{v_0^2 \\sin^2\\theta_0}{2g}",
+          "opt_b": "\\frac{v_0^2 \\sin 2\\theta_0}{g}",
+          "opt_c": "\\frac{2v_0 \\sin\\theta_0}{g}",
+          "opt_d": "\\frac{v_0^2 \\cos^2\\theta_0}{2g}",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{Setting } v_y = 0 \\text{ at peak height gives } t_m = \\frac{v_0\\sin\\theta_0}{g} \\text{ and } h_m = \\frac{(v_0\\sin\\theta_0)^2}{2g}.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the magnitude of centripetal acceleration for a particle moving in a circle of radius } R \\text{ with angular speed } \\omega?",
+          "opt_a": "\\omega R",
+          "opt_b": "\\omega^2 R",
+          "opt_c": "\\frac{\\omega}{R^2}",
+          "opt_d": "\\omega R^2",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Since } v = \\omega R, \\text{ centripetal acceleration } a_c = \\frac{v^2}{R} = \\omega^2 R.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "4. Laws of Motion",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "questions": [
+        {
+          "question_tex": "What is the maximum permissible speed } v_{\\max} \\text{ of a car on a level circular road of radius } R \\text{ with static friction coefficient } \\mu_s?",
+          "opt_a": "\\sqrt{\\frac{\\mu_s g}{R}}",
+          "opt_b": "\\sqrt{\\mu_s R g}",
+          "opt_c": "\\mu_s R g",
+          "opt_d": "\\sqrt{R g \\tan\\theta}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Static friction provides centripetal force: } \\frac{mv^2}{R} \\le \\mu_s mg \\implies v_{\\max} = \\sqrt{\\mu_s R g}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "5. Work, Energy and Power",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "questions": [
+        {
+          "question_tex": "In a 1D head-on elastic collision between two equal masses } (m_1 = m_2) \\text{ where the second mass is initially at rest, what is the final velocity } v_{1f} \\text{ of the first mass?",
+          "opt_a": "v_{1i}",
+          "opt_b": "-v_{1i}",
+          "opt_c": "0",
+          "opt_d": "\\frac{v_{1i}}{2}",
+          "correct_idx": 2,
+          "explanation_tex": "v_{1f} = \\frac{m_1 - m_2}{m_1 + m_2}v_{1i}. \\text{ When } m_1 = m_2, \\text{ the first mass comes to rest } (v_{1f} = 0) \\text{ and transfers its velocity to } m_2.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "6. System of Particles and Rotational Motion",
+      "valuation_marks": 9,
+      "est_hours": 12.0,
+      "questions": [
+        {
+          "question_tex": "The position vector } \\mathbf{R} \\text{ of the centre of mass of a system of particles of total mass } M \\text{ is:",
+          "opt_a": "\\frac{\\sum m_i \\mathbf{r}_i}{M}",
+          "opt_b": "\\sum m_i \\mathbf{r}_i",
+          "opt_c": "\\frac{\\sum \\mathbf{r}_i}{M}",
+          "opt_d": "\\frac{\\sum m_i \\mathbf{v}_i}{M}",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{By definition, } \\mathbf{R} = \\frac{1}{M}\\sum m_i \\mathbf{r}_i \\text{ where } M = \\sum m_i.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "7. Gravitation",
+      "valuation_marks": 6,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "What is the escape speed from the surface of Earth of mass } M \\text{ and radius } R_E?",
+          "opt_a": "\\sqrt{\\frac{GM}{R_E}}",
+          "opt_b": "\\sqrt{\\frac{2GM}{R_E}}",
+          "opt_c": "\\frac{2GM}{R_E^2}",
+          "opt_d": "\\sqrt{g R_E}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Equating initial KE to gravitational binding energy: } \\frac{1}{2}mv_e^2 = \\frac{GMm}{R_E} \\implies v_e = \\sqrt{\\frac{2GM}{R_E}}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "8. Mechanical Properties of Solids",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "questions": [
+        {
+          "question_tex": "What is the elastic potential energy per unit volume } u \\text{ stored in a stretched wire within its elastic limit?",
+          "opt_a": "\\sigma \\epsilon",
+          "opt_b": "\\frac{1}{2}\\sigma \\epsilon",
+          "opt_c": "\\frac{1}{2}\\frac{\\sigma}{\\epsilon}",
+          "opt_d": "2\\sigma \\epsilon",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Energy density } u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\frac{1}{2}\\sigma\\epsilon.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "9. Mechanical Properties of Fluids",
+      "valuation_marks": 7,
+      "est_hours": 9.0,
+      "questions": [
+        {
+          "question_tex": "What is the excess pressure inside a spherical soap bubble of radius } r \\text{ having surface tension } S_{la}?",
+          "opt_a": "\\frac{S_{la}}{r}",
+          "opt_b": "\\frac{2S_{la}}{r}",
+          "opt_c": "\\frac{4S_{la}}{r}",
+          "opt_d": "\\frac{4S_{la}}{r^2}",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{A soap bubble in air has two liquid-air interfaces, so } P_i - P_o = \\frac{4S_{la}}{r}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "10. Thermal Properties of Matter",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "How is the coefficient of volume expansion } \\alpha_v \\text{ related to the coefficient of linear expansion } \\alpha_l \\text{ for an isotropic solid?",
+          "opt_a": "\\alpha_v = \\alpha_l",
+          "opt_b": "\\alpha_v = 2\\alpha_l",
+          "opt_c": "\\alpha_v = 3\\alpha_l",
+          "opt_d": "\\alpha_v = \\frac{\\alpha_l}{3}",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{For small expansions in 3 dimensions, } \\frac{\\Delta V}{V} = 3\\frac{\\Delta l}{l} \\implies \\alpha_v = 3\\alpha_l.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "11. Thermodynamics",
+      "valuation_marks": 8,
+      "est_hours": 10.0,
+      "questions": [
+        {
+          "question_tex": "What is the efficiency } \\eta \\text{ of a reversible Carnot engine operating between hot reservoir } T_1 \\text{ and cold reservoir } T_2?",
+          "opt_a": "1 - \\frac{T_1}{T_2}",
+          "opt_b": "1 - \\frac{T_2}{T_1}",
+          "opt_c": "\\frac{T_2}{T_1}",
+          "opt_d": "1 + \\frac{T_2}{T_1}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{For a Carnot cycle, } \\frac{Q_2}{Q_1} = \\frac{T_2}{T_1}, \\text{ giving } \\eta = 1 - \\frac{T_2}{T_1}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "12. Kinetic Theory",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "questions": [
+        {
+          "question_tex": "According to kinetic theory, the average translational kinetic energy per molecule of an ideal gas at absolute temperature } T \\text{ is:",
+          "opt_a": "\\frac{1}{2}k_B T",
+          "opt_b": "k_B T",
+          "opt_c": "\\frac{3}{2}k_B T",
+          "opt_d": "\\frac{5}{2}k_B T",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{From } PV = \\frac{1}{3}N m \\overline{v^2} = N k_B T, \\text{ we get } \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}k_B T.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "13. Oscillations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "What is the time period } T \\text{ of a simple pendulum of length } L \\text{ under small oscillations?",
+          "opt_a": "2\\pi\\sqrt{\\frac{g}{L}}",
+          "opt_b": "2\\pi\\sqrt{\\frac{L}{g}}",
+          "opt_c": "\\frac{1}{2\\pi}\\sqrt{\\frac{L}{g}}",
+          "opt_d": "2\\pi\\frac{L}{g}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{For small angular displacements, } T = 2\\pi\\sqrt{\\frac{L}{g}}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Physics",
+      "name": "14. Waves",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "Two sound waves of slightly different frequencies } \\nu_1 \\text{ and } \\nu_2 \\text{ interfere. What is the beat frequency?",
+          "opt_a": "\\frac{\\nu_1 + \\nu_2}{2}",
+          "opt_b": "|\\nu_1 - \\nu_2|",
+          "opt_c": "\\nu_1 + \\nu_2",
+          "opt_d": "2|\\nu_1 - \\nu_2|",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{The number of beats heard per second equals the difference in frequencies: } \\nu_{\\text{beat}} = |\\nu_1 - \\nu_2|.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "1. Sets",
+      "valuation_marks": 6,
+      "est_hours": 6.0,
+      "questions": [
+        {
+          "question_tex": "If a set } A \\text{ has } n(A) = m \\text{ elements, how many elements are in its power set } P(A)?",
+          "opt_a": "m^2",
+          "opt_b": "2m",
+          "opt_c": "2^m",
+          "opt_d": "2^m - 1",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{The collection of all subsets of a set with } m \\text{ elements contains } n[P(A)] = 2^m \\text{ subsets.}",
+          "marks": 1
+        },
+        {
+          "question_tex": "For any two finite sets } A \\text{ and } B, \\text{ what is } n(A \\cup B)?",
+          "opt_a": "n(A) + n(B)",
+          "opt_b": "n(A) + n(B) - n(A \\cap B)",
+          "opt_c": "n(A) + n(B) + n(A \\cap B)",
+          "opt_d": "n(A) - n(B)",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{By the inclusion-exclusion principle, } n(A \\cup B) = n(A) + n(B) - n(A \\cap B).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "2. Relations and Functions",
+      "valuation_marks": 7,
+      "est_hours": 7.0,
+      "questions": [
+        {
+          "question_tex": "If } n(A) = p \\text{ and } n(B) = q, \\text{ what is the total number of relations from } A \\text{ to } B?",
+          "opt_a": "pq",
+          "opt_b": "2^{p+q}",
+          "opt_c": "2^{pq}",
+          "opt_d": "p^q",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{Since } n(A \\times B) = pq, \\text{ the number of subsets (relations) of } A \\times B \\text{ is } 2^{pq}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "3. Trigonometric Functions",
+      "valuation_marks": 9,
+      "est_hours": 11.0,
+      "questions": [
+        {
+          "question_tex": "Which identity is equal to } \\cos 2x?",
+          "opt_a": "\\frac{1 - \\tan^2 x}{1 + \\tan^2 x}",
+          "opt_b": "\\frac{2\\tan x}{1 + \\tan^2 x}",
+          "opt_c": "\\frac{2\\tan x}{1 - \\tan^2 x}",
+          "opt_d": "2\\sin x \\cos x",
+          "correct_idx": 0,
+          "explanation_tex": "\\cos 2x = \\cos^2 x - \\sin^2 x = \\frac{1 - \\tan^2 x}{1 + \\tan^2 x}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "4. Principle of Mathematical Induction",
+      "valuation_marks": 4,
+      "est_hours": 5.0,
+      "questions": [
+        {
+          "question_tex": "For all } n \\ge 1, \\text{ what is the sum } 1^2 + 2^2 + 3^2 + \\dots + n^2?",
+          "opt_a": "\\frac{n(n+1)}{2}",
+          "opt_b": "\\frac{n(n+1)(2n+1)}{6}",
+          "opt_c": "\\left[\\frac{n(n+1)}{2}\\right]^2",
+          "opt_d": "\\frac{n(n+1)(n+2)}{3}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Proved by mathematical induction: } \\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "5. Complex Numbers and Quadratic Equations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "What is the multiplicative inverse of the complex number } z = 2 - 3i?",
+          "opt_a": "\\frac{2}{13} + \\frac{3}{13}i",
+          "opt_b": "\\frac{2}{13} - \\frac{3}{13}i",
+          "opt_c": "\\frac{2}{5} + \\frac{3}{5}i",
+          "opt_d": "2 + 3i",
+          "correct_idx": 0,
+          "explanation_tex": "z^{-1} = \\frac{\\bar{z}}{|z|^2} = \\frac{2 + 3i}{2^2 + (-3)^2} = \\frac{2}{13} + \\frac{3}{13}i.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "6. Linear Inequalities",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "questions": [
+        {
+          "question_tex": "If } -12x > 30 \\text{ and } x \\text{ is an integer, what is the largest possible value of } x?",
+          "opt_a": "-2",
+          "opt_b": "-3",
+          "opt_c": "2",
+          "opt_d": "3",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Dividing by } -12 \\text{ reverses the inequality: } x < -2.5. \\text{ The largest integer less than } -2.5 \\text{ is } -3.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "7. Permutations and Combinations",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "How many distinct permutations can be formed using all letters of the word ALLAHABAD?",
+          "opt_a": "9!",
+          "opt_b": "7560",
+          "opt_c": "15120",
+          "opt_d": "3780",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{There are 9 letters with 4 A's and 2 L's: } \\frac{9!}{4!\\,2!} = 7560.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "8. Binomial Theorem",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "questions": [
+        {
+          "question_tex": "What is the general term } T_{r+1} \\text{ in the expansion of } (a + b)^n?",
+          "opt_a": "{}^{n}C_r a^{n-r} b^r",
+          "opt_b": "{}^{n}C_{r+1} a^{n-r} b^r",
+          "opt_c": "{}^{n}C_r a^r b^{n-r}",
+          "opt_d": "{}^{n}C_{r-1} a^{n-r+1} b^{r-1}",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{In } (a+b)^n, \\text{ the } (r+1)\\text{th term is } T_{r+1} = {}^{n}C_r a^{n-r} b^r.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "9. Sequences and Series",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "questions": [
+        {
+          "question_tex": "For any two positive real numbers } a \\text{ and } b, \\text{ how are their Arithmetic Mean (A) and Geometric Mean (G) related?",
+          "opt_a": "A < G",
+          "opt_b": "A \\ge G",
+          "opt_c": "A \\le G",
+          "opt_d": "A = 2G",
+          "correct_idx": 1,
+          "explanation_tex": "A - G = \\frac{a+b}{2} - \\sqrt{ab} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2} \\ge 0 \\implies A \\ge G.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "10. Straight Lines",
+      "valuation_marks": 7,
+      "est_hours": 8.0,
+      "questions": [
+        {
+          "question_tex": "What is the perpendicular distance } d \\text{ of a line } Ax + By + C = 0 \\text{ from a point } (x_1, y_1)?",
+          "opt_a": "\\frac{|Ax_1 + By_1 + C|}{A + B}",
+          "opt_b": "\\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "opt_c": "\\frac{Ax_1 + By_1 + C}{A^2 + B^2}",
+          "opt_d": "\\frac{|C|}{\\sqrt{A^2 + B^2}}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{The perpendicular distance formula is } d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "11. Conic Sections",
+      "valuation_marks": 8,
+      "est_hours": 9.0,
+      "questions": [
+        {
+          "question_tex": "What is the length of the latus rectum of the ellipse } \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\text{ (where } a > b)?",
+          "opt_a": "4a",
+          "opt_b": "\\frac{2b^2}{a}",
+          "opt_c": "\\frac{b^2}{a}",
+          "opt_d": "\\frac{2a^2}{b}",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{For an ellipse with semi-major axis } a \\text{ and semi-minor axis } b, \\text{ the latus rectum length is } \\frac{2b^2}{a}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "12. Introduction to Three Dimensional Geometry",
+      "valuation_marks": 5,
+      "est_hours": 5.0,
+      "questions": [
+        {
+          "question_tex": "What is the distance between two points } P(x_1, y_1, z_1) \\text{ and } Q(x_2, y_2, z_2) \\text{ in 3D space?",
+          "opt_a": "\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}",
+          "opt_b": "|x_2-x_1| + |y_2-y_1| + |z_2-z_1|",
+          "opt_c": "(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2",
+          "opt_d": "\\sqrt{x_1 x_2 + y_1 y_2 + z_1 z_2}",
+          "correct_idx": 0,
+          "explanation_tex": "\\text{Extending Pythagoras' theorem to 3D gives } PQ = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "13. Limits and Derivatives",
+      "valuation_marks": 9,
+      "est_hours": 11.0,
+      "questions": [
+        {
+          "question_tex": "Evaluate } \\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x}.",
+          "opt_a": "1",
+          "opt_b": "2",
+          "opt_c": "4",
+          "opt_d": "0",
+          "correct_idx": 1,
+          "explanation_tex": "\\lim_{x \\to 0} \\frac{\\sin 4x}{4x} \\cdot \\frac{2x}{\\sin 2x} \\cdot 2 = 1 \\cdot 1 \\cdot 2 = 2.",
+          "marks": 1
+        },
+        {
+          "question_tex": "What is the derivative of } f(x) = \\tan x \\text{ with respect to } x?",
+          "opt_a": "\\cot x",
+          "opt_b": "\\sec x \\tan x",
+          "opt_c": "\\sec^2 x",
+          "opt_d": "-\\operatorname{cosec}^2 x",
+          "correct_idx": 2,
+          "explanation_tex": "\\frac{d}{dx}(\\tan x) = \\frac{d}{dx}\\left(\\frac{\\sin x}{\\cos x}\\right) = \\frac{\\cos^2 x + \\sin^2 x}{\\cos^2 x} = \\sec^2 x.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "14. Mathematical Reasoning",
+      "valuation_marks": 4,
+      "est_hours": 4.0,
+      "questions": [
+        {
+          "question_tex": "What is the contrapositive of the implication } p \\Rightarrow q?",
+          "opt_a": "q \\Rightarrow p",
+          "opt_b": "\\sim p \\Rightarrow \\sim q",
+          "opt_c": "\\sim q \\Rightarrow \\sim p",
+          "opt_d": "p \\land \\sim q",
+          "correct_idx": 2,
+          "explanation_tex": "\\text{The contrapositive of 'If } p \\text{ then } q\\text{' is 'If not } q \\text{ then not } p\\text{' } (\\sim q \\Rightarrow \\sim p).",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "15. Statistics",
+      "valuation_marks": 5,
+      "est_hours": 6.0,
+      "questions": [
+        {
+          "question_tex": "If the variance of a dataset is } 36, \\text{ what is its standard deviation } \\sigma?",
+          "opt_a": "18",
+          "opt_b": "6",
+          "opt_c": "1296",
+          "opt_d": "36",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{Standard deviation is the positive square root of variance: } \\sigma = \\sqrt{36} = 6.",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "subject": "Math",
+      "name": "16. Probability",
+      "valuation_marks": 6,
+      "est_hours": 7.0,
+      "questions": [
+        {
+          "question_tex": "For any two events } A \\text{ and } B \\text{ in a sample space } S, \\text{ what is } P(A \\cup B)?",
+          "opt_a": "P(A) + P(B)",
+          "opt_b": "P(A) + P(B) - P(A \\cap B)",
+          "opt_c": "P(A) \\cdot P(B)",
+          "opt_d": "1 - P(A \\cap B)",
+          "correct_idx": 1,
+          "explanation_tex": "\\text{By the addition theorem of probability, } P(A \\cup B) = P(A) + P(B) - P(A \\cap B).",
+          "marks": 1
+        }
+      ]
+    }
+  ]
+}
